@@ -79,12 +79,76 @@
       "name": "Français",
       "path": "Français",
       "description": "",
-      "children": [],
+      "children": [
+        {
+          "name": "Mines",
+          "path": "Français/Mines",
+          "description": "",
+          "children": [],
+          "files": [
+            {
+              "name": "Mines - Francais - 2021.pdf",
+              "path": "Fran%C3%A7ais/Mines/Mines%20-%20Francais%20-%202021.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Francais - 2022.pdf",
+              "path": "Fran%C3%A7ais/Mines/Mines%20-%20Francais%20-%202022.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Francais - 2024.pdf",
+              "path": "Fran%C3%A7ais/Mines/Mines%20-%20Francais%20-%202024.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Francais - 2025.pdf",
+              "path": "Fran%C3%A7ais/Mines/Mines%20-%20Francais%20-%202025.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Francais - 2026 - rapport.pdf",
+              "path": "Fran%C3%A7ais/Mines/Mines%20-%20Francais%20-%202026%20-%20rapport.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Rapport ecrit - 2025.pdf",
+              "path": "Fran%C3%A7ais/Mines/Mines%20-%20Rapport%20ecrit%20-%202025.pdf",
+              "corrige": false
+            }
+          ],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": false,
+          "hue": 332,
+          "color": "hsl(332.0,100%,56%)"
+        },
+        {
+          "name": "X -ENS",
+          "path": "Français/X -ENS",
+          "description": "",
+          "children": [],
+          "files": [
+            {
+              "name": "X-ENS - Francais - 2026.pdf",
+              "path": "Fran%C3%A7ais/X%20-ENS/X-ENS%20-%20Francais%20-%202026.pdf",
+              "corrige": false
+            }
+          ],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": false,
+          "hue": 24,
+          "color": "hsl(24.0,100%,56%)"
+        }
+      ],
       "files": [],
       "questions": [],
       "questionSets": [],
       "hasQuestions": false,
-      "isAvantDernier": false,
+      "isAvantDernier": true,
       "hue": 332,
       "color": "hsl(332.0,100%,56%)"
     },
@@ -92,12 +156,140 @@
       "name": "Info",
       "path": "Info",
       "description": "",
-      "children": [],
+      "children": [
+        {
+          "name": "CCINP",
+          "path": "Info/CCINP",
+          "description": "",
+          "children": [],
+          "files": [
+            {
+              "name": "CCINP - Info - 2021.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202021.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2022 - rapport.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202022%20-%20rapport.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2022.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202022.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2023 - rapport.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202023%20-%20rapport.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2023.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202023.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2024 - rapport.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202024%20-%20rapport.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2024.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202024.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2025 - rapport.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202025%20-%20rapport.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2025.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202025.pdf",
+              "corrige": false
+            },
+            {
+              "name": "CCINP - Info - 2026.pdf",
+              "path": "Info/CCINP/CCINP%20-%20Info%20-%202026.pdf",
+              "corrige": false
+            }
+          ],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": false,
+          "hue": 57,
+          "color": "hsl(57.0,100%,50%)"
+        },
+        {
+          "name": "Mines",
+          "path": "Info/Mines",
+          "description": "",
+          "children": [],
+          "files": [
+            {
+              "name": "Mines - Info - 2021.pdf",
+              "path": "Info/Mines/Mines%20-%20Info%20-%202021.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Info - 2022.pdf",
+              "path": "Info/Mines/Mines%20-%20Info%20-%202022.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Info - 2023.pdf",
+              "path": "Info/Mines/Mines%20-%20Info%20-%202023.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Info - 2024.pdf",
+              "path": "Info/Mines/Mines%20-%20Info%20-%202024.pdf",
+              "corrige": false
+            },
+            {
+              "name": "Mines - Info - 2025.pdf",
+              "path": "Info/Mines/Mines%20-%20Info%20-%202025.pdf",
+              "corrige": false
+            }
+          ],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": false,
+          "hue": 109,
+          "color": "hsl(109.0,100%,56%)"
+        },
+        {
+          "name": "X -ENS",
+          "path": "Info/X -ENS",
+          "description": "",
+          "children": [],
+          "files": [
+            {
+              "name": "X-ENS - Info - 2024.pdf",
+              "path": "Info/X%20-ENS/X-ENS%20-%20Info%20-%202024.pdf",
+              "corrige": false
+            },
+            {
+              "name": "X-ENS - Info - 2025.pdf",
+              "path": "Info/X%20-ENS/X-ENS%20-%20Info%20-%202025.pdf",
+              "corrige": false
+            }
+          ],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": false,
+          "hue": 203,
+          "color": "hsl(203.0,100%,60%)"
+        }
+      ],
       "files": [],
       "questions": [],
       "questionSets": [],
       "hasQuestions": false,
-      "isAvantDernier": false,
+      "isAvantDernier": true,
       "hue": 57,
       "color": "hsl(57.0,100%,50%)"
     },
@@ -1867,6 +2059,11 @@
       "name": "corriges_rates.txt",
       "path": "corriges_rates.txt",
       "corrige": true
+    },
+    {
+      "name": "Index chapitres - Info PSI.pdf",
+      "path": "Index%20chapitres%20-%20Info%20PSI.pdf",
+      "corrige": false
     },
     {
       "name": "manifest_corriges_SI.csv",

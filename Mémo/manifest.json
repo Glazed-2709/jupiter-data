@@ -1,5 +1,5 @@
 {
-  "name": "BrainMaxing",
+  "name": "Mémo",
   "path": "",
   "description": "",
   "children": [
@@ -18,8 +18,8 @@
           "questionSets": [],
           "hasQuestions": false,
           "isAvantDernier": false,
-          "hue": 342.1153846153845,
-          "color": "hsl(342.1,100%,56%)"
+          "hue": 119.6231446153846,
+          "color": "hsl(119.6,100%,56%)"
         }
       ],
       "files": [],
@@ -729,8 +729,8 @@
       ],
       "hasQuestions": true,
       "isAvantDernier": true,
-      "hue": 342.1153846153845,
-      "color": "hsl(342.1,100%,56%)"
+      "hue": 119.6231446153846,
+      "color": "hsl(119.6,100%,56%)"
     }
   ],
   "files": [],
@@ -738,6 +738,6 @@
   "questionSets": [],
   "hasQuestions": false,
   "isAvantDernier": false,
-  "hue": 342.1153846153845,
-  "color": "hsl(342.1,100%,56%)"
+  "hue": 119.6231446153846,
+  "color": "hsl(119.6,100%,56%)"
 }

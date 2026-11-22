@@ -2,20 +2,6 @@
   "name": "Objectif X",
   "children": [
     {
-      "name": "BrainMaxing",
-      "children": [
-        {
-          "name": "Maths",
-          "children": [
-            {
-              "name": "Analyse",
-              "children": []
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Culture",
       "children": [
         {
@@ -29,6 +15,20 @@
         {
           "name": "Temps",
           "children": []
+        }
+      ]
+    },
+    {
+      "name": "Mémo",
+      "children": [
+        {
+          "name": "Maths",
+          "children": [
+            {
+              "name": "Analyse",
+              "children": []
+            }
+          ]
         }
       ]
     },
@@ -374,15 +374,6 @@
                   "children": []
                 }
               ]
-            },
-            {
-              "name": "X-ENS",
-              "children": [
-                {
-                  "name": "SI",
-                  "children": []
-                }
-              ]
             }
           ]
         }
@@ -406,11 +397,33 @@
         },
         {
           "name": "Français",
-          "children": []
+          "children": [
+            {
+              "name": "Mines",
+              "children": []
+            },
+            {
+              "name": "X -ENS",
+              "children": []
+            }
+          ]
         },
         {
           "name": "Info",
-          "children": []
+          "children": [
+            {
+              "name": "CCINP",
+              "children": []
+            },
+            {
+              "name": "Mines",
+              "children": []
+            },
+            {
+              "name": "X -ENS",
+              "children": []
+            }
+          ]
         },
         {
           "name": "Maths",
@@ -480,21 +493,9 @@
   ],
   "sections": [
     {
-      "id": "BrainMaxing",
-      "label": "BrainMaxing",
-      "color": "hsl(342.1,100%,56%)",
-      "manifest": "BrainMaxing/manifest.json",
-      "subjects": [
-        {
-          "id": "Maths",
-          "label": "Maths"
-        }
-      ]
-    },
-    {
       "id": "Culture",
       "label": "Culture",
-      "color": "hsl(119.6,100%,56%)",
+      "color": "hsl(342.1,100%,56%)",
       "manifest": "Culture/manifest.json",
       "subjects": [
         {
@@ -508,6 +509,18 @@
         {
           "id": "Temps",
           "label": "Temps"
+        }
+      ]
+    },
+    {
+      "id": "Mémo",
+      "label": "Mémo",
+      "color": "hsl(119.6,100%,56%)",
+      "manifest": "Mémo/manifest.json",
+      "subjects": [
+        {
+          "id": "Maths",
+          "label": "Maths"
         }
       ]
     },
