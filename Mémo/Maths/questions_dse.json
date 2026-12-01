@@ -1,0 +1,157 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Définition d'une fonction développable en série entière (DSE) en $0$. Que vaut alors $a_n$ ?",
+    "reponse": "$f$ est DSE en $0$ s'il existe $\\sum a_nx^n$ de rayon $R>0$ tel que $f(x)=\\sum_{n=0}^{+\\infty}a_nx^n$ pour tout $x\\in\\,]-R,R[$. Par unicité des coefficients : $a_n=\\frac{f^{(n)}(0)}{n!}$ (série de Taylor)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Condition nécessaire pour qu'une fonction soit DSE. Est-elle suffisante ?",
+    "reponse": "Nécessaire : $f$ de classe $\\mathcal C^\\infty$ au voisinage de $0$. Non suffisante : $f(x)=e^{-1/x^2}$ ($f(0)=0$) est $\\mathcal C^\\infty$ avec $f^{(n)}(0)=0$ pour tout $n$, mais $f\\neq0$ pour $x\\ne0$ : elle n'est pas égale à sa série de Taylor (nulle)."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $e^x$ et rayon.",
+    "reponse": "$e^x=\\sum_{n=0}^{+\\infty}\\frac{x^n}{n!}$, $R=+\\infty$ (d'Alembert : $\\frac1{n+1}\\to0$). Valable aussi pour $z\\in\\mathbb C$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\sin x$ et rayon.",
+    "reponse": "$\\sin x=\\sum_{n=0}^{+\\infty}\\frac{(-1)^n}{(2n+1)!}x^{2n+1}$, $R=+\\infty$. Impaire : que des puissances impaires."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\cos x$ et rayon.",
+    "reponse": "$\\cos x=\\sum_{n=0}^{+\\infty}\\frac{(-1)^n}{(2n)!}x^{2n}$, $R=+\\infty$. Paire : que des puissances paires."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\operatorname{sh}x$ et de $\\operatorname{ch}x$, rayons. Comment les retrouver ?",
+    "reponse": "$\\operatorname{sh}x=\\sum_{n\\ge0}\\frac{x^{2n+1}}{(2n+1)!}$, $\\operatorname{ch}x=\\sum_{n\\ge0}\\frac{x^{2n}}{(2n)!}$, $R=+\\infty$. Retrouvés par $\\operatorname{ch}=\\frac{e^x+e^{-x}}2$, $\\operatorname{sh}=\\frac{e^x-e^{-x}}2$ : les termes de mauvaise parité se compensent."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\frac1{1-x}$ et de $\\frac1{1+x}$, rayons.",
+    "reponse": "$\\frac1{1-x}=\\sum_{n\\ge0}x^n$, $\\frac1{1+x}=\\sum_{n\\ge0}(-1)^nx^n$, $R=1$ (série géométrique, divergence grossière en $|x|\\ge1$). Valable aussi pour $z\\in\\mathbb C$, $|z|<1$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $-\\ln(1-x)$ et de $\\ln(1+x)$, rayons. Comment les obtenir ?",
+    "reponse": "$-\\ln(1-x)=\\sum_{n\\ge1}\\frac{x^n}n$ et $\\ln(1+x)=\\sum_{n\\ge1}\\frac{(-1)^{n+1}}nx^n$, $R=1$. Obtenus par primitivation terme à terme de $\\frac1{1-t}=\\sum t^n$ (resp. $\\frac1{1+t}$) sur $[0,x]$, la primitive s'annulant en $0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\arctan x$, rayon, méthode.",
+    "reponse": "$\\arctan x=\\sum_{n\\ge0}\\frac{(-1)^n}{2n+1}x^{2n+1}$, $R=1$. Méthode : $\\arctan'(x)=\\frac1{1+x^2}=\\sum(-1)^nx^{2n}$ puis primitive nulle en $0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\frac12\\ln\\frac{1+x}{1-x}$ (argth), rayon, méthode.",
+    "reponse": "$\\frac12\\ln\\frac{1+x}{1-x}=\\sum_{n\\ge0}\\frac{x^{2n+1}}{2n+1}$, $R=1$. Méthode : dérivée $\\frac12\\left(\\frac1{1+x}+\\frac1{1-x}\\right)=\\frac1{1-x^2}=\\sum x^{2n}$, puis primitive nulle en $0$. Ou $\\frac12[\\ln(1+x)-\\ln(1-x)]$ : les termes pairs se compensent."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $(1+x)^\\alpha$, $\\alpha\\in\\mathbb R$ : formule, rayon, cas $\\alpha\\in\\mathbb N$, et démonstration.",
+    "reponse": "$(1+x)^\\alpha=1+\\sum_{n\\ge1}\\frac{\\alpha(\\alpha-1)\\cdots(\\alpha-n+1)}{n!}x^n$, $R=1$ si $\\alpha\\notin\\mathbb N$ ($\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{|\\alpha-n|}{n+1}\\to1$), $R=+\\infty$ si $\\alpha\\in\\mathbb N$ (polynôme, binôme de Newton).\nPreuve : $f=(1+x)^\\alpha$ vérifie $(1+x)f'=\\alpha f$, $f(0)=1$ ; la série vérifie la même équation (récurrence $(n+1)a_{n+1}=(\\alpha-n)a_n$), unicité de la solution du problème de Cauchy."
+  },
+  {
+    "type": "Question",
+    "enonce": "Variable complexe : que dire des DSE de $\\frac1{1-z}$ et $e^z$ ?",
+    "reponse": "Ce sont les mêmes que dans le cas réel : $\\frac1{1-z}=\\sum z^n$ pour $|z|<1$ et $e^z=\\sum\\frac{z^n}{n!}$ pour tout $z\\in\\mathbb C$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\frac1{(1-x)^2}$ et $\\frac1{(1-x)^3}$.",
+    "reponse": "$\\frac1{(1-x)^2}=\\sum_{n\\ge0}(n+1)x^n$ (dérivation de $\\frac1{1-x}$), $\\frac1{(1-x)^3}=\\sum_{n\\ge0}\\frac{(n+1)(n+2)}2x^n$ (dérivée de $\\frac1{(1-x)^2}$ divisée par $2$). $R=1$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\frac1{\\sqrt{1-x}}$ et de $\\arcsin x$.",
+    "reponse": "$\\frac1{\\sqrt{1-x}}=\\sum_{n\\ge0}\\binom{2n}n\\frac{x^n}{4^n}$ ($\\alpha=-\\frac12$, $1\\cdot3\\cdots(2n-1)=\\frac{(2n)!}{2^nn!}$). Primitive de $\\frac1{\\sqrt{1-t^2}}$ : $\\arcsin x=\\sum_{n\\ge0}\\binom{2n}n\\frac{x^{2n+1}}{4^n(2n+1)}$. $R=1$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\frac{-\\ln(1-x)}{1-x}$.",
+    "reponse": "Produit de Cauchy de $\\sum_{k\\ge1}\\frac{x^k}k$ et $\\sum x^m$ : coefficient $H_n=\\sum_{k=1}^n\\frac1k$. $\\frac{-\\ln(1-x)}{1-x}=\\sum_{n\\ge1}H_nx^n$, $R=1$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\frac1{x^2-5x+6}$ (éléments simples), rayon.",
+    "reponse": "$\\frac1{(x-2)(x-3)}=\\frac1{2-x}-\\frac1{3-x}$ puis $\\frac1{a-x}=\\frac1a\\sum\\left(\\frac xa\\right)^n$ : $f(x)=\\sum\\left(\\frac1{2^{n+1}}-\\frac1{3^{n+1}}\\right)x^n$, $R=2$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\ln(1+x+x^2)$.",
+    "reponse": "$1+x+x^2=\\frac{1-x^3}{1-x}$ : $\\ln(1-x^3)-\\ln(1-x)=\\sum_{n\\ge1}\\frac{x^n}n-\\sum_{k\\ge1}\\frac{x^{3k}}k$, $R=1$ ; coefficient $\\frac1n$ si $3\\nmid n$, $-\\frac2n$ si $3\\mid n$."
+  },
+  {
+    "type": "Question",
+    "enonce": "DSE de $\\cos^2x$ et de $\\sin x\\cos x$.",
+    "reponse": "$\\cos^2x=\\frac{1+\\cos2x}2=1+\\sum_{n\\ge1}\\frac{(-1)^n2^{2n-1}}{(2n)!}x^{2n}$ ; $\\sin x\\cos x=\\frac12\\sin2x=\\sum_{n\\ge0}\\frac{(-1)^n2^{2n}}{(2n+1)!}x^{2n+1}$. $R=+\\infty$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Parité et DSE : conséquence sur les coefficients.",
+    "reponse": "$f$ paire $\\Rightarrow$ $a_{2k+1}=0$ ; $f$ impaire $\\Rightarrow$ $a_{2k}=0$ (unicité des coefficients, $f(-x)=\\sum(-1)^na_nx^n$). Réciproque vraie sur $]-R,R[$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Opérations sur les DSE (somme, produit, dérivée, primitive).",
+    "reponse": "$f,g$ DSE sur $]-R,R[$ : $f+g$, $\\lambda f$, $fg$ DSE (combinaison linéaire des coefficients ; produit de Cauchy $c_n=\\sum_ka_kb_{n-k}$). Dérivées et primitives de $f$ DSE sur $]-R,R[$, avec DSE obtenus terme à terme."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comment obtenir $f^{(n)}(0)$ à partir du DSE ? Exemple pour $\\frac1{1+x^2}$.",
+    "reponse": "$f^{(n)}(0)=n!\\,a_n$. $\\frac1{1+x^2}=\\sum(-1)^kx^{2k}$ donc $f^{(2k)}(0)=(-1)^k(2k)!$, dérivées impaires nulles."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer avec Taylor-Lagrange que $\\sin$ est DSE sur $\\mathbb R$.",
+    "reponse": "Dérivées de $\\sin$ bornées par $1$ : $\\left|\\sin x-\\sum_{k\\le p}\\frac{x^k}{k!}\\sin^{(k)}(0)\\right|\\le\\frac{|x|^{p+1}}{(p+1)!}\\to0$ pour tout $x$. D'où $\\sin x=\\sum\\frac{(-1)^n}{(2n+1)!}x^{2n+1}$ sur $\\mathbb R$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Prolongement par continuité : $\\frac{\\sin x}x$ et $\\frac{e^x-1}x$.",
+    "reponse": "$\\frac{\\sin x}x=\\sum\\frac{(-1)^n}{(2n+1)!}x^{2n}$ et $\\frac{e^x-1}x=\\sum_{n\\ge0}\\frac{x^n}{(n+1)!}$ : sommes de séries entières de rayon $+\\infty$, donc $\\mathcal C^\\infty$ sur $\\mathbb R$, valant $1$ en $0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calcul de somme : $\\sum_{n\\ge0}\\frac{x^n}{(2n)!}$ selon le signe de $x$.",
+    "reponse": "$x\\ge0$ : $\\operatorname{ch}\\sqrt x$ ; $x<0$ : $\\cos\\sqrt{-x}$ ; valeur $1$ en $0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calcul de $\\sum_{n\\ge2}\\frac{x^n}{n(n-1)}$.",
+    "reponse": "DES $\\frac1{n(n-1)}=\\frac1{n-1}-\\frac1n$ : somme $=(1-x)\\ln(1-x)+x$ pour $|x|<1$ ; vaut $1$ en $x=1$ et $2\\ln2-1$ en $x=-1$ (continuité, $\\sum\\frac1{n(n-1)}$ converge absolument)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calculer $\\sum nx^n$ et $\\sum n^2x^n$ ($|x|<1$).",
+    "reponse": "$\\sum nx^n=\\frac x{(1-x)^2}$ ; $\\sum n^2x^n=\\frac{x(1+x)}{(1-x)^3}$. En $x=\\frac12$ : $\\sum\\frac n{2^n}=2$ et $\\sum\\frac{n^2}{2^n}=6$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calculer $\\sum\\frac{(-1)^n}{2n+1}$ et $\\sum\\frac{(-1)^{n+1}}n$ ; difficulté.",
+    "reponse": "Valent $\\frac\\pi4$ (en $x=1$ dans $\\arctan$) et $\\ln2$ (en $x=1$ dans $\\ln(1+x)$). $\\sum|a_n|R^n$ diverge : il faut justifier la continuité en $1$ par le critère des séries alternées (convergence uniforme sur $[0,1]$ ; Abel radial hors programme)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calculer $\\int_0^1\\frac{\\ln(1-t)}t\\,dt$.",
+    "reponse": "$-\\sum\\frac1{n^2}=-\\frac{\\pi^2}6$. Justification : sur $[0,x]$, $x<1$, intégration terme à terme ($\\int_0^x=-\\sum\\frac{x^n}{n^2}$), puis $x\\to1^-$ par continuité de $\\sum\\frac{x^n}{n^2}$ sur $[-1,1]$ (CVN)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Résoudre $4xy''+2y'-y=0$ par série entière.",
+    "reponse": "$y=\\sum a_nx^n$ : $2(n+1)(2n+1)a_{n+1}=a_n$, donc $a_n=\\frac{a_0}{(2n)!}$, $R=+\\infty$ : $y=a_0\\sum\\frac{x^n}{(2n)!}$ ($=a_0\\operatorname{ch}\\sqrt x$ sur $\\mathbb R_+$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Fonction non DSE : trois exemples.",
+    "reponse": "$|x|$ (non dérivable en $0$), $\\sqrt x$ ou $\\ln x$ (non $\\mathcal C^\\infty$ en $0$), $e^{-1/x^2}$ prolongée par $0$ ($\\mathcal C^\\infty$ mais plate)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Rayon de $\\sum\\frac{z^n}{n^2}$, $\\sum n!z^n$ et $\\sum\\frac{z^n}{n!}$.",
+    "reponse": "$1$ ; $0$ ; $+\\infty$ (d'Alembert : quotients $\\to1$, $+\\infty$, $0$)."
+  }
+]
