@@ -1,0 +1,212 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Définition du moment magnétique d'une spire parcourue par $i$. Unité (corriger l'erreur du polycopié). Qu'est-ce qu'un dipôle magnétique ?",
+    "reponse": "$\\vec{\\mathcal M}=i\\vec S$ avec $\\vec S$ le vecteur surface orienté par la règle de la main droite selon le sens de $i$. Unité : $\\mathrm{A\\cdot m^2}$ (le polycopié écrit $\\mathrm{A\\cdot m^{-2}}$ : c'est une faute, $i$ en A fois $S$ en m²).\nUn dipôle magnétique est une distribution (spire, aimant, atome) dont le champ lointain est entièrement caractérisé par son seul moment $\\vec{\\mathcal M}$ : les lignes de champ sortent par la face « nord » et rentrent par la face « sud »."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comment caractérise-t-on un aimant permanent par analogie avec une spire ? Que dire de ses pôles ?",
+    "reponse": "Par son moment magnétique $\\vec{\\mathcal M}$, comme une spire : même allure de lignes de champ (dipôle). Les lignes de champ ressortent par le pôle nord et rentrent par le pôle sud (à l'extérieur de l'aimant) et se referment à l'intérieur : il n'existe pas de pôle isolé (monopôle), car $\\operatorname{div}\\vec B=0$ : les lignes de $\\vec B$ sont fermées."
+  },
+  {
+    "type": "Question",
+    "enonce": "Énergie potentielle d'interaction d'un dipôle $\\vec{\\mathcal M}$ dans un champ extérieur $\\vec B_{ext}$. Équilibres et stabilité selon l'angle $\\alpha$ entre $\\vec{\\mathcal M}$ et $\\vec B_{ext}$.",
+    "reponse": "$E_p=-\\vec{\\mathcal M}\\cdot\\vec B_{ext}=-\\mathcal MB_{ext}\\cos\\alpha$.\n- $\\alpha=0$ ($\\vec{\\mathcal M}$ parallèle à $\\vec B$) : $E_p=-\\mathcal MB$ minimale, équilibre stable.\n- $\\alpha=\\pi$ (antiparallèle) : $E_p=+\\mathcal MB$ maximale, équilibre instable.\nLe couple est nul aux deux positions ($\\frac{dE_p}{d\\alpha}=\\mathcal MB\\sin\\alpha=0$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Couple exercé par un champ extérieur sur un dipôle : expression vectorielle, norme, effet. Retrouver le résultat pour une spire rectangulaire de côtés $a$ (⟂ à l'axe de rotation) et $b$ dans un champ uniforme.",
+    "reponse": "$\\vec\\Gamma=\\vec{\\mathcal M}\\wedge\\vec B_{ext}$, de norme $\\mathcal MB\\sin\\alpha$ ; il tend à aligner $\\vec{\\mathcal M}$ sur $\\vec B_{ext}$ (réduit $\\alpha$).\nSpire : sur les deux côtés de longueur $a$ perpendiculaires au champ, les forces de Laplace $iaB$ sont opposées (résultante nulle, champ uniforme) et forment un couple de bras $b\\sin\\alpha$ : $\\Gamma=iaB\\,b\\sin\\alpha=(iab)B\\sin\\alpha=\\mathcal MB\\sin\\alpha$ avec $\\mathcal M=iab$. Les deux autres côtés ont des forces colinéaires avec l'axe, de moment nul."
+  },
+  {
+    "type": "Question",
+    "enonce": "Force exercée par un champ extérieur sur un dipôle : expression, cas où $\\vec{\\mathcal M}$ est aligné sur $\\vec B$, conséquence. Le champ uniforme exerce-t-il une force ?",
+    "reponse": "$\\vec F=-\\overrightarrow{\\operatorname{grad}}E_p=\\overrightarrow{\\operatorname{grad}}(\\vec{\\mathcal M}\\cdot\\vec B_{ext})$ (moment indépendant de la position).\nSi $\\vec{\\mathcal M}\\parallel\\vec B$ (équilibre atteint sous l'effet du couple) : $E_p=-\\mathcal MB$ et $\\vec F=\\mathcal M\\overrightarrow{\\operatorname{grad}}B_{ext}$ : le dipôle est attiré vers les zones de champ intense.\nChamp uniforme : $\\vec F=\\vec 0$ (seulement un couple). La force n'existe que si $\\vec B_{ext}$ est non uniforme. C'est pourquoi un aimant attire un morceau de fer (devenu aimanté, aligné) et qu'un électroaimant a des pièces polaires qui concentrent $B$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Modèle de Bohr : établir la relation $\\vec{\\mathcal M}=-\\frac e{2m_e}\\vec L$ pour l'électron de l'atome d'hydrogène.",
+    "reponse": "Électron de masse $m_e$, charge $-e$, orbite circulaire de rayon $a_B$ à la vitesse $v$, période $T=\\frac{2\\pi a_B}v$.\nBoucle de courant : $i=-\\frac eT$ (sens positif selon $\\theta$ croissant), surface $\\pi a_B^2$ : $\\vec{\\mathcal M}=i\\pi a_B^2\\vec u_z=-\\frac{e\\pi a_B^2}T\\vec u_z=-\\frac{e\\,va_B}2\\vec u_z$.\nMoment cinétique : $\\vec L=m_ea_Bv\\vec u_z$. Donc $\\vec{\\mathcal M}=-\\frac e{2m_e}\\vec L$ (rapport gyromagnétique orbital $-\\frac e{2m_e}$, indépendant de $a_B$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Magnéton de Bohr : définition, expression, valeur, et ce qu'il représente. Corriger les constantes erronées du polycopié.",
+    "reponse": "Avec $L=n\\hbar$ : $\\vec{\\mathcal M}=-n\\frac{e\\hbar}{2m_e}\\vec u_z$, donc $\\mu_B=\\frac{e\\hbar}{2m_e}\\approx9{,}3\\times10^{-24}\\ \\mathrm{A\\cdot m^2}$ (quantum de moment magnétique).\nVérification : $\\frac{1{,}6\\times10^{-19}\\times1{,}055\\times10^{-34}}{2\\times9{,}11\\times10^{-31}}\\approx9{,}27\\times10^{-24}$.\nErreur du polycopié : $h=6{,}63\\times10^{-34}\\ \\mathrm{J\\cdot s}$ (et non $10^{-24}$).\nMême si le modèle de Bohr est dépassé, $\\mu_B$ reste l'unité du moment magnétique électronique, y compris pour le spin."
+  },
+  {
+    "type": "Question",
+    "enonce": "Estimer l'aimantation de saturation du fer en supposant $\\approx2$ magnétons de Bohr par atome et $n\\approx8{,}5\\times10^{28}\\ \\mathrm{m^{-3}}$. Commenter.",
+    "reponse": "$M_{sat}\\approx n\\times2\\mu_B\\approx8{,}5\\times10^{28}\\times2\\times9{,}3\\times10^{-24}\\approx1{,}6\\times10^6\\ \\mathrm{A\\cdot m^{-1}}$, soit $\\mu_0M_{sat}\\approx2\\ \\mathrm{T}$. C'est bien l'ordre de grandeur mesuré (≈ $1{,}7\\times10^6\\ \\mathrm{A/m}$). (Hors polycopié : valeur de $n$ à retenir comme ordre de grandeur.) Cela montre que le magnétisme vient des moments atomiques tous alignés à saturation."
+  },
+  {
+    "type": "Question",
+    "enonce": "Définition de l'aimantation $\\vec M$ d'un milieu. Unité. Différence avec le moment $\\vec{\\mathcal M}$.",
+    "reponse": "$\\vec M(P)=\\frac{\\delta\\vec{\\mathcal M}}{d\\tau}$ : moment magnétique par unité de volume mésoscopique en $P$. Unité : $\\mathrm{A\\cdot m^{-1}}$ (même unité que $H$). $\\vec{\\mathcal M}$ (A·m²) est le moment d'un objet ; $\\vec M$ est un champ local. Pour un aimant uniformément aimanté de volume $V$ : $\\mathcal M=MV$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Courants liés : définition, ordre de grandeur de leur statut physique. Peut-on les mesurer avec un ampèremètre ?",
+    "reponse": "$\\vec j_{lié}=\\overrightarrow{\\operatorname{rot}}\\vec M$ : distribution de courants équivalente qui créerait le même champ que l'aimantation.\nNon mesurables : ce sont des courants « de boucles microscopiques » qui ne transportent pas de charges sur des distances macroscopiques (« vue de l'esprit »), seul leur champ existe. Seul $\\vec j_{libre}$ (électrons de conduction) peut être imposé par un générateur et mesuré. (La mécanique quantique explique d'ailleurs l'aimantation par le spin.)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Définir l'excitation magnétique $\\vec H$ à partir de Maxwell-Ampère dans un milieu aimanté.",
+    "reponse": "$\\overrightarrow{\\operatorname{rot}}\\vec B=\\mu_0(\\vec j_{libre}+\\vec j_{lié})$ avec $\\vec j_{lié}=\\overrightarrow{\\operatorname{rot}}\\vec M$ : $\\overrightarrow{\\operatorname{rot}}\\left(\\frac{\\vec B}{\\mu_0}-\\vec M\\right)=\\vec j_{libre}$.\nOn pose $\\vec H=\\frac{\\vec B}{\\mu_0}-\\vec M$, soit $\\vec B=\\mu_0(\\vec H+\\vec M)$. Alors $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ : les sources de $\\vec H$ sont les courants libres seuls ; les sources de $\\vec B$ sont les courants libres et l'aimantation."
+  },
+  {
+    "type": "Question",
+    "enonce": "Théorème d'Ampère dans un milieu magnétique : énoncé et démonstration. Quelles équations de Maxwell restent inchangées ?",
+    "reponse": "$\\oint_C\\vec H\\cdot d\\vec\\ell=I_{libre,S}$ (courants libres enlacés).\nPreuve : intégrer $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ sur une surface $S$ s'appuyant sur $C$ et utiliser Stokes.\nInchangées : $\\operatorname{div}\\vec B=0$ (Maxwell-Thomson, flux conservatif) et Maxwell-Faraday. Seule la loi d'Ampère est réécrite avec $\\vec H$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Quelles sont les unités de $\\vec B$, $\\vec H$, $\\vec M$, $\\mu$ et $\\mu_r$ ? Relation $B=\\mu_0\\mu_rH$ : à quelle condition ?",
+    "reponse": "$B$ : tesla. $H$ et $M$ : $\\mathrm{A\\cdot m^{-1}}$. $\\mu=\\mu_0\\mu_r$ : $\\mathrm{H\\cdot m^{-1}}$. $\\mu_r$ : sans dimension.\n$B=\\mu H$ vaut seulement pour un ferromagnétique doux non saturé et pour $H$ assez faible (milieu linéaire sans hystérésis notable). Pour un dur : aucune relation simple $B(H)$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Définition d'un milieu ferromagnétique. Matériaux usuels. Rôle de la température de Curie.",
+    "reponse": "Milieu pouvant présenter une aimantation $\\vec M\\ne\\vec 0$ en l'absence de champ extérieur. Usuels : fer, cobalt, nickel, et alliages.\nTempérature de Curie $T_C$ : au-delà, les propriétés ferromagnétiques disparaissent (transition ferro $\\to$ paramagnétique) : l'agitation thermique détruit l'alignement des moments. Un aimant chauffé au-delà de $T_C$ perd son aimantation."
+  },
+  {
+    "type": "Question",
+    "enonce": "Décrire le cycle d'hystérésis $M(H)$ : première aimantation, saturation, rémanence, excitation coercitive, retour. Que devient $B$ après saturation ?",
+    "reponse": "- Première aimantation (matériau vierge) : $M$ croît avec $H$ jusqu'à $M_{sat}$.\n- $H$ décroît : $M$ ne repasse pas par la même courbe (hystérésis) ; à $H=0$ on a l'aimantation rémanente $M_r\\ne0$ : le matériau est un aimant ($B_r$ champ rémanent).\n- $H<0$ : $M$ décroît et s'annule en $H=H_c$ (excitation coercitive) ; plus négatif, $M$ s'inverse jusqu'à $-M_{sat}$.\n- Retour symétrique.\nAprès saturation, $B=\\mu_0(H+M_{sat})$ : $B$ croît encore linéairement avec pente $\\mu_0$ (l'aimantation ne bouge plus).\nPhénomène non linéaire, mémoire du passé."
+  },
+  {
+    "type": "Question",
+    "enonce": "Différence entre cycle $M(H)$ et cycle $B(H)$ : lien et allure. Quel cycle est le plus utilisé en électrotechnique ?",
+    "reponse": "$B=\\mu_0(H+M)$ : le cycle $B(H)$ se déduit du cycle $M(H)$ en ajoutant $\\mu_0H$ (pente $\\mu_0$, très faible devant la pente du ferromagnétique : les deux cycles ont la même forme). On lit sur $B(H)$ le champ rémanent $B_r=\\mu_0M_r$ (en $H=0$) et l'excitation qui annule $B$ (très proche de $H_c$ car $\\mu_0H_c\\ll\\mu_0M_{sat}$). Le cycle $B(H)$ est utilisé pour les circuits magnétiques (flux et pertes)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Milieux ferromagnétiques durs et doux : cycles, propriétés, exemples, usages. Le mot « dur » concerne-t-il la dureté mécanique ?",
+    "reponse": "Aucun lien avec la dureté mécanique.\n- Dur : cycle large, grande rémanence et grand $H_c$ : garde son aimantation : aimants permanents. Exemples : alliages Alnico (Cu, Fe, Co, Ni, Al, Ti) ; $B_r$ jusqu'à $\\approx1{,}25$ T.\n- Doux : cycle très étroit, quasiment confondu avec la courbe de première aimantation ; $B\\approx\\mu H$ si pas de saturation ; très grande perméabilité $\\mu_r\\approx10^5$ : noyaux de bobines, transformateurs, électroaimants. Exemple : Permalloy (Fe-Ni).\nCycle fin = faibles pertes par hystérésis."
+  },
+  {
+    "type": "Question",
+    "enonce": "Perméabilité relative d'un ferromagnétique doux : définition et ordre de grandeur. Conséquence sur $B$ pour une même excitation.",
+    "reponse": "$\\mu_r=\\frac\\mu{\\mu_0}$ et $\\vec B=\\mu_0\\mu_r\\vec H$. Pour un doux : $\\mu_r\\approx10^5$. À même $H$, $B$ est $\\approx10^5$ fois plus grand que dans le vide ; autrement dit $M=(\\mu_r-1)H\\gg H$ : l'aimantation domine le champ."
+  },
+  {
+    "type": "Question",
+    "enonce": "Un matériau ferromagnétique canalise les lignes de champ : expliquer pourquoi. Pourquoi les lignes sont normales à l'interface ferro/entrefer ?",
+    "reponse": "Canalisation : $\\mu_r\\gg1$ rend le « chemin ferromagnétique » beaucoup plus perméable (analogue d'un fil de faible résistance), les lignes de $\\vec B$ y restent confinées et sortent peu (flux de fuite négligeable).\nNormalité à l'interface (admise dans le polycopié, justification) : sans courant surfacique libre, la composante tangentielle de $\\vec H$ est continue. Dans le ferro, $H_t=B_t/(\\mu_0\\mu_r)$ est minuscule, donc dans l'entrefer $H_{t}\\approx0$, d'où $B_t=\\mu_0H_t\\approx0$ : $\\vec B$ est normal à l'interface."
+  },
+  {
+    "type": "Question",
+    "enonce": "Analogie circuit magnétique / circuit électrique : donner les correspondances.",
+    "reponse": "Courant électrique $i$ $\\leftrightarrow$ flux magnétique $\\phi$ ; tension (f.é.m.) $\\leftrightarrow$ force magnétomotrice $Ni$ ; conductivité $\\gamma\\leftrightarrow$ perméabilité $\\mu$ ; résistance $R=\\frac\\ell{\\gamma S}\\leftrightarrow$ réluctance $\\mathcal R=\\frac\\ell{\\mu S}$ ; loi des mailles $\\leftrightarrow$ théorème d'Ampère $\\sum H_k\\ell_k=Ni$ ; loi des nœuds $\\leftrightarrow$ conservation du flux $\\operatorname{div}\\vec B=0$. Dans les deux cas le ferromagnétique joue le rôle du fil conducteur."
+  },
+  {
+    "type": "Question",
+    "enonce": "Bobine toroïdale à noyau ferromagnétique doux : établir $H$, $B$, le flux et l'inductance $L$. Hypothèses. Comparaison avec la bobine sans noyau.",
+    "reponse": "Hypothèses : doux non saturé ; $B,H$ uniformes dans le matériau ; pas de fuite ; toutes les lignes de longueur $\\ell$ ; section $S$.\nAmpère sur une ligne de champ : $H\\ell=Ni$, soit $H=\\frac{Ni}\\ell$. Alors $B=\\mu_0\\mu_rH=\\frac{\\mu_0\\mu_rNi}\\ell$.\nFlux total : $\\phi=NBS=\\frac{\\mu_0\\mu_rN^2S}\\ell i$, donc $L=\\frac{\\mu_0\\mu_rN^2S}\\ell$.\nSans noyau : $L'=\\frac{\\mu_0N^2S}\\ell$, donc $L=\\mu_rL'\\approx10^5L'$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Retrouver la densité volumique d'énergie magnétique dans un ferromagnétique doux non saturé. Autres écritures.",
+    "reponse": "$E_B=\\frac12Li^2$ avec $L=\\frac{\\mu_0\\mu_rN^2S}\\ell$ et $i=\\frac{H\\ell}N=\\frac{B\\ell}{\\mu_0\\mu_rN}$ : $E_B=\\frac12\\frac{\\mu_0\\mu_rN^2S}\\ell\\frac{B^2\\ell^2}{\\mu_0^2\\mu_r^2N^2}=\\frac{B^2}{2\\mu_0\\mu_r}S\\ell$.\nDensité : $w=\\frac{B^2}{2\\mu_0\\mu_r}=\\frac{B^2}{2\\mu}=\\frac12BH=\\frac12\\mu H^2$. Valable seulement sans saturation (linéaire). Dans l'air, $w=\\frac{B^2}{2\\mu_0}$ : à même $B$, bien plus d'énergie stockée par m³ dans l'entrefer que dans le fer ($\\mu_r$ fois plus)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Électroaimant avec entrefer : établir $B_f=B_e$ puis la relation donnant $B_f$ par le théorème d'Ampère dans le cas doux non saturé. Approximation et résultat.",
+    "reponse": "Conservation du flux avec même section $S$ : $B_fS=B_eS$, donc $B_f=B_e$.\nAmpère : $H_f\\ell+H_ee=Ni$ avec $H_e=\\frac{B_e}{\\mu_0}$ et $H_f=\\frac{B_f}{\\mu_0\\mu_r}$ : $\\frac{B_f}{\\mu_0}\\left(\\frac\\ell{\\mu_r}+e\\right)=Ni$, donc $B_f=\\frac{\\mu_0Ni}{\\frac\\ell{\\mu_r}+e}$.\nComme $\\mu_r\\approx10^5$, souvent $\\frac\\ell{\\mu_r}\\ll e$ : $B_f=B_e\\approx\\frac{\\mu_0Ni}e$. On obtient un champ intense en diminuant $e$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Application numérique : $N=1000$, $i=1$ A, $\\ell=0{,}5$ m, $\\mu_r=10^5$, entrefer $e=1$ mm. Calculer $B_e$ ; vérifier l'approximation ; calculer $H_f$ et la part de $Ni$ prise par le fer.",
+    "reponse": "$\\frac\\ell{\\mu_r}=5\\times10^{-6}$ m $\\ll e=10^{-3}$ m : correction de $0{,}5\\%$. $B_e\\approx\\frac{4\\pi\\times10^{-7}\\times1000\\times1}{10^{-3}}\\approx1{,}26$ T (exactement $\\approx1{,}25$ T avec la correction).\n$H_f=\\frac{B_f}{\\mu_0\\mu_r}\\approx\\frac{1{,}26}{4\\pi\\times10^{-7}\\times10^5}\\approx10\\ \\mathrm{A/m}$, soit $H_f\\ell\\approx5$ A (sur $Ni=1000$ A) : presque toute la force magnétomotrice « tombe » dans l'entrefer (diviseur de tension : réluctance du gap $\\gg$ celle du fer).\nVérification : $H_ee\\approx\\frac{1{,}26}{4\\pi\\times10^{-7}}\\times10^{-3}\\approx1000$ A ✓."
+  },
+  {
+    "type": "Question",
+    "enonce": "Électroaimant avec ferromagnétique dur : comment trouve-t-on $B_f$ ? Pourquoi y a-t-il plusieurs solutions ?",
+    "reponse": "Aucune relation simple $B(H)$ : résolution graphique. Intersection du cycle $B(H)$ avec la droite de charge $H_f\\ell+\\frac{B_fe}{\\mu_0}=Ni$, soit $B_f=\\frac{\\mu_0}e(Ni-H_f\\ell)$ (pente négative $-\\frac{\\mu_0\\ell}e$, ordonnée à l'origine $\\frac{\\mu_0Ni}e$).\nPlusieurs intersections possibles (le cycle est multivalué en $H$) : le point de fonctionnement dépend de l'histoire du matériau, il faut connaître son passé magnétique. Pour $i=0$, la droite passe par l'origine et coupe le cycle sur la branche décroissante : $B_f$ inférieur à $B_r$ (champ de démagnétisation de l'entrefer)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Force portante d'un électroaimant de levage (hors polycopié, classique) : à partir de la densité d'énergie dans l'entrefer.",
+    "reponse": "Un entrefer de section $S$ et d'épaisseur $e$ stocke $E=\\frac{B^2}{2\\mu_0}Se$ (flux $\\phi=BS$ imposé). Travaux virtuels à flux constant : $F=-\\frac{dE}{de}\\Big|_\\phi$, d'où pour un entrefer $|F|=\\frac{B^2S}{2\\mu_0}$ (attractive). Pour deux entrefers de même section, $F=\\frac{B^2S}{\\mu_0}$.\nOrdre de grandeur : $B=1$ T : pression magnétique $\\frac{B^2}{2\\mu_0}\\approx4\\times10^5$ Pa soit $\\approx40$ N/cm²."
+  },
+  {
+    "type": "Question",
+    "enonce": "Puissance consommée par la bobine à noyau : établir $p=S\\ell H\\frac{dB}{dt}$ puis la puissance moyenne en fonction de l'aire du cycle.",
+    "reponse": "Convention récepteur : $v=\\frac{d\\phi}{dt}=NS\\frac{dB}{dt}$ (pas de signe $-$). Ampère : $H\\ell=Ni$, soit $i=\\frac{H\\ell}N$.\n$p=vi=NS\\frac{dB}{dt}\\frac{H\\ell}N=S\\ell H\\frac{dB}{dt}$.\nMoyenne sur une période : $P=\\frac{S\\ell}T\\int_0^TH\\frac{dB}{dt}dt=\\frac{S\\ell}T\\oint H\\,dB=f\\,S\\ell\\,A$, où $A=\\oint H\\,dB$ est l'aire du cycle $B(H)$ (en J·m⁻³)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pertes fer par hystérésis : formule, interprétation de l'unité de $A$, comment les réduire ? Application numérique.",
+    "reponse": "$P_{hyst}=V\\,f\\,A$ avec $V$ le volume du ferromagnétique, $f$ la fréquence, $A$ l'aire du cycle. $A$ s'exprime en $\\mathrm{T\\cdot A/m}=\\mathrm{J/m^3}$ : énergie dissipée par m³ et par cycle ; $VA$ est l'énergie perdue par cycle.\nRéduction : matériau doux (cycle fin).\nExemple : $V=10^{-3}\\ \\mathrm{m^3}$, $f=50$ Hz, $A=200\\ \\mathrm{J/m^3}$ : $P=10^{-3}\\times50\\times200=10$ W."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pertes fer par courants de Foucault : origine, et deux moyens de les limiter. Pourquoi le feuilletage marche ?",
+    "reponse": "Origine : $\\vec B$ variable $\\Rightarrow$ $\\overrightarrow{\\operatorname{rot}}\\vec E=-\\frac{\\partial\\vec B}{\\partial t}$ crée un champ électrique induit ; le matériau étant conducteur, $\\vec j=\\gamma\\vec E$ circule en boucles dans le volume (courants de Foucault) et dissipe par effet Joule.\nRemèdes : (i) matériaux isolants (ferrites) ; (ii) feuilletage : tôles minces isolées entre elles, perpendiculaires aux boucles : les boucles de courant sont limitées à la section d'une tôle, le flux qu'elles embrassent est faible, donc les f.é.m. induites et le courant aussi.\nRésultat classique (hors polycopié) : $P_F\\propto\\gamma\\,e_{tôle}^2f^2B_{max}^2$, donc diviser l'épaisseur par 10 divise $P_F$ par 100."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pertes cuivre : définition, expression, comparaison avec les pertes fer.",
+    "reponse": "Pertes par effet Joule dans le bobinage : $P_J=Ri_{eff}^2$ ($R$ résistance du fil de cuivre). A priori impossibles à éliminer (on peut augmenter la section de fil ou diminuer la longueur). Les pertes fer (hystérésis + Foucault) sont dans le noyau ; les pertes cuivre dans les enroulements. Bilan : $P_{tot}=P_{hyst}+P_{Foucault}+P_{cuivre}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi $L=\\mu_r L'$ est-il valable seulement en régime non saturé ? Que se passe-t-il à saturation ?",
+    "reponse": "Au-delà de $M_{sat}$ l'aimantation n'augmente plus : $B=\\mu_0(H+M_{sat})$ croît seulement avec pente $\\mu_0$, donc $\\mu_{diff}=\\frac{dB}{dH}\\to\\mu_0$. L'inductance différentielle s'effondre vers $L'=\\frac{\\mu_0N^2S}\\ell$ et le flux $\\phi=NBS$ plafonne ($B\\lesssim1$ à $2$ T). Le courant n'est alors plus limité par $L\\omega$ (appel de courant), d'où l'importance de rester sous la saturation dans un transformateur."
+  },
+  {
+    "type": "Question",
+    "enonce": "Trick : dans un circuit magnétique avec entrefer, pourquoi une fente d'air même fine réduit-elle fortement l'inductance ? Calculer le facteur pour $e=1$ mm, $\\ell=0{,}5$ m, $\\mu_r=10^5$.",
+    "reponse": "Avec entrefer : $L=\\frac{\\mu_0N^2S}{\\frac\\ell{\\mu_r}+e}$ (flux $\\phi=NBS$, $B=\\frac{\\mu_0Ni}{\\ell/\\mu_r+e}$). Le terme $e$ remplace $\\ell$ pour l'air : la longueur équivalente d'air $e$ pèse $\\mu_r$ fois plus que la même longueur de fer.\nSans entrefer : $L_0=\\frac{\\mu_0\\mu_rN^2S}\\ell$. Rapport : $\\frac L{L_0}=\\frac{\\ell/\\mu_r}{\\ell/\\mu_r+e}=\\frac{5\\times10^{-6}}{5\\times10^{-6}+10^{-3}}\\approx5\\times10^{-3}$ : l'inductance est divisée par $\\approx200$ par un entrefer d'1 mm."
+  },
+  {
+    "type": "Question",
+    "enonce": "Un dipôle magnétique est abandonné dans un champ non uniforme avec $\\vec{\\mathcal M}$ non aligné : décrire qualitativement le mouvement (couple puis force).",
+    "reponse": "Le couple $\\vec\\Gamma=\\vec{\\mathcal M}\\wedge\\vec B$ fait tourner le dipôle vers l'alignement avec $\\vec B$ (oscillations amorties en présence de frottement). Une fois aligné, $\\vec F=\\mathcal M\\overrightarrow{\\operatorname{grad}}B$ l'attire vers les zones de champ fort. Si $\\vec{\\mathcal M}$ est antialigné (équilibre instable), il est repoussé vers les zones de champ faible puis bascule à la moindre perturbation."
+  },
+  {
+    "type": "Question",
+    "enonce": "Trick de colle : en champ uniforme, quelle est la résultante des forces sur une spire ? Pourquoi alors l'énergie $-\\vec{\\mathcal M}\\cdot\\vec B$ intervient ?",
+    "reponse": "Résultante nulle (la somme $i\\oint d\\vec\\ell\\wedge\\vec B=i\\left(\\oint d\\vec\\ell\\right)\\wedge\\vec B=\\vec0$ pour $\\vec B$ uniforme et contour fermé). Reste le couple. L'énergie $-\\vec{\\mathcal M}\\cdot\\vec B$ dépend de l'orientation donc elle rend compte du couple ($\\Gamma=-\\frac{dE_p}{d\\alpha}$) même sans force."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le moment magnétique d'une spire s'exprime en $\\mathrm{A\\cdot m^{-2}}$. »",
+    "reponse": "Faux : en $\\mathrm{A\\cdot m^2}$ ($i\\times S$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Les sources de $\\vec H$ sont les courants libres et l'aimantation. »",
+    "reponse": "Faux. $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ : les sources de $\\vec H$ (au sens du rotationnel) sont uniquement les courants libres. Ce sont les sources de $\\vec B$ qui comprennent aussi l'aimantation. Attention : $\\operatorname{div}\\vec H=-\\operatorname{div}\\vec M\\ne0$ en général, donc $\\vec H$ n'est pas à flux conservatif ; c'est $\\vec B$ qui l'est."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Un ferromagnétique doux est mécaniquement mou et un dur est mécaniquement dur. »",
+    "reponse": "Faux : « dur/doux » ne concerne que la largeur du cycle d'hystérésis, sans rapport avec la dureté mécanique."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Pour un ferromagnétique, $B=\\mu_0\\mu_rH$ toujours. »",
+    "reponse": "Faux : seulement pour un ferromagnétique doux, non saturé et à excitation assez faible. Pour un dur, ou en saturation, la relation est non linéaire et multivaluée (hystérésis)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Dans un électroaimant à entrefer fin, $B_e\\approx\\mu_0Ni/e$ quelle que soit la valeur de $\\mu_r$. »",
+    "reponse": "Faux : cette approximation exige $\\frac\\ell{\\mu_r}\\ll e$. Formule générale : $B=\\frac{\\mu_0Ni}{\\ell/\\mu_r+e}$. Elle est excellente pour $\\mu_r\\sim10^5$ et $e\\sim$ mm, mais ne vaut plus si $e\\to0$ ($B\\to\\frac{\\mu_0\\mu_rNi}\\ell$) ni pour $\\mu_r$ modéré."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Un champ magnétique uniforme exerce une force sur un dipôle magnétique. »",
+    "reponse": "Faux : seulement un couple. La force $\\vec F=\\overrightarrow{\\operatorname{grad}}(\\vec{\\mathcal M}\\cdot\\vec B)$ est nulle si $\\vec B$ est uniforme."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Pour réduire les pertes par hystérésis on utilise un matériau dur. »",
+    "reponse": "Faux : on veut une aire de cycle faible, donc un matériau doux. Le dur (grand cycle) sert pour les aimants permanents, où l'on veut conserver l'aimantation."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Les pertes par courants de Foucault diminuent si on remplace un noyau massif par un empilement de tôles isolées. »",
+    "reponse": "Vrai : les tôles limitent la taille des boucles de courant, donc le flux embrassé, la f.é.m. induite et la dissipation Joule. (Ce que les isolants ou ferrites font aussi par la faible conductivité.) Elles ne réduisent pas les pertes par hystérésis, qui ne dépendent que de l'aire du cycle."
+  }
+]

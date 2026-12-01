@@ -6621,7 +6621,13 @@
               "path": "Physique/ARQS Induction/TD",
               "description": "",
               "children": [],
-              "files": [],
+              "files": [
+                {
+                  "name": "TD15_ARQS_magnetique_induction.pdf",
+                  "path": "Physique/ARQS%20Induction/TD/TD15_ARQS_magnetique_induction.pdf",
+                  "corrige": false
+                }
+              ],
               "questions": [],
               "questionSets": [],
               "hasQuestions": false,
@@ -8414,9 +8420,437 @@
             }
           ],
           "files": [],
-          "questions": [],
-          "questionSets": [],
-          "hasQuestions": false,
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Définition du moment magnétique d'une spire parcourue par $i$. Unité (corriger l'erreur du polycopié). Qu'est-ce qu'un dipôle magnétique ?",
+              "reponse": "$\\vec{\\mathcal M}=i\\vec S$ avec $\\vec S$ le vecteur surface orienté par la règle de la main droite selon le sens de $i$. Unité : $\\mathrm{A\\cdot m^2}$ (le polycopié écrit $\\mathrm{A\\cdot m^{-2}}$ : c'est une faute, $i$ en A fois $S$ en m²).\nUn dipôle magnétique est une distribution (spire, aimant, atome) dont le champ lointain est entièrement caractérisé par son seul moment $\\vec{\\mathcal M}$ : les lignes de champ sortent par la face « nord » et rentrent par la face « sud »."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comment caractérise-t-on un aimant permanent par analogie avec une spire ? Que dire de ses pôles ?",
+              "reponse": "Par son moment magnétique $\\vec{\\mathcal M}$, comme une spire : même allure de lignes de champ (dipôle). Les lignes de champ ressortent par le pôle nord et rentrent par le pôle sud (à l'extérieur de l'aimant) et se referment à l'intérieur : il n'existe pas de pôle isolé (monopôle), car $\\operatorname{div}\\vec B=0$ : les lignes de $\\vec B$ sont fermées."
+            },
+            {
+              "type": "Question",
+              "enonce": "Énergie potentielle d'interaction d'un dipôle $\\vec{\\mathcal M}$ dans un champ extérieur $\\vec B_{ext}$. Équilibres et stabilité selon l'angle $\\alpha$ entre $\\vec{\\mathcal M}$ et $\\vec B_{ext}$.",
+              "reponse": "$E_p=-\\vec{\\mathcal M}\\cdot\\vec B_{ext}=-\\mathcal MB_{ext}\\cos\\alpha$.\n- $\\alpha=0$ ($\\vec{\\mathcal M}$ parallèle à $\\vec B$) : $E_p=-\\mathcal MB$ minimale, équilibre stable.\n- $\\alpha=\\pi$ (antiparallèle) : $E_p=+\\mathcal MB$ maximale, équilibre instable.\nLe couple est nul aux deux positions ($\\frac{dE_p}{d\\alpha}=\\mathcal MB\\sin\\alpha=0$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Couple exercé par un champ extérieur sur un dipôle : expression vectorielle, norme, effet. Retrouver le résultat pour une spire rectangulaire de côtés $a$ (⟂ à l'axe de rotation) et $b$ dans un champ uniforme.",
+              "reponse": "$\\vec\\Gamma=\\vec{\\mathcal M}\\wedge\\vec B_{ext}$, de norme $\\mathcal MB\\sin\\alpha$ ; il tend à aligner $\\vec{\\mathcal M}$ sur $\\vec B_{ext}$ (réduit $\\alpha$).\nSpire : sur les deux côtés de longueur $a$ perpendiculaires au champ, les forces de Laplace $iaB$ sont opposées (résultante nulle, champ uniforme) et forment un couple de bras $b\\sin\\alpha$ : $\\Gamma=iaB\\,b\\sin\\alpha=(iab)B\\sin\\alpha=\\mathcal MB\\sin\\alpha$ avec $\\mathcal M=iab$. Les deux autres côtés ont des forces colinéaires avec l'axe, de moment nul."
+            },
+            {
+              "type": "Question",
+              "enonce": "Force exercée par un champ extérieur sur un dipôle : expression, cas où $\\vec{\\mathcal M}$ est aligné sur $\\vec B$, conséquence. Le champ uniforme exerce-t-il une force ?",
+              "reponse": "$\\vec F=-\\overrightarrow{\\operatorname{grad}}E_p=\\overrightarrow{\\operatorname{grad}}(\\vec{\\mathcal M}\\cdot\\vec B_{ext})$ (moment indépendant de la position).\nSi $\\vec{\\mathcal M}\\parallel\\vec B$ (équilibre atteint sous l'effet du couple) : $E_p=-\\mathcal MB$ et $\\vec F=\\mathcal M\\overrightarrow{\\operatorname{grad}}B_{ext}$ : le dipôle est attiré vers les zones de champ intense.\nChamp uniforme : $\\vec F=\\vec 0$ (seulement un couple). La force n'existe que si $\\vec B_{ext}$ est non uniforme. C'est pourquoi un aimant attire un morceau de fer (devenu aimanté, aligné) et qu'un électroaimant a des pièces polaires qui concentrent $B$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Modèle de Bohr : établir la relation $\\vec{\\mathcal M}=-\\frac e{2m_e}\\vec L$ pour l'électron de l'atome d'hydrogène.",
+              "reponse": "Électron de masse $m_e$, charge $-e$, orbite circulaire de rayon $a_B$ à la vitesse $v$, période $T=\\frac{2\\pi a_B}v$.\nBoucle de courant : $i=-\\frac eT$ (sens positif selon $\\theta$ croissant), surface $\\pi a_B^2$ : $\\vec{\\mathcal M}=i\\pi a_B^2\\vec u_z=-\\frac{e\\pi a_B^2}T\\vec u_z=-\\frac{e\\,va_B}2\\vec u_z$.\nMoment cinétique : $\\vec L=m_ea_Bv\\vec u_z$. Donc $\\vec{\\mathcal M}=-\\frac e{2m_e}\\vec L$ (rapport gyromagnétique orbital $-\\frac e{2m_e}$, indépendant de $a_B$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Magnéton de Bohr : définition, expression, valeur, et ce qu'il représente. Corriger les constantes erronées du polycopié.",
+              "reponse": "Avec $L=n\\hbar$ : $\\vec{\\mathcal M}=-n\\frac{e\\hbar}{2m_e}\\vec u_z$, donc $\\mu_B=\\frac{e\\hbar}{2m_e}\\approx9{,}3\\times10^{-24}\\ \\mathrm{A\\cdot m^2}$ (quantum de moment magnétique).\nVérification : $\\frac{1{,}6\\times10^{-19}\\times1{,}055\\times10^{-34}}{2\\times9{,}11\\times10^{-31}}\\approx9{,}27\\times10^{-24}$.\nErreur du polycopié : $h=6{,}63\\times10^{-34}\\ \\mathrm{J\\cdot s}$ (et non $10^{-24}$).\nMême si le modèle de Bohr est dépassé, $\\mu_B$ reste l'unité du moment magnétique électronique, y compris pour le spin."
+            },
+            {
+              "type": "Question",
+              "enonce": "Estimer l'aimantation de saturation du fer en supposant $\\approx2$ magnétons de Bohr par atome et $n\\approx8{,}5\\times10^{28}\\ \\mathrm{m^{-3}}$. Commenter.",
+              "reponse": "$M_{sat}\\approx n\\times2\\mu_B\\approx8{,}5\\times10^{28}\\times2\\times9{,}3\\times10^{-24}\\approx1{,}6\\times10^6\\ \\mathrm{A\\cdot m^{-1}}$, soit $\\mu_0M_{sat}\\approx2\\ \\mathrm{T}$. C'est bien l'ordre de grandeur mesuré (≈ $1{,}7\\times10^6\\ \\mathrm{A/m}$). (Hors polycopié : valeur de $n$ à retenir comme ordre de grandeur.) Cela montre que le magnétisme vient des moments atomiques tous alignés à saturation."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition de l'aimantation $\\vec M$ d'un milieu. Unité. Différence avec le moment $\\vec{\\mathcal M}$.",
+              "reponse": "$\\vec M(P)=\\frac{\\delta\\vec{\\mathcal M}}{d\\tau}$ : moment magnétique par unité de volume mésoscopique en $P$. Unité : $\\mathrm{A\\cdot m^{-1}}$ (même unité que $H$). $\\vec{\\mathcal M}$ (A·m²) est le moment d'un objet ; $\\vec M$ est un champ local. Pour un aimant uniformément aimanté de volume $V$ : $\\mathcal M=MV$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Courants liés : définition, ordre de grandeur de leur statut physique. Peut-on les mesurer avec un ampèremètre ?",
+              "reponse": "$\\vec j_{lié}=\\overrightarrow{\\operatorname{rot}}\\vec M$ : distribution de courants équivalente qui créerait le même champ que l'aimantation.\nNon mesurables : ce sont des courants « de boucles microscopiques » qui ne transportent pas de charges sur des distances macroscopiques (« vue de l'esprit »), seul leur champ existe. Seul $\\vec j_{libre}$ (électrons de conduction) peut être imposé par un générateur et mesuré. (La mécanique quantique explique d'ailleurs l'aimantation par le spin.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Définir l'excitation magnétique $\\vec H$ à partir de Maxwell-Ampère dans un milieu aimanté.",
+              "reponse": "$\\overrightarrow{\\operatorname{rot}}\\vec B=\\mu_0(\\vec j_{libre}+\\vec j_{lié})$ avec $\\vec j_{lié}=\\overrightarrow{\\operatorname{rot}}\\vec M$ : $\\overrightarrow{\\operatorname{rot}}\\left(\\frac{\\vec B}{\\mu_0}-\\vec M\\right)=\\vec j_{libre}$.\nOn pose $\\vec H=\\frac{\\vec B}{\\mu_0}-\\vec M$, soit $\\vec B=\\mu_0(\\vec H+\\vec M)$. Alors $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ : les sources de $\\vec H$ sont les courants libres seuls ; les sources de $\\vec B$ sont les courants libres et l'aimantation."
+            },
+            {
+              "type": "Question",
+              "enonce": "Théorème d'Ampère dans un milieu magnétique : énoncé et démonstration. Quelles équations de Maxwell restent inchangées ?",
+              "reponse": "$\\oint_C\\vec H\\cdot d\\vec\\ell=I_{libre,S}$ (courants libres enlacés).\nPreuve : intégrer $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ sur une surface $S$ s'appuyant sur $C$ et utiliser Stokes.\nInchangées : $\\operatorname{div}\\vec B=0$ (Maxwell-Thomson, flux conservatif) et Maxwell-Faraday. Seule la loi d'Ampère est réécrite avec $\\vec H$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Quelles sont les unités de $\\vec B$, $\\vec H$, $\\vec M$, $\\mu$ et $\\mu_r$ ? Relation $B=\\mu_0\\mu_rH$ : à quelle condition ?",
+              "reponse": "$B$ : tesla. $H$ et $M$ : $\\mathrm{A\\cdot m^{-1}}$. $\\mu=\\mu_0\\mu_r$ : $\\mathrm{H\\cdot m^{-1}}$. $\\mu_r$ : sans dimension.\n$B=\\mu H$ vaut seulement pour un ferromagnétique doux non saturé et pour $H$ assez faible (milieu linéaire sans hystérésis notable). Pour un dur : aucune relation simple $B(H)$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition d'un milieu ferromagnétique. Matériaux usuels. Rôle de la température de Curie.",
+              "reponse": "Milieu pouvant présenter une aimantation $\\vec M\\ne\\vec 0$ en l'absence de champ extérieur. Usuels : fer, cobalt, nickel, et alliages.\nTempérature de Curie $T_C$ : au-delà, les propriétés ferromagnétiques disparaissent (transition ferro $\\to$ paramagnétique) : l'agitation thermique détruit l'alignement des moments. Un aimant chauffé au-delà de $T_C$ perd son aimantation."
+            },
+            {
+              "type": "Question",
+              "enonce": "Décrire le cycle d'hystérésis $M(H)$ : première aimantation, saturation, rémanence, excitation coercitive, retour. Que devient $B$ après saturation ?",
+              "reponse": "- Première aimantation (matériau vierge) : $M$ croît avec $H$ jusqu'à $M_{sat}$.\n- $H$ décroît : $M$ ne repasse pas par la même courbe (hystérésis) ; à $H=0$ on a l'aimantation rémanente $M_r\\ne0$ : le matériau est un aimant ($B_r$ champ rémanent).\n- $H<0$ : $M$ décroît et s'annule en $H=H_c$ (excitation coercitive) ; plus négatif, $M$ s'inverse jusqu'à $-M_{sat}$.\n- Retour symétrique.\nAprès saturation, $B=\\mu_0(H+M_{sat})$ : $B$ croît encore linéairement avec pente $\\mu_0$ (l'aimantation ne bouge plus).\nPhénomène non linéaire, mémoire du passé."
+            },
+            {
+              "type": "Question",
+              "enonce": "Différence entre cycle $M(H)$ et cycle $B(H)$ : lien et allure. Quel cycle est le plus utilisé en électrotechnique ?",
+              "reponse": "$B=\\mu_0(H+M)$ : le cycle $B(H)$ se déduit du cycle $M(H)$ en ajoutant $\\mu_0H$ (pente $\\mu_0$, très faible devant la pente du ferromagnétique : les deux cycles ont la même forme). On lit sur $B(H)$ le champ rémanent $B_r=\\mu_0M_r$ (en $H=0$) et l'excitation qui annule $B$ (très proche de $H_c$ car $\\mu_0H_c\\ll\\mu_0M_{sat}$). Le cycle $B(H)$ est utilisé pour les circuits magnétiques (flux et pertes)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Milieux ferromagnétiques durs et doux : cycles, propriétés, exemples, usages. Le mot « dur » concerne-t-il la dureté mécanique ?",
+              "reponse": "Aucun lien avec la dureté mécanique.\n- Dur : cycle large, grande rémanence et grand $H_c$ : garde son aimantation : aimants permanents. Exemples : alliages Alnico (Cu, Fe, Co, Ni, Al, Ti) ; $B_r$ jusqu'à $\\approx1{,}25$ T.\n- Doux : cycle très étroit, quasiment confondu avec la courbe de première aimantation ; $B\\approx\\mu H$ si pas de saturation ; très grande perméabilité $\\mu_r\\approx10^5$ : noyaux de bobines, transformateurs, électroaimants. Exemple : Permalloy (Fe-Ni).\nCycle fin = faibles pertes par hystérésis."
+            },
+            {
+              "type": "Question",
+              "enonce": "Perméabilité relative d'un ferromagnétique doux : définition et ordre de grandeur. Conséquence sur $B$ pour une même excitation.",
+              "reponse": "$\\mu_r=\\frac\\mu{\\mu_0}$ et $\\vec B=\\mu_0\\mu_r\\vec H$. Pour un doux : $\\mu_r\\approx10^5$. À même $H$, $B$ est $\\approx10^5$ fois plus grand que dans le vide ; autrement dit $M=(\\mu_r-1)H\\gg H$ : l'aimantation domine le champ."
+            },
+            {
+              "type": "Question",
+              "enonce": "Un matériau ferromagnétique canalise les lignes de champ : expliquer pourquoi. Pourquoi les lignes sont normales à l'interface ferro/entrefer ?",
+              "reponse": "Canalisation : $\\mu_r\\gg1$ rend le « chemin ferromagnétique » beaucoup plus perméable (analogue d'un fil de faible résistance), les lignes de $\\vec B$ y restent confinées et sortent peu (flux de fuite négligeable).\nNormalité à l'interface (admise dans le polycopié, justification) : sans courant surfacique libre, la composante tangentielle de $\\vec H$ est continue. Dans le ferro, $H_t=B_t/(\\mu_0\\mu_r)$ est minuscule, donc dans l'entrefer $H_{t}\\approx0$, d'où $B_t=\\mu_0H_t\\approx0$ : $\\vec B$ est normal à l'interface."
+            },
+            {
+              "type": "Question",
+              "enonce": "Analogie circuit magnétique / circuit électrique : donner les correspondances.",
+              "reponse": "Courant électrique $i$ $\\leftrightarrow$ flux magnétique $\\phi$ ; tension (f.é.m.) $\\leftrightarrow$ force magnétomotrice $Ni$ ; conductivité $\\gamma\\leftrightarrow$ perméabilité $\\mu$ ; résistance $R=\\frac\\ell{\\gamma S}\\leftrightarrow$ réluctance $\\mathcal R=\\frac\\ell{\\mu S}$ ; loi des mailles $\\leftrightarrow$ théorème d'Ampère $\\sum H_k\\ell_k=Ni$ ; loi des nœuds $\\leftrightarrow$ conservation du flux $\\operatorname{div}\\vec B=0$. Dans les deux cas le ferromagnétique joue le rôle du fil conducteur."
+            },
+            {
+              "type": "Question",
+              "enonce": "Bobine toroïdale à noyau ferromagnétique doux : établir $H$, $B$, le flux et l'inductance $L$. Hypothèses. Comparaison avec la bobine sans noyau.",
+              "reponse": "Hypothèses : doux non saturé ; $B,H$ uniformes dans le matériau ; pas de fuite ; toutes les lignes de longueur $\\ell$ ; section $S$.\nAmpère sur une ligne de champ : $H\\ell=Ni$, soit $H=\\frac{Ni}\\ell$. Alors $B=\\mu_0\\mu_rH=\\frac{\\mu_0\\mu_rNi}\\ell$.\nFlux total : $\\phi=NBS=\\frac{\\mu_0\\mu_rN^2S}\\ell i$, donc $L=\\frac{\\mu_0\\mu_rN^2S}\\ell$.\nSans noyau : $L'=\\frac{\\mu_0N^2S}\\ell$, donc $L=\\mu_rL'\\approx10^5L'$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Retrouver la densité volumique d'énergie magnétique dans un ferromagnétique doux non saturé. Autres écritures.",
+              "reponse": "$E_B=\\frac12Li^2$ avec $L=\\frac{\\mu_0\\mu_rN^2S}\\ell$ et $i=\\frac{H\\ell}N=\\frac{B\\ell}{\\mu_0\\mu_rN}$ : $E_B=\\frac12\\frac{\\mu_0\\mu_rN^2S}\\ell\\frac{B^2\\ell^2}{\\mu_0^2\\mu_r^2N^2}=\\frac{B^2}{2\\mu_0\\mu_r}S\\ell$.\nDensité : $w=\\frac{B^2}{2\\mu_0\\mu_r}=\\frac{B^2}{2\\mu}=\\frac12BH=\\frac12\\mu H^2$. Valable seulement sans saturation (linéaire). Dans l'air, $w=\\frac{B^2}{2\\mu_0}$ : à même $B$, bien plus d'énergie stockée par m³ dans l'entrefer que dans le fer ($\\mu_r$ fois plus)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Électroaimant avec entrefer : établir $B_f=B_e$ puis la relation donnant $B_f$ par le théorème d'Ampère dans le cas doux non saturé. Approximation et résultat.",
+              "reponse": "Conservation du flux avec même section $S$ : $B_fS=B_eS$, donc $B_f=B_e$.\nAmpère : $H_f\\ell+H_ee=Ni$ avec $H_e=\\frac{B_e}{\\mu_0}$ et $H_f=\\frac{B_f}{\\mu_0\\mu_r}$ : $\\frac{B_f}{\\mu_0}\\left(\\frac\\ell{\\mu_r}+e\\right)=Ni$, donc $B_f=\\frac{\\mu_0Ni}{\\frac\\ell{\\mu_r}+e}$.\nComme $\\mu_r\\approx10^5$, souvent $\\frac\\ell{\\mu_r}\\ll e$ : $B_f=B_e\\approx\\frac{\\mu_0Ni}e$. On obtient un champ intense en diminuant $e$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Application numérique : $N=1000$, $i=1$ A, $\\ell=0{,}5$ m, $\\mu_r=10^5$, entrefer $e=1$ mm. Calculer $B_e$ ; vérifier l'approximation ; calculer $H_f$ et la part de $Ni$ prise par le fer.",
+              "reponse": "$\\frac\\ell{\\mu_r}=5\\times10^{-6}$ m $\\ll e=10^{-3}$ m : correction de $0{,}5\\%$. $B_e\\approx\\frac{4\\pi\\times10^{-7}\\times1000\\times1}{10^{-3}}\\approx1{,}26$ T (exactement $\\approx1{,}25$ T avec la correction).\n$H_f=\\frac{B_f}{\\mu_0\\mu_r}\\approx\\frac{1{,}26}{4\\pi\\times10^{-7}\\times10^5}\\approx10\\ \\mathrm{A/m}$, soit $H_f\\ell\\approx5$ A (sur $Ni=1000$ A) : presque toute la force magnétomotrice « tombe » dans l'entrefer (diviseur de tension : réluctance du gap $\\gg$ celle du fer).\nVérification : $H_ee\\approx\\frac{1{,}26}{4\\pi\\times10^{-7}}\\times10^{-3}\\approx1000$ A ✓."
+            },
+            {
+              "type": "Question",
+              "enonce": "Électroaimant avec ferromagnétique dur : comment trouve-t-on $B_f$ ? Pourquoi y a-t-il plusieurs solutions ?",
+              "reponse": "Aucune relation simple $B(H)$ : résolution graphique. Intersection du cycle $B(H)$ avec la droite de charge $H_f\\ell+\\frac{B_fe}{\\mu_0}=Ni$, soit $B_f=\\frac{\\mu_0}e(Ni-H_f\\ell)$ (pente négative $-\\frac{\\mu_0\\ell}e$, ordonnée à l'origine $\\frac{\\mu_0Ni}e$).\nPlusieurs intersections possibles (le cycle est multivalué en $H$) : le point de fonctionnement dépend de l'histoire du matériau, il faut connaître son passé magnétique. Pour $i=0$, la droite passe par l'origine et coupe le cycle sur la branche décroissante : $B_f$ inférieur à $B_r$ (champ de démagnétisation de l'entrefer)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Force portante d'un électroaimant de levage (hors polycopié, classique) : à partir de la densité d'énergie dans l'entrefer.",
+              "reponse": "Un entrefer de section $S$ et d'épaisseur $e$ stocke $E=\\frac{B^2}{2\\mu_0}Se$ (flux $\\phi=BS$ imposé). Travaux virtuels à flux constant : $F=-\\frac{dE}{de}\\Big|_\\phi$, d'où pour un entrefer $|F|=\\frac{B^2S}{2\\mu_0}$ (attractive). Pour deux entrefers de même section, $F=\\frac{B^2S}{\\mu_0}$.\nOrdre de grandeur : $B=1$ T : pression magnétique $\\frac{B^2}{2\\mu_0}\\approx4\\times10^5$ Pa soit $\\approx40$ N/cm²."
+            },
+            {
+              "type": "Question",
+              "enonce": "Puissance consommée par la bobine à noyau : établir $p=S\\ell H\\frac{dB}{dt}$ puis la puissance moyenne en fonction de l'aire du cycle.",
+              "reponse": "Convention récepteur : $v=\\frac{d\\phi}{dt}=NS\\frac{dB}{dt}$ (pas de signe $-$). Ampère : $H\\ell=Ni$, soit $i=\\frac{H\\ell}N$.\n$p=vi=NS\\frac{dB}{dt}\\frac{H\\ell}N=S\\ell H\\frac{dB}{dt}$.\nMoyenne sur une période : $P=\\frac{S\\ell}T\\int_0^TH\\frac{dB}{dt}dt=\\frac{S\\ell}T\\oint H\\,dB=f\\,S\\ell\\,A$, où $A=\\oint H\\,dB$ est l'aire du cycle $B(H)$ (en J·m⁻³)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pertes fer par hystérésis : formule, interprétation de l'unité de $A$, comment les réduire ? Application numérique.",
+              "reponse": "$P_{hyst}=V\\,f\\,A$ avec $V$ le volume du ferromagnétique, $f$ la fréquence, $A$ l'aire du cycle. $A$ s'exprime en $\\mathrm{T\\cdot A/m}=\\mathrm{J/m^3}$ : énergie dissipée par m³ et par cycle ; $VA$ est l'énergie perdue par cycle.\nRéduction : matériau doux (cycle fin).\nExemple : $V=10^{-3}\\ \\mathrm{m^3}$, $f=50$ Hz, $A=200\\ \\mathrm{J/m^3}$ : $P=10^{-3}\\times50\\times200=10$ W."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pertes fer par courants de Foucault : origine, et deux moyens de les limiter. Pourquoi le feuilletage marche ?",
+              "reponse": "Origine : $\\vec B$ variable $\\Rightarrow$ $\\overrightarrow{\\operatorname{rot}}\\vec E=-\\frac{\\partial\\vec B}{\\partial t}$ crée un champ électrique induit ; le matériau étant conducteur, $\\vec j=\\gamma\\vec E$ circule en boucles dans le volume (courants de Foucault) et dissipe par effet Joule.\nRemèdes : (i) matériaux isolants (ferrites) ; (ii) feuilletage : tôles minces isolées entre elles, perpendiculaires aux boucles : les boucles de courant sont limitées à la section d'une tôle, le flux qu'elles embrassent est faible, donc les f.é.m. induites et le courant aussi.\nRésultat classique (hors polycopié) : $P_F\\propto\\gamma\\,e_{tôle}^2f^2B_{max}^2$, donc diviser l'épaisseur par 10 divise $P_F$ par 100."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pertes cuivre : définition, expression, comparaison avec les pertes fer.",
+              "reponse": "Pertes par effet Joule dans le bobinage : $P_J=Ri_{eff}^2$ ($R$ résistance du fil de cuivre). A priori impossibles à éliminer (on peut augmenter la section de fil ou diminuer la longueur). Les pertes fer (hystérésis + Foucault) sont dans le noyau ; les pertes cuivre dans les enroulements. Bilan : $P_{tot}=P_{hyst}+P_{Foucault}+P_{cuivre}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi $L=\\mu_r L'$ est-il valable seulement en régime non saturé ? Que se passe-t-il à saturation ?",
+              "reponse": "Au-delà de $M_{sat}$ l'aimantation n'augmente plus : $B=\\mu_0(H+M_{sat})$ croît seulement avec pente $\\mu_0$, donc $\\mu_{diff}=\\frac{dB}{dH}\\to\\mu_0$. L'inductance différentielle s'effondre vers $L'=\\frac{\\mu_0N^2S}\\ell$ et le flux $\\phi=NBS$ plafonne ($B\\lesssim1$ à $2$ T). Le courant n'est alors plus limité par $L\\omega$ (appel de courant), d'où l'importance de rester sous la saturation dans un transformateur."
+            },
+            {
+              "type": "Question",
+              "enonce": "Trick : dans un circuit magnétique avec entrefer, pourquoi une fente d'air même fine réduit-elle fortement l'inductance ? Calculer le facteur pour $e=1$ mm, $\\ell=0{,}5$ m, $\\mu_r=10^5$.",
+              "reponse": "Avec entrefer : $L=\\frac{\\mu_0N^2S}{\\frac\\ell{\\mu_r}+e}$ (flux $\\phi=NBS$, $B=\\frac{\\mu_0Ni}{\\ell/\\mu_r+e}$). Le terme $e$ remplace $\\ell$ pour l'air : la longueur équivalente d'air $e$ pèse $\\mu_r$ fois plus que la même longueur de fer.\nSans entrefer : $L_0=\\frac{\\mu_0\\mu_rN^2S}\\ell$. Rapport : $\\frac L{L_0}=\\frac{\\ell/\\mu_r}{\\ell/\\mu_r+e}=\\frac{5\\times10^{-6}}{5\\times10^{-6}+10^{-3}}\\approx5\\times10^{-3}$ : l'inductance est divisée par $\\approx200$ par un entrefer d'1 mm."
+            },
+            {
+              "type": "Question",
+              "enonce": "Un dipôle magnétique est abandonné dans un champ non uniforme avec $\\vec{\\mathcal M}$ non aligné : décrire qualitativement le mouvement (couple puis force).",
+              "reponse": "Le couple $\\vec\\Gamma=\\vec{\\mathcal M}\\wedge\\vec B$ fait tourner le dipôle vers l'alignement avec $\\vec B$ (oscillations amorties en présence de frottement). Une fois aligné, $\\vec F=\\mathcal M\\overrightarrow{\\operatorname{grad}}B$ l'attire vers les zones de champ fort. Si $\\vec{\\mathcal M}$ est antialigné (équilibre instable), il est repoussé vers les zones de champ faible puis bascule à la moindre perturbation."
+            },
+            {
+              "type": "Question",
+              "enonce": "Trick de colle : en champ uniforme, quelle est la résultante des forces sur une spire ? Pourquoi alors l'énergie $-\\vec{\\mathcal M}\\cdot\\vec B$ intervient ?",
+              "reponse": "Résultante nulle (la somme $i\\oint d\\vec\\ell\\wedge\\vec B=i\\left(\\oint d\\vec\\ell\\right)\\wedge\\vec B=\\vec0$ pour $\\vec B$ uniforme et contour fermé). Reste le couple. L'énergie $-\\vec{\\mathcal M}\\cdot\\vec B$ dépend de l'orientation donc elle rend compte du couple ($\\Gamma=-\\frac{dE_p}{d\\alpha}$) même sans force."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le moment magnétique d'une spire s'exprime en $\\mathrm{A\\cdot m^{-2}}$. »",
+              "reponse": "Faux : en $\\mathrm{A\\cdot m^2}$ ($i\\times S$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Les sources de $\\vec H$ sont les courants libres et l'aimantation. »",
+              "reponse": "Faux. $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ : les sources de $\\vec H$ (au sens du rotationnel) sont uniquement les courants libres. Ce sont les sources de $\\vec B$ qui comprennent aussi l'aimantation. Attention : $\\operatorname{div}\\vec H=-\\operatorname{div}\\vec M\\ne0$ en général, donc $\\vec H$ n'est pas à flux conservatif ; c'est $\\vec B$ qui l'est."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Un ferromagnétique doux est mécaniquement mou et un dur est mécaniquement dur. »",
+              "reponse": "Faux : « dur/doux » ne concerne que la largeur du cycle d'hystérésis, sans rapport avec la dureté mécanique."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Pour un ferromagnétique, $B=\\mu_0\\mu_rH$ toujours. »",
+              "reponse": "Faux : seulement pour un ferromagnétique doux, non saturé et à excitation assez faible. Pour un dur, ou en saturation, la relation est non linéaire et multivaluée (hystérésis)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Dans un électroaimant à entrefer fin, $B_e\\approx\\mu_0Ni/e$ quelle que soit la valeur de $\\mu_r$. »",
+              "reponse": "Faux : cette approximation exige $\\frac\\ell{\\mu_r}\\ll e$. Formule générale : $B=\\frac{\\mu_0Ni}{\\ell/\\mu_r+e}$. Elle est excellente pour $\\mu_r\\sim10^5$ et $e\\sim$ mm, mais ne vaut plus si $e\\to0$ ($B\\to\\frac{\\mu_0\\mu_rNi}\\ell$) ni pour $\\mu_r$ modéré."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Un champ magnétique uniforme exerce une force sur un dipôle magnétique. »",
+              "reponse": "Faux : seulement un couple. La force $\\vec F=\\overrightarrow{\\operatorname{grad}}(\\vec{\\mathcal M}\\cdot\\vec B)$ est nulle si $\\vec B$ est uniforme."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Pour réduire les pertes par hystérésis on utilise un matériau dur. »",
+              "reponse": "Faux : on veut une aire de cycle faible, donc un matériau doux. Le dur (grand cycle) sert pour les aimants permanents, où l'on veut conserver l'aimantation."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Les pertes par courants de Foucault diminuent si on remplace un noyau massif par un empilement de tôles isolées. »",
+              "reponse": "Vrai : les tôles limitent la taille des boucles de courant, donc le flux embrassé, la f.é.m. induite et la dissipation Joule. (Ce que les isolants ou ferrites font aussi par la faible conductivité.) Elles ne réduisent pas les pertes par hystérésis, qui ne dépendent que de l'aire du cycle."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_ferromagnetisme.json",
+              "label": "ferromagnetisme",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Définition du moment magnétique d'une spire parcourue par $i$. Unité (corriger l'erreur du polycopié). Qu'est-ce qu'un dipôle magnétique ?",
+                  "reponse": "$\\vec{\\mathcal M}=i\\vec S$ avec $\\vec S$ le vecteur surface orienté par la règle de la main droite selon le sens de $i$. Unité : $\\mathrm{A\\cdot m^2}$ (le polycopié écrit $\\mathrm{A\\cdot m^{-2}}$ : c'est une faute, $i$ en A fois $S$ en m²).\nUn dipôle magnétique est une distribution (spire, aimant, atome) dont le champ lointain est entièrement caractérisé par son seul moment $\\vec{\\mathcal M}$ : les lignes de champ sortent par la face « nord » et rentrent par la face « sud »."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comment caractérise-t-on un aimant permanent par analogie avec une spire ? Que dire de ses pôles ?",
+                  "reponse": "Par son moment magnétique $\\vec{\\mathcal M}$, comme une spire : même allure de lignes de champ (dipôle). Les lignes de champ ressortent par le pôle nord et rentrent par le pôle sud (à l'extérieur de l'aimant) et se referment à l'intérieur : il n'existe pas de pôle isolé (monopôle), car $\\operatorname{div}\\vec B=0$ : les lignes de $\\vec B$ sont fermées."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Énergie potentielle d'interaction d'un dipôle $\\vec{\\mathcal M}$ dans un champ extérieur $\\vec B_{ext}$. Équilibres et stabilité selon l'angle $\\alpha$ entre $\\vec{\\mathcal M}$ et $\\vec B_{ext}$.",
+                  "reponse": "$E_p=-\\vec{\\mathcal M}\\cdot\\vec B_{ext}=-\\mathcal MB_{ext}\\cos\\alpha$.\n- $\\alpha=0$ ($\\vec{\\mathcal M}$ parallèle à $\\vec B$) : $E_p=-\\mathcal MB$ minimale, équilibre stable.\n- $\\alpha=\\pi$ (antiparallèle) : $E_p=+\\mathcal MB$ maximale, équilibre instable.\nLe couple est nul aux deux positions ($\\frac{dE_p}{d\\alpha}=\\mathcal MB\\sin\\alpha=0$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Couple exercé par un champ extérieur sur un dipôle : expression vectorielle, norme, effet. Retrouver le résultat pour une spire rectangulaire de côtés $a$ (⟂ à l'axe de rotation) et $b$ dans un champ uniforme.",
+                  "reponse": "$\\vec\\Gamma=\\vec{\\mathcal M}\\wedge\\vec B_{ext}$, de norme $\\mathcal MB\\sin\\alpha$ ; il tend à aligner $\\vec{\\mathcal M}$ sur $\\vec B_{ext}$ (réduit $\\alpha$).\nSpire : sur les deux côtés de longueur $a$ perpendiculaires au champ, les forces de Laplace $iaB$ sont opposées (résultante nulle, champ uniforme) et forment un couple de bras $b\\sin\\alpha$ : $\\Gamma=iaB\\,b\\sin\\alpha=(iab)B\\sin\\alpha=\\mathcal MB\\sin\\alpha$ avec $\\mathcal M=iab$. Les deux autres côtés ont des forces colinéaires avec l'axe, de moment nul."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Force exercée par un champ extérieur sur un dipôle : expression, cas où $\\vec{\\mathcal M}$ est aligné sur $\\vec B$, conséquence. Le champ uniforme exerce-t-il une force ?",
+                  "reponse": "$\\vec F=-\\overrightarrow{\\operatorname{grad}}E_p=\\overrightarrow{\\operatorname{grad}}(\\vec{\\mathcal M}\\cdot\\vec B_{ext})$ (moment indépendant de la position).\nSi $\\vec{\\mathcal M}\\parallel\\vec B$ (équilibre atteint sous l'effet du couple) : $E_p=-\\mathcal MB$ et $\\vec F=\\mathcal M\\overrightarrow{\\operatorname{grad}}B_{ext}$ : le dipôle est attiré vers les zones de champ intense.\nChamp uniforme : $\\vec F=\\vec 0$ (seulement un couple). La force n'existe que si $\\vec B_{ext}$ est non uniforme. C'est pourquoi un aimant attire un morceau de fer (devenu aimanté, aligné) et qu'un électroaimant a des pièces polaires qui concentrent $B$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Modèle de Bohr : établir la relation $\\vec{\\mathcal M}=-\\frac e{2m_e}\\vec L$ pour l'électron de l'atome d'hydrogène.",
+                  "reponse": "Électron de masse $m_e$, charge $-e$, orbite circulaire de rayon $a_B$ à la vitesse $v$, période $T=\\frac{2\\pi a_B}v$.\nBoucle de courant : $i=-\\frac eT$ (sens positif selon $\\theta$ croissant), surface $\\pi a_B^2$ : $\\vec{\\mathcal M}=i\\pi a_B^2\\vec u_z=-\\frac{e\\pi a_B^2}T\\vec u_z=-\\frac{e\\,va_B}2\\vec u_z$.\nMoment cinétique : $\\vec L=m_ea_Bv\\vec u_z$. Donc $\\vec{\\mathcal M}=-\\frac e{2m_e}\\vec L$ (rapport gyromagnétique orbital $-\\frac e{2m_e}$, indépendant de $a_B$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Magnéton de Bohr : définition, expression, valeur, et ce qu'il représente. Corriger les constantes erronées du polycopié.",
+                  "reponse": "Avec $L=n\\hbar$ : $\\vec{\\mathcal M}=-n\\frac{e\\hbar}{2m_e}\\vec u_z$, donc $\\mu_B=\\frac{e\\hbar}{2m_e}\\approx9{,}3\\times10^{-24}\\ \\mathrm{A\\cdot m^2}$ (quantum de moment magnétique).\nVérification : $\\frac{1{,}6\\times10^{-19}\\times1{,}055\\times10^{-34}}{2\\times9{,}11\\times10^{-31}}\\approx9{,}27\\times10^{-24}$.\nErreur du polycopié : $h=6{,}63\\times10^{-34}\\ \\mathrm{J\\cdot s}$ (et non $10^{-24}$).\nMême si le modèle de Bohr est dépassé, $\\mu_B$ reste l'unité du moment magnétique électronique, y compris pour le spin."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Estimer l'aimantation de saturation du fer en supposant $\\approx2$ magnétons de Bohr par atome et $n\\approx8{,}5\\times10^{28}\\ \\mathrm{m^{-3}}$. Commenter.",
+                  "reponse": "$M_{sat}\\approx n\\times2\\mu_B\\approx8{,}5\\times10^{28}\\times2\\times9{,}3\\times10^{-24}\\approx1{,}6\\times10^6\\ \\mathrm{A\\cdot m^{-1}}$, soit $\\mu_0M_{sat}\\approx2\\ \\mathrm{T}$. C'est bien l'ordre de grandeur mesuré (≈ $1{,}7\\times10^6\\ \\mathrm{A/m}$). (Hors polycopié : valeur de $n$ à retenir comme ordre de grandeur.) Cela montre que le magnétisme vient des moments atomiques tous alignés à saturation."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition de l'aimantation $\\vec M$ d'un milieu. Unité. Différence avec le moment $\\vec{\\mathcal M}$.",
+                  "reponse": "$\\vec M(P)=\\frac{\\delta\\vec{\\mathcal M}}{d\\tau}$ : moment magnétique par unité de volume mésoscopique en $P$. Unité : $\\mathrm{A\\cdot m^{-1}}$ (même unité que $H$). $\\vec{\\mathcal M}$ (A·m²) est le moment d'un objet ; $\\vec M$ est un champ local. Pour un aimant uniformément aimanté de volume $V$ : $\\mathcal M=MV$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Courants liés : définition, ordre de grandeur de leur statut physique. Peut-on les mesurer avec un ampèremètre ?",
+                  "reponse": "$\\vec j_{lié}=\\overrightarrow{\\operatorname{rot}}\\vec M$ : distribution de courants équivalente qui créerait le même champ que l'aimantation.\nNon mesurables : ce sont des courants « de boucles microscopiques » qui ne transportent pas de charges sur des distances macroscopiques (« vue de l'esprit »), seul leur champ existe. Seul $\\vec j_{libre}$ (électrons de conduction) peut être imposé par un générateur et mesuré. (La mécanique quantique explique d'ailleurs l'aimantation par le spin.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définir l'excitation magnétique $\\vec H$ à partir de Maxwell-Ampère dans un milieu aimanté.",
+                  "reponse": "$\\overrightarrow{\\operatorname{rot}}\\vec B=\\mu_0(\\vec j_{libre}+\\vec j_{lié})$ avec $\\vec j_{lié}=\\overrightarrow{\\operatorname{rot}}\\vec M$ : $\\overrightarrow{\\operatorname{rot}}\\left(\\frac{\\vec B}{\\mu_0}-\\vec M\\right)=\\vec j_{libre}$.\nOn pose $\\vec H=\\frac{\\vec B}{\\mu_0}-\\vec M$, soit $\\vec B=\\mu_0(\\vec H+\\vec M)$. Alors $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ : les sources de $\\vec H$ sont les courants libres seuls ; les sources de $\\vec B$ sont les courants libres et l'aimantation."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Théorème d'Ampère dans un milieu magnétique : énoncé et démonstration. Quelles équations de Maxwell restent inchangées ?",
+                  "reponse": "$\\oint_C\\vec H\\cdot d\\vec\\ell=I_{libre,S}$ (courants libres enlacés).\nPreuve : intégrer $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ sur une surface $S$ s'appuyant sur $C$ et utiliser Stokes.\nInchangées : $\\operatorname{div}\\vec B=0$ (Maxwell-Thomson, flux conservatif) et Maxwell-Faraday. Seule la loi d'Ampère est réécrite avec $\\vec H$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Quelles sont les unités de $\\vec B$, $\\vec H$, $\\vec M$, $\\mu$ et $\\mu_r$ ? Relation $B=\\mu_0\\mu_rH$ : à quelle condition ?",
+                  "reponse": "$B$ : tesla. $H$ et $M$ : $\\mathrm{A\\cdot m^{-1}}$. $\\mu=\\mu_0\\mu_r$ : $\\mathrm{H\\cdot m^{-1}}$. $\\mu_r$ : sans dimension.\n$B=\\mu H$ vaut seulement pour un ferromagnétique doux non saturé et pour $H$ assez faible (milieu linéaire sans hystérésis notable). Pour un dur : aucune relation simple $B(H)$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition d'un milieu ferromagnétique. Matériaux usuels. Rôle de la température de Curie.",
+                  "reponse": "Milieu pouvant présenter une aimantation $\\vec M\\ne\\vec 0$ en l'absence de champ extérieur. Usuels : fer, cobalt, nickel, et alliages.\nTempérature de Curie $T_C$ : au-delà, les propriétés ferromagnétiques disparaissent (transition ferro $\\to$ paramagnétique) : l'agitation thermique détruit l'alignement des moments. Un aimant chauffé au-delà de $T_C$ perd son aimantation."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Décrire le cycle d'hystérésis $M(H)$ : première aimantation, saturation, rémanence, excitation coercitive, retour. Que devient $B$ après saturation ?",
+                  "reponse": "- Première aimantation (matériau vierge) : $M$ croît avec $H$ jusqu'à $M_{sat}$.\n- $H$ décroît : $M$ ne repasse pas par la même courbe (hystérésis) ; à $H=0$ on a l'aimantation rémanente $M_r\\ne0$ : le matériau est un aimant ($B_r$ champ rémanent).\n- $H<0$ : $M$ décroît et s'annule en $H=H_c$ (excitation coercitive) ; plus négatif, $M$ s'inverse jusqu'à $-M_{sat}$.\n- Retour symétrique.\nAprès saturation, $B=\\mu_0(H+M_{sat})$ : $B$ croît encore linéairement avec pente $\\mu_0$ (l'aimantation ne bouge plus).\nPhénomène non linéaire, mémoire du passé."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Différence entre cycle $M(H)$ et cycle $B(H)$ : lien et allure. Quel cycle est le plus utilisé en électrotechnique ?",
+                  "reponse": "$B=\\mu_0(H+M)$ : le cycle $B(H)$ se déduit du cycle $M(H)$ en ajoutant $\\mu_0H$ (pente $\\mu_0$, très faible devant la pente du ferromagnétique : les deux cycles ont la même forme). On lit sur $B(H)$ le champ rémanent $B_r=\\mu_0M_r$ (en $H=0$) et l'excitation qui annule $B$ (très proche de $H_c$ car $\\mu_0H_c\\ll\\mu_0M_{sat}$). Le cycle $B(H)$ est utilisé pour les circuits magnétiques (flux et pertes)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Milieux ferromagnétiques durs et doux : cycles, propriétés, exemples, usages. Le mot « dur » concerne-t-il la dureté mécanique ?",
+                  "reponse": "Aucun lien avec la dureté mécanique.\n- Dur : cycle large, grande rémanence et grand $H_c$ : garde son aimantation : aimants permanents. Exemples : alliages Alnico (Cu, Fe, Co, Ni, Al, Ti) ; $B_r$ jusqu'à $\\approx1{,}25$ T.\n- Doux : cycle très étroit, quasiment confondu avec la courbe de première aimantation ; $B\\approx\\mu H$ si pas de saturation ; très grande perméabilité $\\mu_r\\approx10^5$ : noyaux de bobines, transformateurs, électroaimants. Exemple : Permalloy (Fe-Ni).\nCycle fin = faibles pertes par hystérésis."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Perméabilité relative d'un ferromagnétique doux : définition et ordre de grandeur. Conséquence sur $B$ pour une même excitation.",
+                  "reponse": "$\\mu_r=\\frac\\mu{\\mu_0}$ et $\\vec B=\\mu_0\\mu_r\\vec H$. Pour un doux : $\\mu_r\\approx10^5$. À même $H$, $B$ est $\\approx10^5$ fois plus grand que dans le vide ; autrement dit $M=(\\mu_r-1)H\\gg H$ : l'aimantation domine le champ."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Un matériau ferromagnétique canalise les lignes de champ : expliquer pourquoi. Pourquoi les lignes sont normales à l'interface ferro/entrefer ?",
+                  "reponse": "Canalisation : $\\mu_r\\gg1$ rend le « chemin ferromagnétique » beaucoup plus perméable (analogue d'un fil de faible résistance), les lignes de $\\vec B$ y restent confinées et sortent peu (flux de fuite négligeable).\nNormalité à l'interface (admise dans le polycopié, justification) : sans courant surfacique libre, la composante tangentielle de $\\vec H$ est continue. Dans le ferro, $H_t=B_t/(\\mu_0\\mu_r)$ est minuscule, donc dans l'entrefer $H_{t}\\approx0$, d'où $B_t=\\mu_0H_t\\approx0$ : $\\vec B$ est normal à l'interface."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Analogie circuit magnétique / circuit électrique : donner les correspondances.",
+                  "reponse": "Courant électrique $i$ $\\leftrightarrow$ flux magnétique $\\phi$ ; tension (f.é.m.) $\\leftrightarrow$ force magnétomotrice $Ni$ ; conductivité $\\gamma\\leftrightarrow$ perméabilité $\\mu$ ; résistance $R=\\frac\\ell{\\gamma S}\\leftrightarrow$ réluctance $\\mathcal R=\\frac\\ell{\\mu S}$ ; loi des mailles $\\leftrightarrow$ théorème d'Ampère $\\sum H_k\\ell_k=Ni$ ; loi des nœuds $\\leftrightarrow$ conservation du flux $\\operatorname{div}\\vec B=0$. Dans les deux cas le ferromagnétique joue le rôle du fil conducteur."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Bobine toroïdale à noyau ferromagnétique doux : établir $H$, $B$, le flux et l'inductance $L$. Hypothèses. Comparaison avec la bobine sans noyau.",
+                  "reponse": "Hypothèses : doux non saturé ; $B,H$ uniformes dans le matériau ; pas de fuite ; toutes les lignes de longueur $\\ell$ ; section $S$.\nAmpère sur une ligne de champ : $H\\ell=Ni$, soit $H=\\frac{Ni}\\ell$. Alors $B=\\mu_0\\mu_rH=\\frac{\\mu_0\\mu_rNi}\\ell$.\nFlux total : $\\phi=NBS=\\frac{\\mu_0\\mu_rN^2S}\\ell i$, donc $L=\\frac{\\mu_0\\mu_rN^2S}\\ell$.\nSans noyau : $L'=\\frac{\\mu_0N^2S}\\ell$, donc $L=\\mu_rL'\\approx10^5L'$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Retrouver la densité volumique d'énergie magnétique dans un ferromagnétique doux non saturé. Autres écritures.",
+                  "reponse": "$E_B=\\frac12Li^2$ avec $L=\\frac{\\mu_0\\mu_rN^2S}\\ell$ et $i=\\frac{H\\ell}N=\\frac{B\\ell}{\\mu_0\\mu_rN}$ : $E_B=\\frac12\\frac{\\mu_0\\mu_rN^2S}\\ell\\frac{B^2\\ell^2}{\\mu_0^2\\mu_r^2N^2}=\\frac{B^2}{2\\mu_0\\mu_r}S\\ell$.\nDensité : $w=\\frac{B^2}{2\\mu_0\\mu_r}=\\frac{B^2}{2\\mu}=\\frac12BH=\\frac12\\mu H^2$. Valable seulement sans saturation (linéaire). Dans l'air, $w=\\frac{B^2}{2\\mu_0}$ : à même $B$, bien plus d'énergie stockée par m³ dans l'entrefer que dans le fer ($\\mu_r$ fois plus)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Électroaimant avec entrefer : établir $B_f=B_e$ puis la relation donnant $B_f$ par le théorème d'Ampère dans le cas doux non saturé. Approximation et résultat.",
+                  "reponse": "Conservation du flux avec même section $S$ : $B_fS=B_eS$, donc $B_f=B_e$.\nAmpère : $H_f\\ell+H_ee=Ni$ avec $H_e=\\frac{B_e}{\\mu_0}$ et $H_f=\\frac{B_f}{\\mu_0\\mu_r}$ : $\\frac{B_f}{\\mu_0}\\left(\\frac\\ell{\\mu_r}+e\\right)=Ni$, donc $B_f=\\frac{\\mu_0Ni}{\\frac\\ell{\\mu_r}+e}$.\nComme $\\mu_r\\approx10^5$, souvent $\\frac\\ell{\\mu_r}\\ll e$ : $B_f=B_e\\approx\\frac{\\mu_0Ni}e$. On obtient un champ intense en diminuant $e$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Application numérique : $N=1000$, $i=1$ A, $\\ell=0{,}5$ m, $\\mu_r=10^5$, entrefer $e=1$ mm. Calculer $B_e$ ; vérifier l'approximation ; calculer $H_f$ et la part de $Ni$ prise par le fer.",
+                  "reponse": "$\\frac\\ell{\\mu_r}=5\\times10^{-6}$ m $\\ll e=10^{-3}$ m : correction de $0{,}5\\%$. $B_e\\approx\\frac{4\\pi\\times10^{-7}\\times1000\\times1}{10^{-3}}\\approx1{,}26$ T (exactement $\\approx1{,}25$ T avec la correction).\n$H_f=\\frac{B_f}{\\mu_0\\mu_r}\\approx\\frac{1{,}26}{4\\pi\\times10^{-7}\\times10^5}\\approx10\\ \\mathrm{A/m}$, soit $H_f\\ell\\approx5$ A (sur $Ni=1000$ A) : presque toute la force magnétomotrice « tombe » dans l'entrefer (diviseur de tension : réluctance du gap $\\gg$ celle du fer).\nVérification : $H_ee\\approx\\frac{1{,}26}{4\\pi\\times10^{-7}}\\times10^{-3}\\approx1000$ A ✓."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Électroaimant avec ferromagnétique dur : comment trouve-t-on $B_f$ ? Pourquoi y a-t-il plusieurs solutions ?",
+                  "reponse": "Aucune relation simple $B(H)$ : résolution graphique. Intersection du cycle $B(H)$ avec la droite de charge $H_f\\ell+\\frac{B_fe}{\\mu_0}=Ni$, soit $B_f=\\frac{\\mu_0}e(Ni-H_f\\ell)$ (pente négative $-\\frac{\\mu_0\\ell}e$, ordonnée à l'origine $\\frac{\\mu_0Ni}e$).\nPlusieurs intersections possibles (le cycle est multivalué en $H$) : le point de fonctionnement dépend de l'histoire du matériau, il faut connaître son passé magnétique. Pour $i=0$, la droite passe par l'origine et coupe le cycle sur la branche décroissante : $B_f$ inférieur à $B_r$ (champ de démagnétisation de l'entrefer)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Force portante d'un électroaimant de levage (hors polycopié, classique) : à partir de la densité d'énergie dans l'entrefer.",
+                  "reponse": "Un entrefer de section $S$ et d'épaisseur $e$ stocke $E=\\frac{B^2}{2\\mu_0}Se$ (flux $\\phi=BS$ imposé). Travaux virtuels à flux constant : $F=-\\frac{dE}{de}\\Big|_\\phi$, d'où pour un entrefer $|F|=\\frac{B^2S}{2\\mu_0}$ (attractive). Pour deux entrefers de même section, $F=\\frac{B^2S}{\\mu_0}$.\nOrdre de grandeur : $B=1$ T : pression magnétique $\\frac{B^2}{2\\mu_0}\\approx4\\times10^5$ Pa soit $\\approx40$ N/cm²."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Puissance consommée par la bobine à noyau : établir $p=S\\ell H\\frac{dB}{dt}$ puis la puissance moyenne en fonction de l'aire du cycle.",
+                  "reponse": "Convention récepteur : $v=\\frac{d\\phi}{dt}=NS\\frac{dB}{dt}$ (pas de signe $-$). Ampère : $H\\ell=Ni$, soit $i=\\frac{H\\ell}N$.\n$p=vi=NS\\frac{dB}{dt}\\frac{H\\ell}N=S\\ell H\\frac{dB}{dt}$.\nMoyenne sur une période : $P=\\frac{S\\ell}T\\int_0^TH\\frac{dB}{dt}dt=\\frac{S\\ell}T\\oint H\\,dB=f\\,S\\ell\\,A$, où $A=\\oint H\\,dB$ est l'aire du cycle $B(H)$ (en J·m⁻³)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pertes fer par hystérésis : formule, interprétation de l'unité de $A$, comment les réduire ? Application numérique.",
+                  "reponse": "$P_{hyst}=V\\,f\\,A$ avec $V$ le volume du ferromagnétique, $f$ la fréquence, $A$ l'aire du cycle. $A$ s'exprime en $\\mathrm{T\\cdot A/m}=\\mathrm{J/m^3}$ : énergie dissipée par m³ et par cycle ; $VA$ est l'énergie perdue par cycle.\nRéduction : matériau doux (cycle fin).\nExemple : $V=10^{-3}\\ \\mathrm{m^3}$, $f=50$ Hz, $A=200\\ \\mathrm{J/m^3}$ : $P=10^{-3}\\times50\\times200=10$ W."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pertes fer par courants de Foucault : origine, et deux moyens de les limiter. Pourquoi le feuilletage marche ?",
+                  "reponse": "Origine : $\\vec B$ variable $\\Rightarrow$ $\\overrightarrow{\\operatorname{rot}}\\vec E=-\\frac{\\partial\\vec B}{\\partial t}$ crée un champ électrique induit ; le matériau étant conducteur, $\\vec j=\\gamma\\vec E$ circule en boucles dans le volume (courants de Foucault) et dissipe par effet Joule.\nRemèdes : (i) matériaux isolants (ferrites) ; (ii) feuilletage : tôles minces isolées entre elles, perpendiculaires aux boucles : les boucles de courant sont limitées à la section d'une tôle, le flux qu'elles embrassent est faible, donc les f.é.m. induites et le courant aussi.\nRésultat classique (hors polycopié) : $P_F\\propto\\gamma\\,e_{tôle}^2f^2B_{max}^2$, donc diviser l'épaisseur par 10 divise $P_F$ par 100."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pertes cuivre : définition, expression, comparaison avec les pertes fer.",
+                  "reponse": "Pertes par effet Joule dans le bobinage : $P_J=Ri_{eff}^2$ ($R$ résistance du fil de cuivre). A priori impossibles à éliminer (on peut augmenter la section de fil ou diminuer la longueur). Les pertes fer (hystérésis + Foucault) sont dans le noyau ; les pertes cuivre dans les enroulements. Bilan : $P_{tot}=P_{hyst}+P_{Foucault}+P_{cuivre}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi $L=\\mu_r L'$ est-il valable seulement en régime non saturé ? Que se passe-t-il à saturation ?",
+                  "reponse": "Au-delà de $M_{sat}$ l'aimantation n'augmente plus : $B=\\mu_0(H+M_{sat})$ croît seulement avec pente $\\mu_0$, donc $\\mu_{diff}=\\frac{dB}{dH}\\to\\mu_0$. L'inductance différentielle s'effondre vers $L'=\\frac{\\mu_0N^2S}\\ell$ et le flux $\\phi=NBS$ plafonne ($B\\lesssim1$ à $2$ T). Le courant n'est alors plus limité par $L\\omega$ (appel de courant), d'où l'importance de rester sous la saturation dans un transformateur."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Trick : dans un circuit magnétique avec entrefer, pourquoi une fente d'air même fine réduit-elle fortement l'inductance ? Calculer le facteur pour $e=1$ mm, $\\ell=0{,}5$ m, $\\mu_r=10^5$.",
+                  "reponse": "Avec entrefer : $L=\\frac{\\mu_0N^2S}{\\frac\\ell{\\mu_r}+e}$ (flux $\\phi=NBS$, $B=\\frac{\\mu_0Ni}{\\ell/\\mu_r+e}$). Le terme $e$ remplace $\\ell$ pour l'air : la longueur équivalente d'air $e$ pèse $\\mu_r$ fois plus que la même longueur de fer.\nSans entrefer : $L_0=\\frac{\\mu_0\\mu_rN^2S}\\ell$. Rapport : $\\frac L{L_0}=\\frac{\\ell/\\mu_r}{\\ell/\\mu_r+e}=\\frac{5\\times10^{-6}}{5\\times10^{-6}+10^{-3}}\\approx5\\times10^{-3}$ : l'inductance est divisée par $\\approx200$ par un entrefer d'1 mm."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Un dipôle magnétique est abandonné dans un champ non uniforme avec $\\vec{\\mathcal M}$ non aligné : décrire qualitativement le mouvement (couple puis force).",
+                  "reponse": "Le couple $\\vec\\Gamma=\\vec{\\mathcal M}\\wedge\\vec B$ fait tourner le dipôle vers l'alignement avec $\\vec B$ (oscillations amorties en présence de frottement). Une fois aligné, $\\vec F=\\mathcal M\\overrightarrow{\\operatorname{grad}}B$ l'attire vers les zones de champ fort. Si $\\vec{\\mathcal M}$ est antialigné (équilibre instable), il est repoussé vers les zones de champ faible puis bascule à la moindre perturbation."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Trick de colle : en champ uniforme, quelle est la résultante des forces sur une spire ? Pourquoi alors l'énergie $-\\vec{\\mathcal M}\\cdot\\vec B$ intervient ?",
+                  "reponse": "Résultante nulle (la somme $i\\oint d\\vec\\ell\\wedge\\vec B=i\\left(\\oint d\\vec\\ell\\right)\\wedge\\vec B=\\vec0$ pour $\\vec B$ uniforme et contour fermé). Reste le couple. L'énergie $-\\vec{\\mathcal M}\\cdot\\vec B$ dépend de l'orientation donc elle rend compte du couple ($\\Gamma=-\\frac{dE_p}{d\\alpha}$) même sans force."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le moment magnétique d'une spire s'exprime en $\\mathrm{A\\cdot m^{-2}}$. »",
+                  "reponse": "Faux : en $\\mathrm{A\\cdot m^2}$ ($i\\times S$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Les sources de $\\vec H$ sont les courants libres et l'aimantation. »",
+                  "reponse": "Faux. $\\overrightarrow{\\operatorname{rot}}\\vec H=\\vec j_{libre}$ : les sources de $\\vec H$ (au sens du rotationnel) sont uniquement les courants libres. Ce sont les sources de $\\vec B$ qui comprennent aussi l'aimantation. Attention : $\\operatorname{div}\\vec H=-\\operatorname{div}\\vec M\\ne0$ en général, donc $\\vec H$ n'est pas à flux conservatif ; c'est $\\vec B$ qui l'est."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Un ferromagnétique doux est mécaniquement mou et un dur est mécaniquement dur. »",
+                  "reponse": "Faux : « dur/doux » ne concerne que la largeur du cycle d'hystérésis, sans rapport avec la dureté mécanique."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Pour un ferromagnétique, $B=\\mu_0\\mu_rH$ toujours. »",
+                  "reponse": "Faux : seulement pour un ferromagnétique doux, non saturé et à excitation assez faible. Pour un dur, ou en saturation, la relation est non linéaire et multivaluée (hystérésis)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Dans un électroaimant à entrefer fin, $B_e\\approx\\mu_0Ni/e$ quelle que soit la valeur de $\\mu_r$. »",
+                  "reponse": "Faux : cette approximation exige $\\frac\\ell{\\mu_r}\\ll e$. Formule générale : $B=\\frac{\\mu_0Ni}{\\ell/\\mu_r+e}$. Elle est excellente pour $\\mu_r\\sim10^5$ et $e\\sim$ mm, mais ne vaut plus si $e\\to0$ ($B\\to\\frac{\\mu_0\\mu_rNi}\\ell$) ni pour $\\mu_r$ modéré."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Un champ magnétique uniforme exerce une force sur un dipôle magnétique. »",
+                  "reponse": "Faux : seulement un couple. La force $\\vec F=\\overrightarrow{\\operatorname{grad}}(\\vec{\\mathcal M}\\cdot\\vec B)$ est nulle si $\\vec B$ est uniforme."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Pour réduire les pertes par hystérésis on utilise un matériau dur. »",
+                  "reponse": "Faux : on veut une aire de cycle faible, donc un matériau doux. Le dur (grand cycle) sert pour les aimants permanents, où l'on veut conserver l'aimantation."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Les pertes par courants de Foucault diminuent si on remplace un noyau massif par un empilement de tôles isolées. »",
+                  "reponse": "Vrai : les tôles limitent la taille des boucles de courant, donc le flux embrassé, la f.é.m. induite et la dissipation Joule. (Ce que les isolants ou ferrites font aussi par la faible conductivité.) Elles ne réduisent pas les pertes par hystérésis, qui ne dépendent que de l'aire du cycle."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
           "isAvantDernier": true,
           "hue": 93.97252747252736,
           "color": "hsl(94.0,100%,56%)"
@@ -8460,9 +8894,367 @@
             }
           ],
           "files": [],
-          "questions": [],
-          "questionSets": [],
-          "hasQuestions": false,
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Architecture d'une machine synchrone : stator, rotor, entrefer. Pourquoi « synchrone » ?",
+              "reponse": "Symétrie de révolution autour de l'axe du rotor. Stator : partie fixe externe liée au bâti. Rotor : partie mobile interne. Les deux sont en ferromagnétique doux, séparés par un entrefer d'épaisseur $e$.\n« Synchrone » : en régime permanent le rotor tourne à la même vitesse angulaire que le champ magnétique tournant du stator ($\\omega_R=\\omega$, pulsation des courants statoriques)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Principe de fonctionnement en moteur et en alternateur. Exemples d'utilisation.",
+              "reponse": "Moteur : le stator crée un champ tournant ; le rotor (dipôle magnétique) subit un couple qui tend à l'aligner sur ce champ et l'entraîne à la même vitesse. Alternateur : un couple extérieur fait tourner le rotor ; son champ tournant induit des courants dans les phases du stator : conversion mécanique $\\to$ électrique.\nMoteur : TGV, voitures électriques (hors Tesla, asynchrone). Alternateur : toutes les centrales (hydraulique, éolien, nucléaire, gaz, charbon)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Structure du stator : encoches, bobinages. Pourquoi une seule phase ne crée pas de champ tournant ? Pourquoi 2 (programme) ou 3 phases ?",
+              "reponse": "Les fils passent dans des encoches, s'enroulent en bout de machine et reviennent par l'encoche opposée dans le sens inverse ; plusieurs encoches successives forment une phase.\nUne seule phase parcourue par $i_1(t)$ crée un champ de direction fixe $K_Si_1(t)\\cos\\theta$ qui pulse sans tourner. Il faut au moins deux circuits décalés dans l'espace et alimentés par des courants décalés dans le temps. Programme PSI : diphasé, circuits $C_1,C_2$ tournés de $\\frac\\pi2$, courants en quadrature. Industriel : triphasé, circuits tournés de $\\frac{2\\pi}3$ (le polycopié écrit $\\frac\\pi3$), courants déphasés de $\\frac{2\\pi}3$ ; le programme se limite au diphasé."
+            },
+            {
+              "type": "Question",
+              "enonce": "Rotor : rotor bobiné ou aimant permanent ? Pôles lisses ou saillants ? Cadre exigible en PSI.",
+              "reponse": "Le rotor est un dipôle magnétique : bobine parcourue par un courant continu $I_R$ (rotor bobiné) ou aimant permanent (encombrement réduit, petite puissance, voitures électriques).\nPôles lisses : entrefer d'épaisseur constante ; hautes vitesses (1500 à 3000 tr/min), alternateurs rapides. Pôles saillants : symétrie de révolution brisée, nombreux enroulements, plus facile à réaliser mais vitesses plus faibles.\nPSI : machines à pôles lisses, diphasées, ferromagnétique doux non saturé $\\mu=\\mu_0\\mu_r$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Champ créé dans l'entrefer par une spire statorique : établir $B_e=\\frac{\\mu_0i_1}{2e}$ avec ses hypothèses.",
+              "reponse": "Hypothèses : machine longue (pas d'effets de bord, le plan de la figure est plan de symétrie, champ contenu dedans) ; lignes de champ normales aux interfaces ferro/air, donc champ radial dans l'entrefer ; entrefer étroit : $B$ indépendant de $r$ ; $\\mu_r\\gg1$.\nLa spire est un plan de symétrie des courants : $\\vec B$ est antisymétrique par rapport à ce plan, donc $B_r$ change de signe de part et d'autre.\nAmpère sur une ligne de champ (traverse l'entrefer deux fois) : $\\oint\\vec H\\cdot d\\vec\\ell=\\int_{ferro}\\frac{B}{\\mu_0\\mu_r}d\\ell+\\frac{2|B_e|}{\\mu_0}e=i_1$. Le terme dans le fer est négligeable ($\\mu_r\\gg1$) : $|B_e|=\\frac{\\mu_0i_1}{2e}$. Signe $+$ d'un côté ($\\theta\\in]0,\\pi[$), $-$ de l'autre : créneau d'amplitude $\\frac{\\mu_0i_1}{2e}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Champ créé par une phase complète : forme, constante $K_S$. Pourquoi sinusoïdal en $\\theta$ ?",
+              "reponse": "Une phase compte $N$ enroulements dans des encoches repérées par $\\theta_0$ ; le champ est la somme de $N$ créneaux de même amplitude décalés de $\\theta_0$. Avec beaucoup d'encoches judicieusement réparties, la somme tend vers une sinusoïde : $\\vec B_{S1}=K_Si_1(t)\\cos\\theta\\,\\vec u_r$ (phase de normale $Ox$), $K_S$ constante géométrique (nombre de spires, entrefer, $\\mu_0$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Champ de la seconde phase statorique, puis champ total pour $i_1=I_S\\cos\\omega t$, $i_2=I_S\\sin\\omega t$ : démontrer $B_S=K_SI_S\\cos(\\theta-\\omega t)$.",
+              "reponse": "Phase 2 tournée de $\\frac\\pi2$ : $\\theta\\to\\theta-\\frac\\pi2$, même $K_S$ : $\\vec B_{S2}=K_Si_2\\cos\\left(\\theta-\\frac\\pi2\\right)\\vec u_r=K_Si_2\\sin\\theta\\,\\vec u_r$.\nTotal : $\\vec B_S=K_SI_S(\\cos\\omega t\\cos\\theta+\\sin\\omega t\\sin\\theta)\\vec u_r=K_SI_S\\cos(\\theta-\\omega t)\\vec u_r$.\nConditions : même amplitude, quadrature de phase, phases identiques géométriquement."
+            },
+            {
+              "type": "Question",
+              "enonce": "Interpréter $\\cos(\\theta-\\omega t)$ : champ tournant / glissant. Vitesse, sens, comment inverser le sens de rotation ?",
+              "reponse": "Onde progressive $f(\\theta-\\omega t)$ (analogue de $f(x-ct)$) se propageant vers les $\\theta$ croissants. Le maximum est en $\\theta=\\omega t$ : il tourne à vitesse angulaire $\\omega$ (celle des courants), dans le sens trigonométrique.\nInversion : permuter les deux phases (par exemple $i_2=-I_S\\sin\\omega t$) donne $\\cos\\omega t\\cos\\theta-\\sin\\omega t\\sin\\theta=\\cos(\\theta+\\omega t)$ : rotation inverse."
+            },
+            {
+              "type": "Question",
+              "enonce": "Une seule phase alimentée par $i_1=I_S\\cos\\omega t$ : décomposer le champ $K_SI_S\\cos\\omega t\\cos\\theta$ en champs tournants. Intérêt.",
+              "reponse": "$\\cos\\omega t\\cos\\theta=\\frac12[\\cos(\\theta-\\omega t)+\\cos(\\theta+\\omega t)]$ : un champ tournant direct et un champ tournant inverse de même amplitude $\\frac{K_SI_S}2$ : champ pulsant, valeur moyenne du couple nulle sur un rotor synchrone. Une deuxième phase en quadrature élimine l'onde inverse (les termes en $\\cos(\\theta+\\omega t)$ se compensent) et double l'onde directe."
+            },
+            {
+              "type": "Question",
+              "enonce": "Champ rotorique : expression et signification de $\\alpha_R$, $K_R$, $I_R$.",
+              "reponse": "Rotor parcouru par un courant continu $I_R$ avec encoches : $\\vec B_R=K_RI_R\\cos(\\theta-\\alpha_R)\\vec u_r$ ; $\\alpha_R$ repère la position angulaire du rotor (direction du maximum du champ rotorique), $K_R$ constante géométrique. Pour $\\alpha_R=0$ on retrouve la forme d'une phase du stator."
+            },
+            {
+              "type": "Question",
+              "enonce": "Énergie électromagnétique de l'entrefer : pourquoi n'est-ce que l'entrefer qui compte ? Établir l'expression en fonction de $\\alpha_R$ et $\\omega t$.",
+              "reponse": "$E_m=\\iiint\\frac{B^2}{2\\mu_0\\mu_r}d\\tau$ : la densité d'énergie dans le fer est $\\mu_r$ fois plus faible que dans l'air, négligeable ; reste $E_m=\\iiint_{entrefer}\\frac{(\\vec B_S+\\vec B_R)^2}{2\\mu_0}d\\tau$, $d\\tau=R\\,d\\theta\\,e\\,\\ell$.\nTermes : $I_1=\\int_0^{2\\pi}K_S^2I_S^2\\cos^2(\\theta-\\omega t)d\\theta=\\pi K_S^2I_S^2$ ; $I_2=\\pi K_R^2I_R^2$ (le polycopié écrit $K_S^2I_S^2$, coquille) ; terme croisé $I_3=2K_SK_RI_SI_R\\int_0^{2\\pi}\\cos(\\theta-\\omega t)\\cos(\\theta-\\alpha_R)d\\theta=2\\pi K_SK_RI_SI_R\\cos(\\alpha_R-\\omega t)$ (le $\\cos(2\\theta-\\dots)$ est de moyenne nulle).\n$E_m=\\frac{\\pi eR\\ell}{2\\mu_0}\\left(K_S^2I_S^2+K_R^2I_R^2+2K_SK_RI_SI_R\\cos(\\alpha_R-\\omega t)\\right)=\\frac V{4\\mu_0}(\\dots)$ avec $V=2\\pi Re\\ell$ volume de l'entrefer."
+            },
+            {
+              "type": "Question",
+              "enonce": "Couple sur le rotor : formule $\\Gamma=\\frac{\\partial E_m}{\\partial\\alpha_R}$ et calcul.",
+              "reponse": "$\\Gamma=\\frac{\\partial E_m}{\\partial\\alpha_R}=\\frac V{4\\mu_0}\\times2K_SK_RI_SI_R\\times(-\\sin(\\alpha_R-\\omega t))=\\frac{V}{2\\mu_0}K_SK_RI_SI_R\\sin(\\omega t-\\alpha_R)$.\n(Les termes en $K_S^2,K_R^2$ ne dépendent pas de $\\alpha_R$.) Le couple est issu du seul terme croisé, produit des deux champs : il n'existe que si stator et rotor sont tous deux excités."
+            },
+            {
+              "type": "Question",
+              "enonce": "Condition de synchronisme : énoncé et démonstration. Que se passe-t-il si elle n'est pas respectée ?",
+              "reponse": "Rotor à $\\omega_R$ constant : $\\alpha_R=\\omega_Rt-\\alpha$ donc $\\langle\\Gamma\\rangle=\\frac V{2\\mu_0}K_SK_RI_SI_R\\langle\\sin((\\omega-\\omega_R)t+\\alpha)\\rangle$. Si $\\omega_R\\ne\\omega$, la moyenne d'un sinus de pulsation non nulle est nulle : couple moyen nul (couple alterné, pas d'entraînement).\nCondition de synchronisme : $\\omega_R=\\omega$. Alors $\\Gamma=\\Gamma_{max}\\sin\\alpha$ avec $\\Gamma_{max}=\\frac V{2\\mu_0}K_SK_RI_SI_R$, constant : couple non nul."
+            },
+            {
+              "type": "Question",
+              "enonce": "Signification de l'angle $\\alpha$ et signe du couple selon moteur ou alternateur. Pourquoi $\\alpha<0$ en alternateur ?",
+              "reponse": "$\\alpha$ est l'écart angulaire entre le moment magnétique du rotor et le maximum du champ statorique ($\\alpha_R=\\omega t-\\alpha$). Moteur : $\\Gamma>0$, $\\alpha>0$, le rotor est en retard sur le champ tournant. Alternateur : le rotor, entraîné par un couple extérieur, crée un champ tournant qui induit des courants dans le stator ; par la loi de Lenz ils s'opposent à la rotation : $\\Gamma<0$, $\\alpha<0$, rotor en avance."
+            },
+            {
+              "type": "Question",
+              "enonce": "Stabilité des points de fonctionnement d'un moteur synchrone : théorème du moment cinétique, deux points $\\alpha_1,\\alpha_2$.",
+              "reponse": "$J\\frac{d\\omega}{dt}=\\Gamma-\\Gamma_c=0$ en régime permanent ; pour $\\Gamma_c<\\Gamma_{max}$, deux solutions $\\alpha_1<\\frac\\pi2$ et $\\alpha_2=\\pi-\\alpha_1>\\frac\\pi2$ de $\\Gamma_{max}\\sin\\alpha=\\Gamma_c$.\nEn $\\alpha_1$ : si $\\Gamma_c$ augmente, le rotor ralentit, $\\alpha$ augmente, $\\Gamma=\\Gamma_{max}\\sin\\alpha$ augmente (croissante sur $[0,\\frac\\pi2]$) : il se « raccroche », stable. En $\\alpha_2$ : $\\alpha$ augmente mais $\\Gamma$ diminue : le rotor ralentit davantage, décroche : instable.\nDomaine stable : $\\alpha\\in[0,\\frac\\pi2[$ (avec asservissement on peut stabiliser au-delà)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Décrochage : à quelle condition ? Que se passe-t-il quand $\\Gamma_c>\\Gamma_{max}$ ? Application : $\\Gamma_{max}=300$ N·m, $\\Gamma_c=150$ N·m.",
+              "reponse": "Si $\\Gamma_c>\\Gamma_{max}=\\frac V{2\\mu_0}K_SK_RI_SI_R$ aucun point d'équilibre n'existe : le rotor ralentit, perd le synchronisme, et le couple moyen devient nul : le moteur s'arrête (décrochage).\nApplication : $\\sin\\alpha_1=\\frac{150}{300}=0{,}5$, $\\alpha_1=30^\\circ$ (stable) ; $\\alpha_2=150^\\circ$ (instable). Marge : on peut doubler la charge avant décrochage."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi un moteur synchrone ne démarre-t-il pas seul ? Trois solutions de démarrage.",
+              "reponse": "Au démarrage $\\omega_R=0\\ne\\omega$ : couple moyen nul (couple alterné de valeur moyenne nulle), la condition de synchronisme n'est pas satisfaite. Solutions :\n- Lanceur : moteur à courant continu qui amène le rotor près de $\\omega$, puis on le coupe (presque abandonné, coût).\n- Onduleur : fréquence variable, on démarre à $f\\approx0$ où le rotor s'accroche, puis on monte $f$ lentement (batteries, TGV).\n- Démarrage asynchrone : rotor non alimenté, champ variable induit des courants dans le rotor, forces de Laplace le lancent ; près de la vitesse, on rebranche l'alimentation rotorique."
+            },
+            {
+              "type": "Question",
+              "enonce": "Schéma électrique équivalent du rotor : justifier $R_R$ seul (pas de $L_R$ ni de mutuelle).",
+              "reponse": "Résistance $R_R$ du bobinage : oui. Auto-induction : $u_L=L_R\\frac{dI_R}{dt}=0$ car $I_R$ est continu. Induction mutuelle : le rotor tourne à la même vitesse que le champ statorique, le flux du champ statorique à travers le rotor est constant : pas de f.é.m. Le rotor se réduit à $R_R$ avec $U_R=R_RI_R$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Flux et f.é.m. induits dans la phase $C_1$ du stator : auto-induction, mutuelle entre phases, mutuelle rotor-stator.",
+              "reponse": "- Auto : $\\phi_{S1\\to S1}=L_Si_1$, $e_{1\\to1}=-L_S\\frac{di_1}{dt}$.\n- Entre phases statoriques : le flux de $\\vec B_{S2}$ à travers $C_1$ est nul ($C_1$ et $C_2$ décalés de $\\frac\\pi2$ : le flux d'un champ en $\\sin\\theta$ à travers une phase en $\\cos\\theta$ est $\\int\\sin\\theta\\cos\\theta\\,d\\theta=0$) : pas de mutuelle entre phases.\n- Rotor : $\\Phi_{R\\to S1}=M_1(\\alpha_R)I_R=\\sqrt2M_0\\cos\\alpha_R\\,I_R$ (maximal pour $\\alpha_R=0$, nul pour $\\frac\\pi2$), d'où $e_{R\\to S1}=-\\frac{d\\Phi_{R\\to S1}}{dt}=\\sqrt2M_0I_R\\sin\\alpha_R\\,\\frac{d\\alpha_R}{dt}=\\sqrt2M_0I_R\\omega\\sin\\alpha_R$ (facteur $\\sqrt2$ pour simplifier). Valeur efficace $E_{eff}=M_0I_R\\omega=\\varphi_0\\omega$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Inducteur / induit dans la machine synchrone : définitions et attribution.",
+              "reponse": "Inducteur : circuit qui génère le champ donnant naissance à la force (contre-)électromotrice. Induit : circuit où apparaît la f.(c.)é.m. Ici le rotor est l'inducteur (champ rotorique $\\vec B_R$ tournant), le stator est l'induit (la f.c.é.m. apparaît dans ses phases)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Schéma équivalent d'une phase statorique en moteur : composants, orientation, expression de la f.c.é.m., écriture de la loi des mailles.",
+              "reponse": "Tension d'alimentation $u_1$, résistance $R_S$, inductance $L_S$ et f.c.é.m. $e_1'$ en série, toutes en convention récepteur : $u_1=R_Si_1+L_S\\frac{di_1}{dt}+e_1'$. Valeur efficace $E'_{eff}=M_0I_R\\omega=\\varphi_0\\omega$ : proportionnelle à la vitesse de rotation.\nOrientation en récepteur car la machine absorbe de l'énergie électrique pour la convertir. En complexe (Fresnel) : $\\underline U=\\underline E'+(R_S+jL_S\\omega)\\underline I$. Hors polycopié, le diagramme sert à lier $U$, $E'$, $I$ et l'angle interne."
+            },
+            {
+              "type": "Question",
+              "enonce": "Schéma équivalent en alternateur : différences avec le moteur. Valeur de la f.é.m. à vide.",
+              "reponse": "Mêmes éléments $R_S$, $L_S$, mais la f.é.m. $e_1$ est orientée en convention générateur : $\\underline E=\\underline V+(R_S+jL_S\\omega)\\underline I$ où $\\underline V$ est la tension de sortie de la phase. $E_{eff}=\\varphi_0\\omega$ ; à vide ($I=0$) : $V_{eff}=\\varphi_0\\omega=M_0I_R\\omega$, donc proportionnelle à la vitesse et au courant d'excitation $I_R$ (réglage de la tension par $I_R$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Bilan de puissance du moteur synchrone : $P_e$, pertes, $P_{em}$, $P_u$, rendement. Expression des pertes cuivre.",
+              "reponse": "$P_e=\\langle u_1i_1\\rangle+\\langle u_2i_2\\rangle+U_RI_R$.\nPertes cuivre : $P_{cuivre}=2R_SI_{S,eff}^2+R_RI_R^2$ (deux phases).\n$P_{em}=P_e-P_{cuivre}=\\Gamma_{em}\\omega$.\n$P_{meca}=P_{em}-P_{fer}$ ; $P_u=P_e-P_{cuivre}-P_{fer}-P_{frott}=\\Gamma_u\\omega$.\n$\\eta=\\frac{P_u}{P_e}\\approx90\\%$. Pertes collectives $P_{col}=P_{fer}+P_{frott}$ (dépendent de la vitesse)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Bilan de puissance de l'alternateur.",
+              "reponse": "Entrée mécanique $P_e=\\Gamma_{op}\\omega$ ($\\Gamma_{op}$ couple de l'opérateur sur l'arbre). Pertes : frottements $P_{frott}$, fer $P_{fer}$, cuivre rotor et stator. Sortie électrique : $P_s=P_e-P_{frott}-P_{fer}-P_{cuivre}$ (le polycopié écrit $P_s=P_e-P_{fer}-P_{cuivre}$ en oubliant $P_{frott}$, pourtant cité juste avant). Rendement $\\eta=\\frac{P_s}{P_e}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Moteur synchrone : $P_u=100$ kW à $3000$ tr/min. Calculer $\\Gamma_u$. Même question à $1500$ tr/min. Si $P_e=111$ kW, rendement.",
+              "reponse": "$\\omega=\\frac{2\\pi\\times3000}{60}=314$ rad/s : $\\Gamma_u=\\frac{10^5}{314}\\approx318$ N·m. À $1500$ tr/min, $\\omega=157$ rad/s : $\\Gamma_u\\approx637$ N·m (même puissance, couple double). $\\eta=\\frac{100}{111}\\approx90\\%$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Hors polycopié : nombre de paires de pôles $p$ et vitesse de synchronisme. Application à $50$ Hz.",
+              "reponse": "Avec $p$ paires de pôles le champ tournant a pour pulsation spatiale $\\omega/p$ : $\\omega_R=\\frac\\omega p$, soit $N=\\frac{60f}p$ tr/min. À $f=50$ Hz : $p=1$ : $3000$ tr/min ; $p=2$ : $1500$ tr/min (les « 1500 à 3000 tr/min » des pôles lisses) ; $p=10$ : $300$ tr/min (alternateur hydraulique à pôles saillants, vitesses lentes). Le programme étudie $p=1$ (bipolaire)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer que $P_{em}=\\Gamma\\omega$ est cohérent avec $P_{em}=2E'_{eff}I_{eff}\\cos\\psi$ (hors polycopié, ordre de grandeur).",
+              "reponse": "La puissance électromagnétique est celle absorbée par les f.c.é.m. des deux phases : $P_{em}=2\\langle e'i\\rangle=2E'_{eff}I_{eff}\\cos\\psi$ avec $\\psi$ le déphasage entre $e'$ et $i$ ; avec $E'_{eff}=\\varphi_0\\omega$ : $\\Gamma=\\frac{P_{em}}\\omega=2\\varphi_0I_{eff}\\cos\\psi$. Couple proportionnel au courant statorique et à $\\varphi_0=M_0I_R$ (flux d'excitation) ; il s'annule si $\\psi=\\frac\\pi2$ (courant en quadrature)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi la f.c.é.m. est-elle proportionnelle à $\\omega$ et quelle conséquence sur l'appel de courant au démarrage / en vitesse ?",
+              "reponse": "$E'_{eff}=\\varphi_0\\omega$ proportionnelle à la vitesse : à l'arrêt $E'=0$, le courant est limité seulement par $R_S+jL_S\\omega$ (grand si $U$ est nominal) : d'où un onduleur à fréquence et tension croissantes ($\\frac Uf$ constant). À vitesse nominale $E'$ s'oppose à la tension d'alimentation et limite le courant."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi le rotor d'un alternateur à vide ne subit-il qu'un couple de frottements, et quel est l'effet de la charge ?",
+              "reponse": "À vide, pas de courant statorique : pas de champ statorique, donc pas de couple électromagnétique ; l'opérateur ne fournit que les pertes ($P_{frott}$, $P_{fer}$). En charge, le courant statorique crée un champ tournant qui, par la loi de Lenz, s'oppose à la rotation : $\\Gamma<0$, qu'il faut compenser par $\\Gamma_{op}$ ; la puissance mécanique fournie croît avec la charge."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Une machine synchrone peut démarrer seule sur le réseau $50$ Hz avec un rotor initialement immobile. »",
+              "reponse": "Faux : à $\\omega_R=0\\ne\\omega$ le couple moyen est nul ; il faut lanceur, onduleur ou démarrage asynchrone."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le champ créé par une seule phase alimentée en alternatif est tournant. »",
+              "reponse": "Faux : il est pulsant ($\\propto\\cos\\omega t\\cos\\theta$), somme de deux champs tournants en sens opposés. Il faut deux phases en quadrature (deux circuits à $\\frac\\pi2$) pour obtenir $\\cos(\\theta-\\omega t)$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Pour $\\alpha\\in]\\frac\\pi2,\\pi[$ le point de fonctionnement est stable car $\\Gamma>0$. »",
+              "reponse": "Faux : le signe du couple ne suffit pas, il faut que $\\Gamma$ croisse avec $\\alpha$ : sur $]\\frac\\pi2,\\pi[$, $\\Gamma_{max}\\sin\\alpha$ décroît : instable (décrochage). Stable sur $[0,\\frac\\pi2[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le moteur synchrone tourne à une vitesse inférieure à celle du champ statorique d'un glissement $g$. »",
+              "reponse": "Faux : c'est la machine asynchrone qui glisse. Synchrone : $\\omega_R=\\omega$ exactement ; seul l'angle $\\alpha$ varie avec la charge."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « En alternateur, la f.é.m. induite est indépendante de la vitesse de rotation. »",
+              "reponse": "Faux : $E_{eff}=\\varphi_0\\omega=M_0I_R\\omega$, proportionnelle à $\\omega$ (et à $I_R$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le couple moyen d'un moteur synchrone est non nul même si $\\omega_R\\ne\\omega$. »",
+              "reponse": "Faux : $\\langle\\sin((\\omega-\\omega_R)t+\\alpha)\\rangle=0$ si $\\omega\\ne\\omega_R$."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_machine_synchrone.json",
+              "label": "machine_synchrone",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Architecture d'une machine synchrone : stator, rotor, entrefer. Pourquoi « synchrone » ?",
+                  "reponse": "Symétrie de révolution autour de l'axe du rotor. Stator : partie fixe externe liée au bâti. Rotor : partie mobile interne. Les deux sont en ferromagnétique doux, séparés par un entrefer d'épaisseur $e$.\n« Synchrone » : en régime permanent le rotor tourne à la même vitesse angulaire que le champ magnétique tournant du stator ($\\omega_R=\\omega$, pulsation des courants statoriques)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Principe de fonctionnement en moteur et en alternateur. Exemples d'utilisation.",
+                  "reponse": "Moteur : le stator crée un champ tournant ; le rotor (dipôle magnétique) subit un couple qui tend à l'aligner sur ce champ et l'entraîne à la même vitesse. Alternateur : un couple extérieur fait tourner le rotor ; son champ tournant induit des courants dans les phases du stator : conversion mécanique $\\to$ électrique.\nMoteur : TGV, voitures électriques (hors Tesla, asynchrone). Alternateur : toutes les centrales (hydraulique, éolien, nucléaire, gaz, charbon)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Structure du stator : encoches, bobinages. Pourquoi une seule phase ne crée pas de champ tournant ? Pourquoi 2 (programme) ou 3 phases ?",
+                  "reponse": "Les fils passent dans des encoches, s'enroulent en bout de machine et reviennent par l'encoche opposée dans le sens inverse ; plusieurs encoches successives forment une phase.\nUne seule phase parcourue par $i_1(t)$ crée un champ de direction fixe $K_Si_1(t)\\cos\\theta$ qui pulse sans tourner. Il faut au moins deux circuits décalés dans l'espace et alimentés par des courants décalés dans le temps. Programme PSI : diphasé, circuits $C_1,C_2$ tournés de $\\frac\\pi2$, courants en quadrature. Industriel : triphasé, circuits tournés de $\\frac{2\\pi}3$ (le polycopié écrit $\\frac\\pi3$), courants déphasés de $\\frac{2\\pi}3$ ; le programme se limite au diphasé."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Rotor : rotor bobiné ou aimant permanent ? Pôles lisses ou saillants ? Cadre exigible en PSI.",
+                  "reponse": "Le rotor est un dipôle magnétique : bobine parcourue par un courant continu $I_R$ (rotor bobiné) ou aimant permanent (encombrement réduit, petite puissance, voitures électriques).\nPôles lisses : entrefer d'épaisseur constante ; hautes vitesses (1500 à 3000 tr/min), alternateurs rapides. Pôles saillants : symétrie de révolution brisée, nombreux enroulements, plus facile à réaliser mais vitesses plus faibles.\nPSI : machines à pôles lisses, diphasées, ferromagnétique doux non saturé $\\mu=\\mu_0\\mu_r$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Champ créé dans l'entrefer par une spire statorique : établir $B_e=\\frac{\\mu_0i_1}{2e}$ avec ses hypothèses.",
+                  "reponse": "Hypothèses : machine longue (pas d'effets de bord, le plan de la figure est plan de symétrie, champ contenu dedans) ; lignes de champ normales aux interfaces ferro/air, donc champ radial dans l'entrefer ; entrefer étroit : $B$ indépendant de $r$ ; $\\mu_r\\gg1$.\nLa spire est un plan de symétrie des courants : $\\vec B$ est antisymétrique par rapport à ce plan, donc $B_r$ change de signe de part et d'autre.\nAmpère sur une ligne de champ (traverse l'entrefer deux fois) : $\\oint\\vec H\\cdot d\\vec\\ell=\\int_{ferro}\\frac{B}{\\mu_0\\mu_r}d\\ell+\\frac{2|B_e|}{\\mu_0}e=i_1$. Le terme dans le fer est négligeable ($\\mu_r\\gg1$) : $|B_e|=\\frac{\\mu_0i_1}{2e}$. Signe $+$ d'un côté ($\\theta\\in]0,\\pi[$), $-$ de l'autre : créneau d'amplitude $\\frac{\\mu_0i_1}{2e}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Champ créé par une phase complète : forme, constante $K_S$. Pourquoi sinusoïdal en $\\theta$ ?",
+                  "reponse": "Une phase compte $N$ enroulements dans des encoches repérées par $\\theta_0$ ; le champ est la somme de $N$ créneaux de même amplitude décalés de $\\theta_0$. Avec beaucoup d'encoches judicieusement réparties, la somme tend vers une sinusoïde : $\\vec B_{S1}=K_Si_1(t)\\cos\\theta\\,\\vec u_r$ (phase de normale $Ox$), $K_S$ constante géométrique (nombre de spires, entrefer, $\\mu_0$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Champ de la seconde phase statorique, puis champ total pour $i_1=I_S\\cos\\omega t$, $i_2=I_S\\sin\\omega t$ : démontrer $B_S=K_SI_S\\cos(\\theta-\\omega t)$.",
+                  "reponse": "Phase 2 tournée de $\\frac\\pi2$ : $\\theta\\to\\theta-\\frac\\pi2$, même $K_S$ : $\\vec B_{S2}=K_Si_2\\cos\\left(\\theta-\\frac\\pi2\\right)\\vec u_r=K_Si_2\\sin\\theta\\,\\vec u_r$.\nTotal : $\\vec B_S=K_SI_S(\\cos\\omega t\\cos\\theta+\\sin\\omega t\\sin\\theta)\\vec u_r=K_SI_S\\cos(\\theta-\\omega t)\\vec u_r$.\nConditions : même amplitude, quadrature de phase, phases identiques géométriquement."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Interpréter $\\cos(\\theta-\\omega t)$ : champ tournant / glissant. Vitesse, sens, comment inverser le sens de rotation ?",
+                  "reponse": "Onde progressive $f(\\theta-\\omega t)$ (analogue de $f(x-ct)$) se propageant vers les $\\theta$ croissants. Le maximum est en $\\theta=\\omega t$ : il tourne à vitesse angulaire $\\omega$ (celle des courants), dans le sens trigonométrique.\nInversion : permuter les deux phases (par exemple $i_2=-I_S\\sin\\omega t$) donne $\\cos\\omega t\\cos\\theta-\\sin\\omega t\\sin\\theta=\\cos(\\theta+\\omega t)$ : rotation inverse."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Une seule phase alimentée par $i_1=I_S\\cos\\omega t$ : décomposer le champ $K_SI_S\\cos\\omega t\\cos\\theta$ en champs tournants. Intérêt.",
+                  "reponse": "$\\cos\\omega t\\cos\\theta=\\frac12[\\cos(\\theta-\\omega t)+\\cos(\\theta+\\omega t)]$ : un champ tournant direct et un champ tournant inverse de même amplitude $\\frac{K_SI_S}2$ : champ pulsant, valeur moyenne du couple nulle sur un rotor synchrone. Une deuxième phase en quadrature élimine l'onde inverse (les termes en $\\cos(\\theta+\\omega t)$ se compensent) et double l'onde directe."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Champ rotorique : expression et signification de $\\alpha_R$, $K_R$, $I_R$.",
+                  "reponse": "Rotor parcouru par un courant continu $I_R$ avec encoches : $\\vec B_R=K_RI_R\\cos(\\theta-\\alpha_R)\\vec u_r$ ; $\\alpha_R$ repère la position angulaire du rotor (direction du maximum du champ rotorique), $K_R$ constante géométrique. Pour $\\alpha_R=0$ on retrouve la forme d'une phase du stator."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Énergie électromagnétique de l'entrefer : pourquoi n'est-ce que l'entrefer qui compte ? Établir l'expression en fonction de $\\alpha_R$ et $\\omega t$.",
+                  "reponse": "$E_m=\\iiint\\frac{B^2}{2\\mu_0\\mu_r}d\\tau$ : la densité d'énergie dans le fer est $\\mu_r$ fois plus faible que dans l'air, négligeable ; reste $E_m=\\iiint_{entrefer}\\frac{(\\vec B_S+\\vec B_R)^2}{2\\mu_0}d\\tau$, $d\\tau=R\\,d\\theta\\,e\\,\\ell$.\nTermes : $I_1=\\int_0^{2\\pi}K_S^2I_S^2\\cos^2(\\theta-\\omega t)d\\theta=\\pi K_S^2I_S^2$ ; $I_2=\\pi K_R^2I_R^2$ (le polycopié écrit $K_S^2I_S^2$, coquille) ; terme croisé $I_3=2K_SK_RI_SI_R\\int_0^{2\\pi}\\cos(\\theta-\\omega t)\\cos(\\theta-\\alpha_R)d\\theta=2\\pi K_SK_RI_SI_R\\cos(\\alpha_R-\\omega t)$ (le $\\cos(2\\theta-\\dots)$ est de moyenne nulle).\n$E_m=\\frac{\\pi eR\\ell}{2\\mu_0}\\left(K_S^2I_S^2+K_R^2I_R^2+2K_SK_RI_SI_R\\cos(\\alpha_R-\\omega t)\\right)=\\frac V{4\\mu_0}(\\dots)$ avec $V=2\\pi Re\\ell$ volume de l'entrefer."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Couple sur le rotor : formule $\\Gamma=\\frac{\\partial E_m}{\\partial\\alpha_R}$ et calcul.",
+                  "reponse": "$\\Gamma=\\frac{\\partial E_m}{\\partial\\alpha_R}=\\frac V{4\\mu_0}\\times2K_SK_RI_SI_R\\times(-\\sin(\\alpha_R-\\omega t))=\\frac{V}{2\\mu_0}K_SK_RI_SI_R\\sin(\\omega t-\\alpha_R)$.\n(Les termes en $K_S^2,K_R^2$ ne dépendent pas de $\\alpha_R$.) Le couple est issu du seul terme croisé, produit des deux champs : il n'existe que si stator et rotor sont tous deux excités."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Condition de synchronisme : énoncé et démonstration. Que se passe-t-il si elle n'est pas respectée ?",
+                  "reponse": "Rotor à $\\omega_R$ constant : $\\alpha_R=\\omega_Rt-\\alpha$ donc $\\langle\\Gamma\\rangle=\\frac V{2\\mu_0}K_SK_RI_SI_R\\langle\\sin((\\omega-\\omega_R)t+\\alpha)\\rangle$. Si $\\omega_R\\ne\\omega$, la moyenne d'un sinus de pulsation non nulle est nulle : couple moyen nul (couple alterné, pas d'entraînement).\nCondition de synchronisme : $\\omega_R=\\omega$. Alors $\\Gamma=\\Gamma_{max}\\sin\\alpha$ avec $\\Gamma_{max}=\\frac V{2\\mu_0}K_SK_RI_SI_R$, constant : couple non nul."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Signification de l'angle $\\alpha$ et signe du couple selon moteur ou alternateur. Pourquoi $\\alpha<0$ en alternateur ?",
+                  "reponse": "$\\alpha$ est l'écart angulaire entre le moment magnétique du rotor et le maximum du champ statorique ($\\alpha_R=\\omega t-\\alpha$). Moteur : $\\Gamma>0$, $\\alpha>0$, le rotor est en retard sur le champ tournant. Alternateur : le rotor, entraîné par un couple extérieur, crée un champ tournant qui induit des courants dans le stator ; par la loi de Lenz ils s'opposent à la rotation : $\\Gamma<0$, $\\alpha<0$, rotor en avance."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Stabilité des points de fonctionnement d'un moteur synchrone : théorème du moment cinétique, deux points $\\alpha_1,\\alpha_2$.",
+                  "reponse": "$J\\frac{d\\omega}{dt}=\\Gamma-\\Gamma_c=0$ en régime permanent ; pour $\\Gamma_c<\\Gamma_{max}$, deux solutions $\\alpha_1<\\frac\\pi2$ et $\\alpha_2=\\pi-\\alpha_1>\\frac\\pi2$ de $\\Gamma_{max}\\sin\\alpha=\\Gamma_c$.\nEn $\\alpha_1$ : si $\\Gamma_c$ augmente, le rotor ralentit, $\\alpha$ augmente, $\\Gamma=\\Gamma_{max}\\sin\\alpha$ augmente (croissante sur $[0,\\frac\\pi2]$) : il se « raccroche », stable. En $\\alpha_2$ : $\\alpha$ augmente mais $\\Gamma$ diminue : le rotor ralentit davantage, décroche : instable.\nDomaine stable : $\\alpha\\in[0,\\frac\\pi2[$ (avec asservissement on peut stabiliser au-delà)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Décrochage : à quelle condition ? Que se passe-t-il quand $\\Gamma_c>\\Gamma_{max}$ ? Application : $\\Gamma_{max}=300$ N·m, $\\Gamma_c=150$ N·m.",
+                  "reponse": "Si $\\Gamma_c>\\Gamma_{max}=\\frac V{2\\mu_0}K_SK_RI_SI_R$ aucun point d'équilibre n'existe : le rotor ralentit, perd le synchronisme, et le couple moyen devient nul : le moteur s'arrête (décrochage).\nApplication : $\\sin\\alpha_1=\\frac{150}{300}=0{,}5$, $\\alpha_1=30^\\circ$ (stable) ; $\\alpha_2=150^\\circ$ (instable). Marge : on peut doubler la charge avant décrochage."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi un moteur synchrone ne démarre-t-il pas seul ? Trois solutions de démarrage.",
+                  "reponse": "Au démarrage $\\omega_R=0\\ne\\omega$ : couple moyen nul (couple alterné de valeur moyenne nulle), la condition de synchronisme n'est pas satisfaite. Solutions :\n- Lanceur : moteur à courant continu qui amène le rotor près de $\\omega$, puis on le coupe (presque abandonné, coût).\n- Onduleur : fréquence variable, on démarre à $f\\approx0$ où le rotor s'accroche, puis on monte $f$ lentement (batteries, TGV).\n- Démarrage asynchrone : rotor non alimenté, champ variable induit des courants dans le rotor, forces de Laplace le lancent ; près de la vitesse, on rebranche l'alimentation rotorique."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Schéma électrique équivalent du rotor : justifier $R_R$ seul (pas de $L_R$ ni de mutuelle).",
+                  "reponse": "Résistance $R_R$ du bobinage : oui. Auto-induction : $u_L=L_R\\frac{dI_R}{dt}=0$ car $I_R$ est continu. Induction mutuelle : le rotor tourne à la même vitesse que le champ statorique, le flux du champ statorique à travers le rotor est constant : pas de f.é.m. Le rotor se réduit à $R_R$ avec $U_R=R_RI_R$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Flux et f.é.m. induits dans la phase $C_1$ du stator : auto-induction, mutuelle entre phases, mutuelle rotor-stator.",
+                  "reponse": "- Auto : $\\phi_{S1\\to S1}=L_Si_1$, $e_{1\\to1}=-L_S\\frac{di_1}{dt}$.\n- Entre phases statoriques : le flux de $\\vec B_{S2}$ à travers $C_1$ est nul ($C_1$ et $C_2$ décalés de $\\frac\\pi2$ : le flux d'un champ en $\\sin\\theta$ à travers une phase en $\\cos\\theta$ est $\\int\\sin\\theta\\cos\\theta\\,d\\theta=0$) : pas de mutuelle entre phases.\n- Rotor : $\\Phi_{R\\to S1}=M_1(\\alpha_R)I_R=\\sqrt2M_0\\cos\\alpha_R\\,I_R$ (maximal pour $\\alpha_R=0$, nul pour $\\frac\\pi2$), d'où $e_{R\\to S1}=-\\frac{d\\Phi_{R\\to S1}}{dt}=\\sqrt2M_0I_R\\sin\\alpha_R\\,\\frac{d\\alpha_R}{dt}=\\sqrt2M_0I_R\\omega\\sin\\alpha_R$ (facteur $\\sqrt2$ pour simplifier). Valeur efficace $E_{eff}=M_0I_R\\omega=\\varphi_0\\omega$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Inducteur / induit dans la machine synchrone : définitions et attribution.",
+                  "reponse": "Inducteur : circuit qui génère le champ donnant naissance à la force (contre-)électromotrice. Induit : circuit où apparaît la f.(c.)é.m. Ici le rotor est l'inducteur (champ rotorique $\\vec B_R$ tournant), le stator est l'induit (la f.c.é.m. apparaît dans ses phases)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Schéma équivalent d'une phase statorique en moteur : composants, orientation, expression de la f.c.é.m., écriture de la loi des mailles.",
+                  "reponse": "Tension d'alimentation $u_1$, résistance $R_S$, inductance $L_S$ et f.c.é.m. $e_1'$ en série, toutes en convention récepteur : $u_1=R_Si_1+L_S\\frac{di_1}{dt}+e_1'$. Valeur efficace $E'_{eff}=M_0I_R\\omega=\\varphi_0\\omega$ : proportionnelle à la vitesse de rotation.\nOrientation en récepteur car la machine absorbe de l'énergie électrique pour la convertir. En complexe (Fresnel) : $\\underline U=\\underline E'+(R_S+jL_S\\omega)\\underline I$. Hors polycopié, le diagramme sert à lier $U$, $E'$, $I$ et l'angle interne."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Schéma équivalent en alternateur : différences avec le moteur. Valeur de la f.é.m. à vide.",
+                  "reponse": "Mêmes éléments $R_S$, $L_S$, mais la f.é.m. $e_1$ est orientée en convention générateur : $\\underline E=\\underline V+(R_S+jL_S\\omega)\\underline I$ où $\\underline V$ est la tension de sortie de la phase. $E_{eff}=\\varphi_0\\omega$ ; à vide ($I=0$) : $V_{eff}=\\varphi_0\\omega=M_0I_R\\omega$, donc proportionnelle à la vitesse et au courant d'excitation $I_R$ (réglage de la tension par $I_R$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Bilan de puissance du moteur synchrone : $P_e$, pertes, $P_{em}$, $P_u$, rendement. Expression des pertes cuivre.",
+                  "reponse": "$P_e=\\langle u_1i_1\\rangle+\\langle u_2i_2\\rangle+U_RI_R$.\nPertes cuivre : $P_{cuivre}=2R_SI_{S,eff}^2+R_RI_R^2$ (deux phases).\n$P_{em}=P_e-P_{cuivre}=\\Gamma_{em}\\omega$.\n$P_{meca}=P_{em}-P_{fer}$ ; $P_u=P_e-P_{cuivre}-P_{fer}-P_{frott}=\\Gamma_u\\omega$.\n$\\eta=\\frac{P_u}{P_e}\\approx90\\%$. Pertes collectives $P_{col}=P_{fer}+P_{frott}$ (dépendent de la vitesse)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Bilan de puissance de l'alternateur.",
+                  "reponse": "Entrée mécanique $P_e=\\Gamma_{op}\\omega$ ($\\Gamma_{op}$ couple de l'opérateur sur l'arbre). Pertes : frottements $P_{frott}$, fer $P_{fer}$, cuivre rotor et stator. Sortie électrique : $P_s=P_e-P_{frott}-P_{fer}-P_{cuivre}$ (le polycopié écrit $P_s=P_e-P_{fer}-P_{cuivre}$ en oubliant $P_{frott}$, pourtant cité juste avant). Rendement $\\eta=\\frac{P_s}{P_e}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Moteur synchrone : $P_u=100$ kW à $3000$ tr/min. Calculer $\\Gamma_u$. Même question à $1500$ tr/min. Si $P_e=111$ kW, rendement.",
+                  "reponse": "$\\omega=\\frac{2\\pi\\times3000}{60}=314$ rad/s : $\\Gamma_u=\\frac{10^5}{314}\\approx318$ N·m. À $1500$ tr/min, $\\omega=157$ rad/s : $\\Gamma_u\\approx637$ N·m (même puissance, couple double). $\\eta=\\frac{100}{111}\\approx90\\%$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Hors polycopié : nombre de paires de pôles $p$ et vitesse de synchronisme. Application à $50$ Hz.",
+                  "reponse": "Avec $p$ paires de pôles le champ tournant a pour pulsation spatiale $\\omega/p$ : $\\omega_R=\\frac\\omega p$, soit $N=\\frac{60f}p$ tr/min. À $f=50$ Hz : $p=1$ : $3000$ tr/min ; $p=2$ : $1500$ tr/min (les « 1500 à 3000 tr/min » des pôles lisses) ; $p=10$ : $300$ tr/min (alternateur hydraulique à pôles saillants, vitesses lentes). Le programme étudie $p=1$ (bipolaire)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer que $P_{em}=\\Gamma\\omega$ est cohérent avec $P_{em}=2E'_{eff}I_{eff}\\cos\\psi$ (hors polycopié, ordre de grandeur).",
+                  "reponse": "La puissance électromagnétique est celle absorbée par les f.c.é.m. des deux phases : $P_{em}=2\\langle e'i\\rangle=2E'_{eff}I_{eff}\\cos\\psi$ avec $\\psi$ le déphasage entre $e'$ et $i$ ; avec $E'_{eff}=\\varphi_0\\omega$ : $\\Gamma=\\frac{P_{em}}\\omega=2\\varphi_0I_{eff}\\cos\\psi$. Couple proportionnel au courant statorique et à $\\varphi_0=M_0I_R$ (flux d'excitation) ; il s'annule si $\\psi=\\frac\\pi2$ (courant en quadrature)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi la f.c.é.m. est-elle proportionnelle à $\\omega$ et quelle conséquence sur l'appel de courant au démarrage / en vitesse ?",
+                  "reponse": "$E'_{eff}=\\varphi_0\\omega$ proportionnelle à la vitesse : à l'arrêt $E'=0$, le courant est limité seulement par $R_S+jL_S\\omega$ (grand si $U$ est nominal) : d'où un onduleur à fréquence et tension croissantes ($\\frac Uf$ constant). À vitesse nominale $E'$ s'oppose à la tension d'alimentation et limite le courant."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi le rotor d'un alternateur à vide ne subit-il qu'un couple de frottements, et quel est l'effet de la charge ?",
+                  "reponse": "À vide, pas de courant statorique : pas de champ statorique, donc pas de couple électromagnétique ; l'opérateur ne fournit que les pertes ($P_{frott}$, $P_{fer}$). En charge, le courant statorique crée un champ tournant qui, par la loi de Lenz, s'oppose à la rotation : $\\Gamma<0$, qu'il faut compenser par $\\Gamma_{op}$ ; la puissance mécanique fournie croît avec la charge."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Une machine synchrone peut démarrer seule sur le réseau $50$ Hz avec un rotor initialement immobile. »",
+                  "reponse": "Faux : à $\\omega_R=0\\ne\\omega$ le couple moyen est nul ; il faut lanceur, onduleur ou démarrage asynchrone."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le champ créé par une seule phase alimentée en alternatif est tournant. »",
+                  "reponse": "Faux : il est pulsant ($\\propto\\cos\\omega t\\cos\\theta$), somme de deux champs tournants en sens opposés. Il faut deux phases en quadrature (deux circuits à $\\frac\\pi2$) pour obtenir $\\cos(\\theta-\\omega t)$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Pour $\\alpha\\in]\\frac\\pi2,\\pi[$ le point de fonctionnement est stable car $\\Gamma>0$. »",
+                  "reponse": "Faux : le signe du couple ne suffit pas, il faut que $\\Gamma$ croisse avec $\\alpha$ : sur $]\\frac\\pi2,\\pi[$, $\\Gamma_{max}\\sin\\alpha$ décroît : instable (décrochage). Stable sur $[0,\\frac\\pi2[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le moteur synchrone tourne à une vitesse inférieure à celle du champ statorique d'un glissement $g$. »",
+                  "reponse": "Faux : c'est la machine asynchrone qui glisse. Synchrone : $\\omega_R=\\omega$ exactement ; seul l'angle $\\alpha$ varie avec la charge."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « En alternateur, la f.é.m. induite est indépendante de la vitesse de rotation. »",
+                  "reponse": "Faux : $E_{eff}=\\varphi_0\\omega=M_0I_R\\omega$, proportionnelle à $\\omega$ (et à $I_R$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le couple moyen d'un moteur synchrone est non nul même si $\\omega_R\\ne\\omega$. »",
+                  "reponse": "Faux : $\\langle\\sin((\\omega-\\omega_R)t+\\alpha)\\rangle=0$ si $\\omega\\ne\\omega_R$."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
           "isAvantDernier": true,
           "hue": 134.25824175824164,
           "color": "hsl(134.3,100%,56%)"
@@ -9739,9 +10531,327 @@
               "corrige": false
             }
           ],
-          "questions": [],
-          "questionSets": [],
-          "hasQuestions": false,
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Définitions de la valeur moyenne et de la valeur efficace d'un signal $T$-périodique. Pourquoi peut-on choisir $t_0$ quelconque ?",
+              "reponse": "$\\langle s\\rangle=\\frac1T\\int_{t_0}^{t_0+T}s(t)\\,dt$ ; $S_{eff}=\\sqrt{\\langle s^2\\rangle}=\\sqrt{\\frac1T\\int_{t_0}^{t_0+T}s^2(t)\\,dt}$ (racine de la moyenne du carré : « RMS »).\n$t_0$ quelconque : l'intégrale d'une fonction $T$-périodique sur une période ne dépend pas de l'instant de départ."
+            },
+            {
+              "type": "Question",
+              "enonce": "Puissance instantanée et puissance moyenne reçues par un dipôle : définitions, rôle de la convention.",
+              "reponse": "Convention récepteur ($u$ et $i$ fléchées en sens opposés) : $p(t)=u(t)i(t)$ puissance reçue ; $P=\\langle p\\rangle=\\frac1T\\int_{t_0}^{t_0+T}u\\,i\\,dt$. En convention générateur, $p=ui$ est la puissance fournie par le dipôle."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer qu'un condensateur ou une bobine idéale ne consomment aucune puissance moyenne en régime périodique.",
+              "reponse": "Condensateur (récepteur) : $i=C\\frac{du}{dt}$, $P=\\frac1T\\int_{t_0}^{t_0+T}Cu\\frac{du}{dt}dt=\\frac CT\\left[\\frac{u^2}2\\right]_{t_0}^{t_0+T}=0$ car $u(t_0+T)=u(t_0)$.\nBobine : $u=L\\frac{di}{dt}$, $P=\\frac LT\\left[\\frac{i^2}2\\right]=0$ de même. Ils stockent puis restituent l'énergie ($\\frac12Cu^2$, $\\frac12Li^2$ périodiques). Seules les résistances (et dipôles réels, convertisseurs électromécaniques) consomment."
+            },
+            {
+              "type": "Question",
+              "enonce": "Valeur moyenne et valeur efficace d'un signal $s=S_m\\cos(\\omega t+\\varphi_s)$ : calcul complet.",
+              "reponse": "$\\langle s\\rangle=0$ (aire nette nulle sur une période).\n$S_{eff}^2=\\frac{S_m^2}T\\int_0^T\\cos^2(\\omega t+\\varphi_s)dt=\\frac{S_m^2}{2T}\\int_0^T\\left[1+\\cos(2\\omega t+2\\varphi_s)\\right]dt=\\frac{S_m^2}2$ (le cosinus à $2\\omega$ est de moyenne nulle sur $T$, soit deux périodes de ce terme). Donc $S_{eff}=\\frac{S_m}{\\sqrt2}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Valeur efficace d'un signal $s(t)=S_0+S_m\\cos(\\omega t)$ (composante continue + sinus). Valeur efficace d'un créneau symétrique $\\pm A$ et d'un triangle symétrique d'amplitude $A$.",
+              "reponse": "$s_{eff}^2=\\langle S_0^2+2S_0S_m\\cos\\omega t+S_m^2\\cos^2\\omega t\\rangle=S_0^2+\\frac{S_m^2}2$, soit $s_{eff}=\\sqrt{S_0^2+\\frac{S_m^2}2}$ (pas $S_0+\\frac{S_m}{\\sqrt2}$ : les valeurs efficaces ne s'ajoutent pas).\nCréneau symétrique $\\pm A$ : $s^2=A^2$ partout, $s_{eff}=A$.\nTriangle symétrique d'amplitude $A$ : sur un quart de période $s=A\\frac t{T/4}$, donc $\\langle s^2\\rangle=\\frac1{T/4}\\int_0^{T/4}\\left(\\frac{4At}T\\right)^2dt=\\frac{A^2}3$ et $s_{eff}=\\frac A{\\sqrt3}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Impédance complexe : définition, module, argument. Que représente $\\varphi$ ? Convention de signe.",
+              "reponse": "$\\underline Z=\\frac{\\underline u}{\\underline i}=Z\\,e^{j\\varphi}$ avec $Z=|\\underline Z|=\\frac{U_m}{I_m}=\\frac{U_{eff}}{I_{eff}}$ et $\\varphi=\\arg\\underline Z=\\varphi_u-\\varphi_i$ : avance de phase de la tension sur l'intensité (convention récepteur)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Admittance complexe : définition et lien avec $\\varphi$.",
+              "reponse": "$\\underline Y=\\frac{\\underline i}{\\underline u}=\\frac1{\\underline Z}=\\frac1Z e^{-j\\varphi}$ (argument $-\\varphi$, module $\\frac{I_{eff}}{U_{eff}}$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Impédance $\\underline Z=R+jX$ : signification de $R$ et $X$, classification résistif/inductif/capacitif, expression de $\\cos\\varphi$.",
+              "reponse": "$R=\\operatorname{Re}\\underline Z\\ge0$ résistance, $X=\\operatorname{Im}\\underline Z$ réactance (de signe quelconque).\n- $X=0$ : résistif, $\\varphi=0$ ($u$ et $i$ en phase).\n- $X>0$ : inductif, $\\varphi>0$, $u$ en avance sur $i$ (bobine : $X=L\\omega$).\n- $X<0$ : capacitif, $\\varphi<0$, $i$ en avance sur $u$ (condensateur : $X=-\\frac1{C\\omega}$).\n$\\cos\\varphi=\\frac R{|\\underline Z|}=\\frac R{\\sqrt{R^2+X^2}}$, $\\tan\\varphi=\\frac XR$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Établir $P=U_{eff}I_{eff}\\cos\\varphi$ à partir des signaux réels. Donner aussi l'expression de $p(t)$.",
+              "reponse": "$u=U_m\\cos(\\omega t+\\varphi_u)$, $i=I_m\\cos(\\omega t+\\varphi_i)$ : $p=U_mI_m\\cos(\\omega t+\\varphi_u)\\cos(\\omega t+\\varphi_i)=\\frac{U_mI_m}2\\left[\\cos(\\varphi_u-\\varphi_i)+\\cos(2\\omega t+\\varphi_u+\\varphi_i)\\right]$.\nLe second terme est de moyenne nulle sur une période : $P=\\frac{U_mI_m}2\\cos\\varphi=U_{eff}I_{eff}\\cos\\varphi$ (car $U_{eff}I_{eff}=\\frac{U_mI_m}2$).\n$p(t)=U_{eff}I_{eff}\\left[\\cos\\varphi+\\cos(2\\omega t+\\varphi_u+\\varphi_i)\\right]$ : oscille à la pulsation $2\\omega$ autour de sa moyenne $P$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Facteur de puissance : définition, signe, valeurs remarquables. Pourquoi un dipôle purement réactif a-t-il $P=0$ ?",
+              "reponse": "Facteur de puissance $=\\cos\\varphi\\in[0,1]$ (pour un dipôle passif $R\\ge0$, $|\\varphi|\\le\\frac\\pi2$). $\\cos\\varphi=1$ : résistif, toute la puissance apparente est active. Dipôle purement réactif ($R=0$) : $\\varphi=\\pm\\frac\\pi2$, $\\cos\\varphi=0$, donc $P=0$ (cohérent avec bobine/condensateur idéaux).\nRemarque : $\\cos\\varphi$ ne distingue pas inductif/capacitif ($\\cos$ paire)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Puissance moyenne avec les signaux complexes : formule, démonstration. Pourquoi ne peut-on pas définir une « puissance complexe » $\\underline u\\,\\underline i$ ?",
+              "reponse": "$P=\\frac12\\operatorname{Re}(\\underline u\\,\\underline i^*)$ avec $\\underline u=\\sqrt2U_{eff}e^{j(\\omega t+\\varphi_u)}$, $\\underline i=\\sqrt2I_{eff}e^{j(\\omega t+\\varphi_i)}$.\n$\\frac12\\operatorname{Re}\\left(2U_{eff}I_{eff}e^{j(\\varphi_u-\\varphi_i)}\\right)=U_{eff}I_{eff}\\cos\\varphi$ ✓ (la dépendance en $\\omega t$ disparaît : $\\underline i^*$ conjugue la phase).\nLe produit $\\underline u\\,\\underline i$ n'a aucun sens physique : le produit de deux signaux n'est pas linéaire, $\\operatorname{Re}(\\underline u\\underline i)\\ne\\operatorname{Re}\\underline u\\cdot\\operatorname{Re}\\underline i$ (il contient $e^{2j\\omega t}$) ; il faut conjuguer l'un des deux pour obtenir la moyenne."
+            },
+            {
+              "type": "Question",
+              "enonce": "Exprimer $P$ avec $\\operatorname{Re}\\underline Z$ puis avec $\\operatorname{Re}\\underline Y$.",
+              "reponse": "$\\underline Z=\\frac{U_{eff}}{I_{eff}}e^{j\\varphi}\\Rightarrow\\operatorname{Re}\\underline Z=\\frac{U_{eff}}{I_{eff}}\\cos\\varphi$ donc $P=\\operatorname{Re}(\\underline Z)\\,I_{eff}^2$.\n$\\underline Y=\\frac{I_{eff}}{U_{eff}}e^{-j\\varphi}\\Rightarrow\\operatorname{Re}\\underline Y=\\frac{I_{eff}}{U_{eff}}\\cos\\varphi$ donc $P=\\operatorname{Re}(\\underline Y)\\,U_{eff}^2$.\nAttention : $\\operatorname{Re}\\underline Y\\ne\\frac1{\\operatorname{Re}\\underline Z}$ en général (sauf dipôle purement résistif)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Un dipôle $R$ en série avec $L$ est alimenté sous $U_{eff}$. Calculer $I_{eff}$, $\\varphi$, $P$ par les trois formules (cohérence).",
+              "reponse": "$\\underline Z=R+jL\\omega$, $|\\underline Z|=\\sqrt{R^2+L^2\\omega^2}$, $\\tan\\varphi=\\frac{L\\omega}R$. $I_{eff}=\\frac{U_{eff}}{|\\underline Z|}$.\n- $P=U_{eff}I_{eff}\\cos\\varphi=\\frac{U_{eff}^2R}{R^2+L^2\\omega^2}$ ($\\cos\\varphi=\\frac R{|\\underline Z|}$).\n- $P=\\operatorname{Re}(\\underline Z)I_{eff}^2=R\\frac{U_{eff}^2}{R^2+L^2\\omega^2}$ ✓.\n- $\\underline Y=\\frac{R-jL\\omega}{R^2+L^2\\omega^2}$, $P=\\operatorname{Re}\\underline YU_{eff}^2$ ✓.\nTout est dissipé dans $R$ : la bobine ne consomme rien."
+            },
+            {
+              "type": "Question",
+              "enonce": "Représentation de Fresnel : principe, règles, utilité. Pourquoi la longueur des flèches est-elle la valeur efficace ?",
+              "reponse": "Représentation plane de signaux sinusoïdaux de même fréquence : une flèche par signal, de longueur la valeur efficace (ou l'amplitude, tant que c'est cohérent pour tous), l'angle entre deux flèches égal au déphasage ; un signal de référence est placé sur l'axe horizontal ; la somme de signaux = somme vectorielle des flèches (bout à bout).\nUtilité : trouver la valeur efficace d'une somme sans calcul de trigonométrie. (La longueur est proportionnelle à l'amplitude, donc à la valeur efficace ; on choisit $S_{eff}$ par commodité.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Valeur efficace de $u=u_1+u_2$ avec $u_2$ déphasée de $\\Delta\\varphi$ par rapport à $u_1$ : formule. Cas particuliers $\\Delta\\varphi=0,\\pi,\\frac\\pi2$.",
+              "reponse": "$U_{eff}=\\sqrt{(U_1+U_2\\cos\\Delta\\varphi)^2+(U_2\\sin\\Delta\\varphi)^2}=\\sqrt{U_1^2+U_2^2+2U_1U_2\\cos\\Delta\\varphi}$.\n- $\\Delta\\varphi=0$ : $U_1+U_2$. - $\\Delta\\varphi=\\pi$ : $|U_1-U_2|$. - $\\Delta\\varphi=\\frac\\pi2$ : $\\sqrt{U_1^2+U_2^2}$ (3 V et 4 V en quadrature donnent 5 V).\nLes valeurs efficaces ne s'additionnent pas en général."
+            },
+            {
+              "type": "Question",
+              "enonce": "Circuit RLC série alimenté par $e=\\sqrt2E\\cos(\\omega t+\\varphi)$ : établir $I_{eff}$ par Fresnel.",
+              "reponse": "Loi des mailles $e=u_R+u_L+u_C$. Référence : $u_R$ en phase avec $i$ (flèche horizontale, longueur $RI_{eff}$). $u_L$ en quadrature avance (vers le haut, $L\\omega I_{eff}$). $u_C$ en quadrature retard (vers le bas, $\\frac{I_{eff}}{C\\omega}$). $E$ = somme des flèches ; Pythagore :\n$E^2=(RI_{eff})^2+\\left(L\\omega I_{eff}-\\frac{I_{eff}}{C\\omega}\\right)^2$, soit $I_{eff}=\\frac E{\\sqrt{R^2+\\left(L\\omega-\\frac1{C\\omega}\\right)^2}}$.\nDéphasage : $\\tan\\varphi_{e/i}=\\frac{L\\omega-1/C\\omega}R$. Résultat identique à $|\\underline Z|$ de $\\underline Z=R+j\\left(L\\omega-\\frac1{C\\omega}\\right)$."
+            },
+            {
+              "type": "Question",
+              "enonce": "RLC série : à quelle pulsation $I_{eff}$ est-il maximal ? Valeur de $I_{eff}$, de $P$, des tensions aux bornes de $L$ et $C$ à cette pulsation (coefficient de qualité).",
+              "reponse": "Maximum quand $L\\omega=\\frac1{C\\omega}$ : $\\omega_0=\\frac1{\\sqrt{LC}}$. Alors $\\underline Z=R$ (résistif, $\\varphi=0$), $I_{eff}=\\frac ER$, $P=\\frac{E^2}R$ (maximale pour $E$ donné).\n$U_{L,eff}=L\\omega_0I_{eff}=\\frac{L\\omega_0}RE=QE$ et $U_{C,eff}=\\frac{I_{eff}}{C\\omega_0}=QE$ avec $Q=\\frac{L\\omega_0}R=\\frac1{RC\\omega_0}$. Les deux tensions sont en opposition de phase ($u_L+u_C=0$) mais chacune peut valoir $QE\\gg E$ : surtension à la résonance, attention à la tenue en tension du condensateur."
+            },
+            {
+              "type": "Question",
+              "enonce": "Série de Fourier d'un signal périodique : valeur efficace en fonction des harmoniques. Démonstration par orthogonalité.",
+              "reponse": "Pour $s=\\sum_{k\\ge1}S_{m,k}\\cos(k\\omega t+\\varphi_k)$ (valeur moyenne nulle) : $S_{eff}^2=\\sum_{k\\ge1}\\frac{S_{m,k}^2}2=\\sum_kS_{k,eff}^2$ (somme quadratique).\nPreuve : $s^2=\\sum_k\\sum_lS_kS_l\\cos(k\\omega t+\\varphi_k)\\cos(l\\omega t+\\varphi_l)$ ; pour $k\\ne l$ la moyenne sur $T$ est nulle (produit de cosinus $=\\frac12[\\cos((k-l)\\omega t+\\dots)+\\cos((k+l)\\omega t+\\dots)]$, deux termes de moyenne nulle) ; pour $k=l$ on retrouve $\\frac{S_k^2}2$.\nAvec composante continue $S_0$ : $S_{eff}^2=S_0^2+\\sum_kS_{k,eff}^2$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Puissance moyenne en régime périodique non sinusoïdal : formule et justification. Que devient-elle avec une composante continue ?",
+              "reponse": "$P=\\sum_kU_{k,eff}I_{k,eff}\\cos\\varphi_k$ (somme sur $k\\ge1$ ; le polycopié écrit « $i=1$ » par une coquille d'indice). Justification : par orthogonalité, les produits $u_k\\,i_l$ avec $k\\ne l$ ont une moyenne nulle : seules les puissances de chaque harmonique comptent, il n'y a pas de couplage entre harmoniques différentes.\nAvec composante continue : $P=U_0I_0+\\sum_{k\\ge1}U_{k,eff}I_{k,eff}\\cos\\varphi_k$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Un dipôle linéaire alimenté par $u=U_1\\sqrt2\\cos\\omega t+U_3\\sqrt2\\cos3\\omega t$. Que peut-on dire de $P$ ? Valeur de $I_{eff}$ ?",
+              "reponse": "Linéaire : chaque harmonique voit son impédance $\\underline Z(k\\omega)$ : $I_{k,eff}=\\frac{U_k}{|\\underline Z(k\\omega)|}$ et $\\varphi_k=\\arg\\underline Z(k\\omega)$.\n$P=\\sum_{k=1,3}\\frac{U_k^2}{|\\underline Z(k\\omega)|}\\cos\\varphi_k=\\sum_kRe(\\underline Z(k\\omega))I_{k,eff}^2$ ; $I_{eff}=\\sqrt{I_1^2+I_3^2}$. Pour un dipôle inductif, $\\underline Z(3\\omega)$ est plus grand : le courant est plus « sinusoïdal » que la tension (filtrage)."
+            },
+            {
+              "type": "Question",
+              "enonce": "(Hors polycopié, classique) Puissance apparente, active, réactive : définitions, relation, lien avec $\\frac12\\underline u\\underline i^*$.",
+              "reponse": "$S=U_{eff}I_{eff}$ (en VA), $P=S\\cos\\varphi$ (W), $Q=S\\sin\\varphi$ (var, puissance réactive, signée : $>0$ pour un dipôle inductif). Puissance complexe $\\underline{\\mathcal S}=\\underline U\\,\\underline I^*=P+jQ$ (avec les complexes efficaces), donc $S^2=P^2+Q^2$. $\\underline{\\mathcal S}=\\underline Z I_{eff}^2=RI_{eff}^2+jXI_{eff}^2$ : $P=RI_{eff}^2$, $Q=XI_{eff}^2$.\nBoucherot : $P$ et $Q$ se conservent (s'additionnent) pour des dipôles associés, mais pas $S$."
+            },
+            {
+              "type": "Question",
+              "enonce": "(Hors polycopié, classique) Relèvement du facteur de puissance : une charge consomme $P$ sous $U_{eff}$, de facteur de puissance $\\cos\\varphi_1$ inductif. On place un condensateur $C$ en parallèle pour obtenir $\\cos\\varphi_2$. Calculer $C$.",
+              "reponse": "Le condensateur ne change pas $P$ mais apporte $Q_C=-C\\omega U_{eff}^2$. Avant : $Q_1=P\\tan\\varphi_1$ ; après : $Q_2=P\\tan\\varphi_2=Q_1-C\\omega U_{eff}^2$.\n$C=\\frac{P(\\tan\\varphi_1-\\tan\\varphi_2)}{\\omega U_{eff}^2}$.\nIntérêt : à $P$ et $U_{eff}$ fixés, $I_{eff}=\\frac P{U_{eff}\\cos\\varphi}$ diminue quand $\\cos\\varphi\\to1$, donc les pertes Joule en ligne $R_{ligne}I_{eff}^2$ diminuent d'un facteur $\\left(\\frac{\\cos\\varphi_2}{\\cos\\varphi_1}\\right)^2$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Application : $P=10$ kW, $U_{eff}=230$ V, $f=50$ Hz, $\\cos\\varphi_1=0{,}6$ inductif. Quel $C$ pour $\\cos\\varphi_2=0{,}95$ ? Que gagne-t-on sur le courant en ligne ?",
+              "reponse": "$\\tan\\varphi_1=\\frac{0{,}8}{0{,}6}=1{,}333$ ; $\\cos\\varphi_2=0{,}95\\Rightarrow\\tan\\varphi_2=0{,}329$.\n$C=\\frac{10^4(1{,}333-0{,}329)}{2\\pi\\times50\\times230^2}=\\frac{10040}{1{,}662\\times10^7}\\approx6{,}0\\times10^{-4}$ F $=600\\ \\mu$F.\nCourant : avant $I=\\frac{10^4}{230\\times0{,}6}\\approx72$ A ; après $\\frac{10^4}{230\\times0{,}95}\\approx46$ A : pertes en ligne divisées par $\\left(\\frac{0{,}95}{0{,}6}\\right)^2\\approx2{,}5$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi un voltmètre « moyenne » ne peut-il pas mesurer une tension sinusoïdale, et qu'est-ce qu'un voltmètre « true RMS » ?",
+              "reponse": "La valeur moyenne d'un sinus est nulle : un appareil mesurant $\\langle s\\rangle$ (ou $\\langle|s|\\rangle$ étalonné) donne $0$ (ou une valeur erronée pour une forme non sinusoïdale). Un « true RMS » mesure $\\sqrt{\\langle s^2\\rangle}$ quelle que soit la forme, ce qui est la grandeur pertinente pour la puissance dissipée dans une résistance $P=\\frac{U_{eff}^2}R$ : la tension continue qui dissiperait la même puissance moyenne."
+            },
+            {
+              "type": "Question",
+              "enonce": "Interpréter physiquement la valeur efficace : pourquoi $230$ V efficaces valent-ils $\\approx325$ V en amplitude ?",
+              "reponse": "$U_{eff}$ est la tension continue qui dissipe dans une résistance la même puissance moyenne que la tension variable ($P=\\frac{\\langle u^2\\rangle}R=\\frac{U_{eff}^2}R$). Pour un sinus $U_m=\\sqrt2U_{eff}$ : $230\\sqrt2\\approx325$ V."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Un condensateur idéal en régime sinusoïdal consomme une puissance moyenne non nulle car il y a un courant. »",
+              "reponse": "Faux : $P=U_{eff}I_{eff}\\cos\\left(\\frac\\pi2\\right)=0$ ou directement $\\oint Cu\\,du=0$ : puissance instantanée alternée (échange d'énergie), moyenne nulle."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « $P=U_{eff}I_{eff}$ pour tout dipôle. »",
+              "reponse": "Faux : $P=U_{eff}I_{eff}\\cos\\varphi$. L'égalité n'a lieu que pour un dipôle purement résistif ($\\varphi=0$). $U_{eff}I_{eff}$ est la puissance apparente."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « La valeur efficace de $u_1+u_2$ est $U_{1,eff}+U_{2,eff}$. »",
+              "reponse": "Faux : $\\sqrt{U_1^2+U_2^2+2U_1U_2\\cos\\Delta\\varphi}$ ; égalité seulement si $\\Delta\\varphi=0$ (et pour des fréquences différentes : $\\sqrt{U_1^2+U_2^2}$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « On peut définir la puissance moyenne comme $\\operatorname{Re}(\\underline u\\,\\underline i)$. »",
+              "reponse": "Faux : il faut $\\frac12\\operatorname{Re}(\\underline u\\,\\underline i^*)$ ; $\\operatorname{Re}(\\underline u\\,\\underline i)$ dépend du temps (terme en $e^{2j\\omega t}$) et n'est pas le produit $\\operatorname{Re}\\underline u\\cdot\\operatorname{Re}\\underline i$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « $\\operatorname{Re}\\underline Y=\\frac1{\\operatorname{Re}\\underline Z}$. »",
+              "reponse": "Faux en général : $\\underline Y=\\frac{R-jX}{R^2+X^2}$, donc $\\operatorname{Re}\\underline Y=\\frac R{R^2+X^2}\\ne\\frac1R$ sauf $X=0$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si $u$ et $i$ ont des fréquences différentes, la puissance moyenne est $U_{eff}I_{eff}\\cos\\varphi$. »",
+              "reponse": "Faux : le déphasage n'est pas défini, et pour des fréquences différentes la moyenne du produit est nulle (orthogonalité). $P$ ne se calcule que harmonique par harmonique, avec des harmoniques de même rang dans $u$ et $i$."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_puissance_sinusoidal.json",
+              "label": "puissance_sinusoidal",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Définitions de la valeur moyenne et de la valeur efficace d'un signal $T$-périodique. Pourquoi peut-on choisir $t_0$ quelconque ?",
+                  "reponse": "$\\langle s\\rangle=\\frac1T\\int_{t_0}^{t_0+T}s(t)\\,dt$ ; $S_{eff}=\\sqrt{\\langle s^2\\rangle}=\\sqrt{\\frac1T\\int_{t_0}^{t_0+T}s^2(t)\\,dt}$ (racine de la moyenne du carré : « RMS »).\n$t_0$ quelconque : l'intégrale d'une fonction $T$-périodique sur une période ne dépend pas de l'instant de départ."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Puissance instantanée et puissance moyenne reçues par un dipôle : définitions, rôle de la convention.",
+                  "reponse": "Convention récepteur ($u$ et $i$ fléchées en sens opposés) : $p(t)=u(t)i(t)$ puissance reçue ; $P=\\langle p\\rangle=\\frac1T\\int_{t_0}^{t_0+T}u\\,i\\,dt$. En convention générateur, $p=ui$ est la puissance fournie par le dipôle."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer qu'un condensateur ou une bobine idéale ne consomment aucune puissance moyenne en régime périodique.",
+                  "reponse": "Condensateur (récepteur) : $i=C\\frac{du}{dt}$, $P=\\frac1T\\int_{t_0}^{t_0+T}Cu\\frac{du}{dt}dt=\\frac CT\\left[\\frac{u^2}2\\right]_{t_0}^{t_0+T}=0$ car $u(t_0+T)=u(t_0)$.\nBobine : $u=L\\frac{di}{dt}$, $P=\\frac LT\\left[\\frac{i^2}2\\right]=0$ de même. Ils stockent puis restituent l'énergie ($\\frac12Cu^2$, $\\frac12Li^2$ périodiques). Seules les résistances (et dipôles réels, convertisseurs électromécaniques) consomment."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Valeur moyenne et valeur efficace d'un signal $s=S_m\\cos(\\omega t+\\varphi_s)$ : calcul complet.",
+                  "reponse": "$\\langle s\\rangle=0$ (aire nette nulle sur une période).\n$S_{eff}^2=\\frac{S_m^2}T\\int_0^T\\cos^2(\\omega t+\\varphi_s)dt=\\frac{S_m^2}{2T}\\int_0^T\\left[1+\\cos(2\\omega t+2\\varphi_s)\\right]dt=\\frac{S_m^2}2$ (le cosinus à $2\\omega$ est de moyenne nulle sur $T$, soit deux périodes de ce terme). Donc $S_{eff}=\\frac{S_m}{\\sqrt2}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Valeur efficace d'un signal $s(t)=S_0+S_m\\cos(\\omega t)$ (composante continue + sinus). Valeur efficace d'un créneau symétrique $\\pm A$ et d'un triangle symétrique d'amplitude $A$.",
+                  "reponse": "$s_{eff}^2=\\langle S_0^2+2S_0S_m\\cos\\omega t+S_m^2\\cos^2\\omega t\\rangle=S_0^2+\\frac{S_m^2}2$, soit $s_{eff}=\\sqrt{S_0^2+\\frac{S_m^2}2}$ (pas $S_0+\\frac{S_m}{\\sqrt2}$ : les valeurs efficaces ne s'ajoutent pas).\nCréneau symétrique $\\pm A$ : $s^2=A^2$ partout, $s_{eff}=A$.\nTriangle symétrique d'amplitude $A$ : sur un quart de période $s=A\\frac t{T/4}$, donc $\\langle s^2\\rangle=\\frac1{T/4}\\int_0^{T/4}\\left(\\frac{4At}T\\right)^2dt=\\frac{A^2}3$ et $s_{eff}=\\frac A{\\sqrt3}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Impédance complexe : définition, module, argument. Que représente $\\varphi$ ? Convention de signe.",
+                  "reponse": "$\\underline Z=\\frac{\\underline u}{\\underline i}=Z\\,e^{j\\varphi}$ avec $Z=|\\underline Z|=\\frac{U_m}{I_m}=\\frac{U_{eff}}{I_{eff}}$ et $\\varphi=\\arg\\underline Z=\\varphi_u-\\varphi_i$ : avance de phase de la tension sur l'intensité (convention récepteur)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Admittance complexe : définition et lien avec $\\varphi$.",
+                  "reponse": "$\\underline Y=\\frac{\\underline i}{\\underline u}=\\frac1{\\underline Z}=\\frac1Z e^{-j\\varphi}$ (argument $-\\varphi$, module $\\frac{I_{eff}}{U_{eff}}$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Impédance $\\underline Z=R+jX$ : signification de $R$ et $X$, classification résistif/inductif/capacitif, expression de $\\cos\\varphi$.",
+                  "reponse": "$R=\\operatorname{Re}\\underline Z\\ge0$ résistance, $X=\\operatorname{Im}\\underline Z$ réactance (de signe quelconque).\n- $X=0$ : résistif, $\\varphi=0$ ($u$ et $i$ en phase).\n- $X>0$ : inductif, $\\varphi>0$, $u$ en avance sur $i$ (bobine : $X=L\\omega$).\n- $X<0$ : capacitif, $\\varphi<0$, $i$ en avance sur $u$ (condensateur : $X=-\\frac1{C\\omega}$).\n$\\cos\\varphi=\\frac R{|\\underline Z|}=\\frac R{\\sqrt{R^2+X^2}}$, $\\tan\\varphi=\\frac XR$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Établir $P=U_{eff}I_{eff}\\cos\\varphi$ à partir des signaux réels. Donner aussi l'expression de $p(t)$.",
+                  "reponse": "$u=U_m\\cos(\\omega t+\\varphi_u)$, $i=I_m\\cos(\\omega t+\\varphi_i)$ : $p=U_mI_m\\cos(\\omega t+\\varphi_u)\\cos(\\omega t+\\varphi_i)=\\frac{U_mI_m}2\\left[\\cos(\\varphi_u-\\varphi_i)+\\cos(2\\omega t+\\varphi_u+\\varphi_i)\\right]$.\nLe second terme est de moyenne nulle sur une période : $P=\\frac{U_mI_m}2\\cos\\varphi=U_{eff}I_{eff}\\cos\\varphi$ (car $U_{eff}I_{eff}=\\frac{U_mI_m}2$).\n$p(t)=U_{eff}I_{eff}\\left[\\cos\\varphi+\\cos(2\\omega t+\\varphi_u+\\varphi_i)\\right]$ : oscille à la pulsation $2\\omega$ autour de sa moyenne $P$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Facteur de puissance : définition, signe, valeurs remarquables. Pourquoi un dipôle purement réactif a-t-il $P=0$ ?",
+                  "reponse": "Facteur de puissance $=\\cos\\varphi\\in[0,1]$ (pour un dipôle passif $R\\ge0$, $|\\varphi|\\le\\frac\\pi2$). $\\cos\\varphi=1$ : résistif, toute la puissance apparente est active. Dipôle purement réactif ($R=0$) : $\\varphi=\\pm\\frac\\pi2$, $\\cos\\varphi=0$, donc $P=0$ (cohérent avec bobine/condensateur idéaux).\nRemarque : $\\cos\\varphi$ ne distingue pas inductif/capacitif ($\\cos$ paire)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Puissance moyenne avec les signaux complexes : formule, démonstration. Pourquoi ne peut-on pas définir une « puissance complexe » $\\underline u\\,\\underline i$ ?",
+                  "reponse": "$P=\\frac12\\operatorname{Re}(\\underline u\\,\\underline i^*)$ avec $\\underline u=\\sqrt2U_{eff}e^{j(\\omega t+\\varphi_u)}$, $\\underline i=\\sqrt2I_{eff}e^{j(\\omega t+\\varphi_i)}$.\n$\\frac12\\operatorname{Re}\\left(2U_{eff}I_{eff}e^{j(\\varphi_u-\\varphi_i)}\\right)=U_{eff}I_{eff}\\cos\\varphi$ ✓ (la dépendance en $\\omega t$ disparaît : $\\underline i^*$ conjugue la phase).\nLe produit $\\underline u\\,\\underline i$ n'a aucun sens physique : le produit de deux signaux n'est pas linéaire, $\\operatorname{Re}(\\underline u\\underline i)\\ne\\operatorname{Re}\\underline u\\cdot\\operatorname{Re}\\underline i$ (il contient $e^{2j\\omega t}$) ; il faut conjuguer l'un des deux pour obtenir la moyenne."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Exprimer $P$ avec $\\operatorname{Re}\\underline Z$ puis avec $\\operatorname{Re}\\underline Y$.",
+                  "reponse": "$\\underline Z=\\frac{U_{eff}}{I_{eff}}e^{j\\varphi}\\Rightarrow\\operatorname{Re}\\underline Z=\\frac{U_{eff}}{I_{eff}}\\cos\\varphi$ donc $P=\\operatorname{Re}(\\underline Z)\\,I_{eff}^2$.\n$\\underline Y=\\frac{I_{eff}}{U_{eff}}e^{-j\\varphi}\\Rightarrow\\operatorname{Re}\\underline Y=\\frac{I_{eff}}{U_{eff}}\\cos\\varphi$ donc $P=\\operatorname{Re}(\\underline Y)\\,U_{eff}^2$.\nAttention : $\\operatorname{Re}\\underline Y\\ne\\frac1{\\operatorname{Re}\\underline Z}$ en général (sauf dipôle purement résistif)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Un dipôle $R$ en série avec $L$ est alimenté sous $U_{eff}$. Calculer $I_{eff}$, $\\varphi$, $P$ par les trois formules (cohérence).",
+                  "reponse": "$\\underline Z=R+jL\\omega$, $|\\underline Z|=\\sqrt{R^2+L^2\\omega^2}$, $\\tan\\varphi=\\frac{L\\omega}R$. $I_{eff}=\\frac{U_{eff}}{|\\underline Z|}$.\n- $P=U_{eff}I_{eff}\\cos\\varphi=\\frac{U_{eff}^2R}{R^2+L^2\\omega^2}$ ($\\cos\\varphi=\\frac R{|\\underline Z|}$).\n- $P=\\operatorname{Re}(\\underline Z)I_{eff}^2=R\\frac{U_{eff}^2}{R^2+L^2\\omega^2}$ ✓.\n- $\\underline Y=\\frac{R-jL\\omega}{R^2+L^2\\omega^2}$, $P=\\operatorname{Re}\\underline YU_{eff}^2$ ✓.\nTout est dissipé dans $R$ : la bobine ne consomme rien."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Représentation de Fresnel : principe, règles, utilité. Pourquoi la longueur des flèches est-elle la valeur efficace ?",
+                  "reponse": "Représentation plane de signaux sinusoïdaux de même fréquence : une flèche par signal, de longueur la valeur efficace (ou l'amplitude, tant que c'est cohérent pour tous), l'angle entre deux flèches égal au déphasage ; un signal de référence est placé sur l'axe horizontal ; la somme de signaux = somme vectorielle des flèches (bout à bout).\nUtilité : trouver la valeur efficace d'une somme sans calcul de trigonométrie. (La longueur est proportionnelle à l'amplitude, donc à la valeur efficace ; on choisit $S_{eff}$ par commodité.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Valeur efficace de $u=u_1+u_2$ avec $u_2$ déphasée de $\\Delta\\varphi$ par rapport à $u_1$ : formule. Cas particuliers $\\Delta\\varphi=0,\\pi,\\frac\\pi2$.",
+                  "reponse": "$U_{eff}=\\sqrt{(U_1+U_2\\cos\\Delta\\varphi)^2+(U_2\\sin\\Delta\\varphi)^2}=\\sqrt{U_1^2+U_2^2+2U_1U_2\\cos\\Delta\\varphi}$.\n- $\\Delta\\varphi=0$ : $U_1+U_2$. - $\\Delta\\varphi=\\pi$ : $|U_1-U_2|$. - $\\Delta\\varphi=\\frac\\pi2$ : $\\sqrt{U_1^2+U_2^2}$ (3 V et 4 V en quadrature donnent 5 V).\nLes valeurs efficaces ne s'additionnent pas en général."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Circuit RLC série alimenté par $e=\\sqrt2E\\cos(\\omega t+\\varphi)$ : établir $I_{eff}$ par Fresnel.",
+                  "reponse": "Loi des mailles $e=u_R+u_L+u_C$. Référence : $u_R$ en phase avec $i$ (flèche horizontale, longueur $RI_{eff}$). $u_L$ en quadrature avance (vers le haut, $L\\omega I_{eff}$). $u_C$ en quadrature retard (vers le bas, $\\frac{I_{eff}}{C\\omega}$). $E$ = somme des flèches ; Pythagore :\n$E^2=(RI_{eff})^2+\\left(L\\omega I_{eff}-\\frac{I_{eff}}{C\\omega}\\right)^2$, soit $I_{eff}=\\frac E{\\sqrt{R^2+\\left(L\\omega-\\frac1{C\\omega}\\right)^2}}$.\nDéphasage : $\\tan\\varphi_{e/i}=\\frac{L\\omega-1/C\\omega}R$. Résultat identique à $|\\underline Z|$ de $\\underline Z=R+j\\left(L\\omega-\\frac1{C\\omega}\\right)$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "RLC série : à quelle pulsation $I_{eff}$ est-il maximal ? Valeur de $I_{eff}$, de $P$, des tensions aux bornes de $L$ et $C$ à cette pulsation (coefficient de qualité).",
+                  "reponse": "Maximum quand $L\\omega=\\frac1{C\\omega}$ : $\\omega_0=\\frac1{\\sqrt{LC}}$. Alors $\\underline Z=R$ (résistif, $\\varphi=0$), $I_{eff}=\\frac ER$, $P=\\frac{E^2}R$ (maximale pour $E$ donné).\n$U_{L,eff}=L\\omega_0I_{eff}=\\frac{L\\omega_0}RE=QE$ et $U_{C,eff}=\\frac{I_{eff}}{C\\omega_0}=QE$ avec $Q=\\frac{L\\omega_0}R=\\frac1{RC\\omega_0}$. Les deux tensions sont en opposition de phase ($u_L+u_C=0$) mais chacune peut valoir $QE\\gg E$ : surtension à la résonance, attention à la tenue en tension du condensateur."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Série de Fourier d'un signal périodique : valeur efficace en fonction des harmoniques. Démonstration par orthogonalité.",
+                  "reponse": "Pour $s=\\sum_{k\\ge1}S_{m,k}\\cos(k\\omega t+\\varphi_k)$ (valeur moyenne nulle) : $S_{eff}^2=\\sum_{k\\ge1}\\frac{S_{m,k}^2}2=\\sum_kS_{k,eff}^2$ (somme quadratique).\nPreuve : $s^2=\\sum_k\\sum_lS_kS_l\\cos(k\\omega t+\\varphi_k)\\cos(l\\omega t+\\varphi_l)$ ; pour $k\\ne l$ la moyenne sur $T$ est nulle (produit de cosinus $=\\frac12[\\cos((k-l)\\omega t+\\dots)+\\cos((k+l)\\omega t+\\dots)]$, deux termes de moyenne nulle) ; pour $k=l$ on retrouve $\\frac{S_k^2}2$.\nAvec composante continue $S_0$ : $S_{eff}^2=S_0^2+\\sum_kS_{k,eff}^2$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Puissance moyenne en régime périodique non sinusoïdal : formule et justification. Que devient-elle avec une composante continue ?",
+                  "reponse": "$P=\\sum_kU_{k,eff}I_{k,eff}\\cos\\varphi_k$ (somme sur $k\\ge1$ ; le polycopié écrit « $i=1$ » par une coquille d'indice). Justification : par orthogonalité, les produits $u_k\\,i_l$ avec $k\\ne l$ ont une moyenne nulle : seules les puissances de chaque harmonique comptent, il n'y a pas de couplage entre harmoniques différentes.\nAvec composante continue : $P=U_0I_0+\\sum_{k\\ge1}U_{k,eff}I_{k,eff}\\cos\\varphi_k$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Un dipôle linéaire alimenté par $u=U_1\\sqrt2\\cos\\omega t+U_3\\sqrt2\\cos3\\omega t$. Que peut-on dire de $P$ ? Valeur de $I_{eff}$ ?",
+                  "reponse": "Linéaire : chaque harmonique voit son impédance $\\underline Z(k\\omega)$ : $I_{k,eff}=\\frac{U_k}{|\\underline Z(k\\omega)|}$ et $\\varphi_k=\\arg\\underline Z(k\\omega)$.\n$P=\\sum_{k=1,3}\\frac{U_k^2}{|\\underline Z(k\\omega)|}\\cos\\varphi_k=\\sum_kRe(\\underline Z(k\\omega))I_{k,eff}^2$ ; $I_{eff}=\\sqrt{I_1^2+I_3^2}$. Pour un dipôle inductif, $\\underline Z(3\\omega)$ est plus grand : le courant est plus « sinusoïdal » que la tension (filtrage)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "(Hors polycopié, classique) Puissance apparente, active, réactive : définitions, relation, lien avec $\\frac12\\underline u\\underline i^*$.",
+                  "reponse": "$S=U_{eff}I_{eff}$ (en VA), $P=S\\cos\\varphi$ (W), $Q=S\\sin\\varphi$ (var, puissance réactive, signée : $>0$ pour un dipôle inductif). Puissance complexe $\\underline{\\mathcal S}=\\underline U\\,\\underline I^*=P+jQ$ (avec les complexes efficaces), donc $S^2=P^2+Q^2$. $\\underline{\\mathcal S}=\\underline Z I_{eff}^2=RI_{eff}^2+jXI_{eff}^2$ : $P=RI_{eff}^2$, $Q=XI_{eff}^2$.\nBoucherot : $P$ et $Q$ se conservent (s'additionnent) pour des dipôles associés, mais pas $S$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "(Hors polycopié, classique) Relèvement du facteur de puissance : une charge consomme $P$ sous $U_{eff}$, de facteur de puissance $\\cos\\varphi_1$ inductif. On place un condensateur $C$ en parallèle pour obtenir $\\cos\\varphi_2$. Calculer $C$.",
+                  "reponse": "Le condensateur ne change pas $P$ mais apporte $Q_C=-C\\omega U_{eff}^2$. Avant : $Q_1=P\\tan\\varphi_1$ ; après : $Q_2=P\\tan\\varphi_2=Q_1-C\\omega U_{eff}^2$.\n$C=\\frac{P(\\tan\\varphi_1-\\tan\\varphi_2)}{\\omega U_{eff}^2}$.\nIntérêt : à $P$ et $U_{eff}$ fixés, $I_{eff}=\\frac P{U_{eff}\\cos\\varphi}$ diminue quand $\\cos\\varphi\\to1$, donc les pertes Joule en ligne $R_{ligne}I_{eff}^2$ diminuent d'un facteur $\\left(\\frac{\\cos\\varphi_2}{\\cos\\varphi_1}\\right)^2$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Application : $P=10$ kW, $U_{eff}=230$ V, $f=50$ Hz, $\\cos\\varphi_1=0{,}6$ inductif. Quel $C$ pour $\\cos\\varphi_2=0{,}95$ ? Que gagne-t-on sur le courant en ligne ?",
+                  "reponse": "$\\tan\\varphi_1=\\frac{0{,}8}{0{,}6}=1{,}333$ ; $\\cos\\varphi_2=0{,}95\\Rightarrow\\tan\\varphi_2=0{,}329$.\n$C=\\frac{10^4(1{,}333-0{,}329)}{2\\pi\\times50\\times230^2}=\\frac{10040}{1{,}662\\times10^7}\\approx6{,}0\\times10^{-4}$ F $=600\\ \\mu$F.\nCourant : avant $I=\\frac{10^4}{230\\times0{,}6}\\approx72$ A ; après $\\frac{10^4}{230\\times0{,}95}\\approx46$ A : pertes en ligne divisées par $\\left(\\frac{0{,}95}{0{,}6}\\right)^2\\approx2{,}5$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi un voltmètre « moyenne » ne peut-il pas mesurer une tension sinusoïdale, et qu'est-ce qu'un voltmètre « true RMS » ?",
+                  "reponse": "La valeur moyenne d'un sinus est nulle : un appareil mesurant $\\langle s\\rangle$ (ou $\\langle|s|\\rangle$ étalonné) donne $0$ (ou une valeur erronée pour une forme non sinusoïdale). Un « true RMS » mesure $\\sqrt{\\langle s^2\\rangle}$ quelle que soit la forme, ce qui est la grandeur pertinente pour la puissance dissipée dans une résistance $P=\\frac{U_{eff}^2}R$ : la tension continue qui dissiperait la même puissance moyenne."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Interpréter physiquement la valeur efficace : pourquoi $230$ V efficaces valent-ils $\\approx325$ V en amplitude ?",
+                  "reponse": "$U_{eff}$ est la tension continue qui dissipe dans une résistance la même puissance moyenne que la tension variable ($P=\\frac{\\langle u^2\\rangle}R=\\frac{U_{eff}^2}R$). Pour un sinus $U_m=\\sqrt2U_{eff}$ : $230\\sqrt2\\approx325$ V."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Un condensateur idéal en régime sinusoïdal consomme une puissance moyenne non nulle car il y a un courant. »",
+                  "reponse": "Faux : $P=U_{eff}I_{eff}\\cos\\left(\\frac\\pi2\\right)=0$ ou directement $\\oint Cu\\,du=0$ : puissance instantanée alternée (échange d'énergie), moyenne nulle."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « $P=U_{eff}I_{eff}$ pour tout dipôle. »",
+                  "reponse": "Faux : $P=U_{eff}I_{eff}\\cos\\varphi$. L'égalité n'a lieu que pour un dipôle purement résistif ($\\varphi=0$). $U_{eff}I_{eff}$ est la puissance apparente."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « La valeur efficace de $u_1+u_2$ est $U_{1,eff}+U_{2,eff}$. »",
+                  "reponse": "Faux : $\\sqrt{U_1^2+U_2^2+2U_1U_2\\cos\\Delta\\varphi}$ ; égalité seulement si $\\Delta\\varphi=0$ (et pour des fréquences différentes : $\\sqrt{U_1^2+U_2^2}$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « On peut définir la puissance moyenne comme $\\operatorname{Re}(\\underline u\\,\\underline i)$. »",
+                  "reponse": "Faux : il faut $\\frac12\\operatorname{Re}(\\underline u\\,\\underline i^*)$ ; $\\operatorname{Re}(\\underline u\\,\\underline i)$ dépend du temps (terme en $e^{2j\\omega t}$) et n'est pas le produit $\\operatorname{Re}\\underline u\\cdot\\operatorname{Re}\\underline i$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « $\\operatorname{Re}\\underline Y=\\frac1{\\operatorname{Re}\\underline Z}$. »",
+                  "reponse": "Faux en général : $\\underline Y=\\frac{R-jX}{R^2+X^2}$, donc $\\operatorname{Re}\\underline Y=\\frac R{R^2+X^2}\\ne\\frac1R$ sauf $X=0$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si $u$ et $i$ ont des fréquences différentes, la puissance moyenne est $U_{eff}I_{eff}\\cos\\varphi$. »",
+                  "reponse": "Faux : le déphasage n'est pas défini, et pour des fréquences différentes la moyenne du produit est nulle (orthogonalité). $P$ ne se calcule que harmonique par harmonique, avec des harmoniques de même rang dans $u$ et $i$."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
           "isAvantDernier": true,
           "hue": 182.8296703296703,
           "color": "hsl(182.8,100%,60%)"
@@ -10623,9 +11733,277 @@
             }
           ],
           "files": [],
-          "questions": [],
-          "questionSets": [],
-          "hasQuestions": false,
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Constitution d'un transformateur : circuit magnétique, enroulements, rôle du ferromagnétique. Différence entre transformateur à noyau et à coque.",
+              "reponse": "Circuit magnétique ferromagnétique doux sur lequel s'enroulent deux bobinages séparés : primaire ($N_1$ spires) et secondaire ($N_2$ spires). Le ferromagnétique canalise les lignes de champ (forte perméabilité $\\mu_r\\sim10^5$), donc le même flux traverse les deux enroulements.\nNoyau : ferromagnétique à deux membres, les enroulements entourent le circuit. Coque : ferromagnétique à trois membres, enroulements empilés sur la branche centrale ; le flux de la branche centrale se divise en deux dans les branches latérales."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition du transformateur idéal. Quelles hypothèses contient-elle ? Définition du rapport de transformation $m$.",
+              "reponse": "Idéal : (i) aucune perte (ni pertes fer, ni pertes cuivre) ; (ii) aucun flux de fuite (lignes de champ parfaitement canalisées, même flux dans les deux enroulements). On y ajoute $\\mu_r\\to\\infty$ (courant magnétisant nul) et ferromagnétique non saturé.\nRapport de transformation : $m=\\frac{N_2}{N_1}$ (secondaire sur primaire)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Signification des points • sur le schéma d'un transformateur. Quelle différence entre les conventions « cas 1 » et « cas 2 » ?",
+              "reponse": "Les points marquent les bornes d'entrée telles que si les courants $i_1$ et $i_2$ « entrent par les points » ils créent des champs de même sens le long d'une ligne de champ du circuit magnétique. Le schéma ne montre pas le sens de bobinage, d'où la nécessité des points.\nCas 1 : $i_1,i_2$ entrent par les points ($\\vec B_1,\\vec B_2$ de même sens) $\\Rightarrow$ $\\frac{u_2}{u_1}=+m$, $\\frac{i_2}{i_1}=-\\frac1m$. Cas 2 : un courant entre par un point, l'autre sort ; mêmes résultats au signe près ($\\frac{u_2}{u_1}=-m$, $\\frac{i_2}{i_1}=+\\frac1m$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Établir la relation de transformation en tension $\\frac{u_2}{u_1}=m$ pour le transformateur idéal.",
+              "reponse": "Les bobines sont en convention récepteur, flux dans le tore : $\\phi_1=N_1BS$, $\\phi_2=N_2BS$ (même $B$ car pas de fuite). Faraday : $u_1=\\frac{d\\phi_1}{dt}=N_1S\\frac{dB}{dt}$ et $u_2=N_2S\\frac{dB}{dt}$ (on néglige la résistance des enroulements). Donc $\\frac{u_2}{u_1}=\\frac{N_2}{N_1}=m$.\nValable pour tensions alternatives : en régime continu $\\frac{dB}{dt}=0$, donc $u_2=0$ (aucun transfert)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Établir la relation de transformation en courant $\\frac{i_2}{i_1}=-\\frac1m$ (hypothèses utilisées).",
+              "reponse": "Théorème d'Ampère sur une ligne de champ (longueur $\\ell$) dans le ferromagnétique doux non saturé ($B=\\mu H$) : $H\\ell=\\frac B\\mu\\ell=N_1i_1+N_2i_2$ (courants enlacés tous positifs car entrant par les points).\nComme $\\mu_r\\approx10^5$, $\\frac B\\mu\\approx0$ : $N_1i_1+N_2i_2=0$, soit $\\frac{i_2}{i_1}=-\\frac{N_1}{N_2}=-\\frac1m$.\nHypothèse clé : $\\mu_r\\to\\infty$ donc l'excitation $H$ est nulle : la force magnétomotrice totale est nulle."
+            },
+            {
+              "type": "Question",
+              "enonce": "Relation de transformation en puissance : démonstration et interprétation du signe.",
+              "reponse": "$\\frac{u_2}{u_1}=m$ et $\\frac{i_2}{i_1}=-\\frac1m$ donnent $u_2i_2=-u_1i_1$, soit $u_1i_1+u_2i_2=0$.\n$u_1i_1$ : puissance reçue au primaire ; $-u_2i_2$ : puissance fournie par le secondaire (convention récepteur au secondaire). Toute la puissance du primaire est restituée : pas de pertes, rendement $1$. Aussi vrai instantanément (pas seulement en moyenne) : pas de stockage d'énergie dans un transformateur idéal."
+            },
+            {
+              "type": "Question",
+              "enonce": "Un transformateur abaisse $20$ kV en $230$ V. Calculer $m$, le rapport des courants, et dire pourquoi on transporte l'énergie en haute tension.",
+              "reponse": "$m=\\frac{230}{20\\,000}\\approx1{,}15\\times10^{-2}$ ($N_1\\approx87\\,N_2$). Courants : $\\left|\\frac{i_2}{i_1}\\right|=\\frac1m\\approx87$ : le courant secondaire est 87 fois plus grand.\nTransport en HT : pour $P=UI\\cos\\varphi$ imposée, $I=\\frac P{U\\cos\\varphi}$ diminue quand $U$ augmente ; les pertes Joule en ligne $R_{ligne}I^2=\\frac{R_{ligne}P^2}{U^2\\cos^2\\varphi}$ varient en $\\frac1{U^2}$ : multiplier $U$ par 10 divise les pertes par 100."
+            },
+            {
+              "type": "Question",
+              "enonce": "Transfert d'impédance du secondaire vers le primaire : établir $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$.",
+              "reponse": "Charge $\\underline Z_2$ au secondaire (convention récepteur pour la charge, courant $-i_2$ quitte le transformateur) : $u_2=-\\underline Z_2i_2$.\n$u_1=\\frac{u_2}m=-\\frac{\\underline Z_2i_2}m$ et $i_2=-\\frac{i_1}m$ donnent $u_1=\\frac{\\underline Z_2}{m^2}i_1$. Vu du primaire, {transformateur + secondaire} équivaut à $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$.\nPour un abaisseur ($m<1$) la charge paraît plus grande ; pour un élévateur plus petite."
+            },
+            {
+              "type": "Question",
+              "enonce": "Transfert d'impédance du primaire vers le secondaire : établir $e_{eq,1}=me_1$ et $\\underline Z_{eq,1}=m^2\\underline Z_1$.",
+              "reponse": "Primaire alimenté par $e_1$ avec impédance série $\\underline Z_1$ : $u_1=e_1-\\underline Z_1i_1$. Avec $i_1=-mi_2$ : $u_1=e_1+m\\underline Z_1i_2$.\n$u_2=mu_1=me_1+m^2\\underline Z_1i_2$. Vu du secondaire, {primaire + transformateur} est un générateur de Thévenin de f.é.m. $e_{eq,1}=me_1$ et d'impédance interne $\\underline Z_{eq,1}=m^2\\underline Z_1$ (avec $i_2$ en convention récepteur pour le transformateur, donc générateur pour la charge)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Quel est l'intérêt des deux schémas équivalents ? Peut-on utiliser un seul des deux pour tout connaître ?",
+              "reponse": "Ils évitent d'écrire les deux mailles couplées. Le schéma ramené au primaire donne $i_1$ (et $u_1$) ; le schéma ramené au secondaire donne $u_2$ et $i_2$. Chacun ne donne que les grandeurs du côté où l'on s'est placé ; on passe de l'un à l'autre par $u_2=mu_1$, $i_2=-\\frac{i_1}m$. Il faut donc les deux pour tout connaître."
+            },
+            {
+              "type": "Question",
+              "enonce": "Application : transformateur idéal, source $e_1$ ($E_{eff}$, $50$ Hz) d'impédance interne $R_g$ au primaire, charge $R$ au secondaire. Déterminer $i_2$ et la puissance reçue par $R$.",
+              "reponse": "Schéma ramené au secondaire : générateur de Thévenin $me_1$ de résistance interne $m^2R_g$, en série avec $R$ : $I_{2,eff}=\\frac{mE_{eff}}{m^2R_g+R}$. (Par le schéma ramené au primaire : $i_1=\\frac{e_1}{R_g+R/m^2}$ et $i_2=-mi_1$, même résultat.) Puissance dans $R$ : $P=R\\,I_{2,eff}^2=\\frac{Rm^2E_{eff}^2}{(m^2R_g+R)^2}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Adaptation d'impédance : comment choisir $m$ pour que la source d'impédance $R_g$ transfère la puissance maximale à une charge $R$ ? Application : haut-parleur $8\\ \\Omega$ sur amplificateur d'impédance de sortie $800\\ \\Omega$.",
+              "reponse": "Puissance maximale dans la charge ramenée au primaire quand $\\frac R{m^2}=R_g$ (adaptation), soit $m=\\sqrt{\\frac R{R_g}}$ (équivalent à $m^2R_g=R$ au secondaire).\nApplication : $m=\\sqrt{\\frac8{800}}=0{,}1$, soit $N_2=\\frac{N_1}{10}$ (abaisseur). Puissance transmise alors : $P_{max}=\\frac{E_{eff}^2}{4R_g}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Que se passe-t-il si on applique une tension continue au primaire d'un transformateur idéal, puis d'un transformateur réel ?",
+              "reponse": "Idéal : $u_2=N_2S\\frac{dB}{dt}=0$, aucun transfert (relation valable en alternatif seulement). Et $u_1=N_1S\\frac{dB}{dt}=0$ imposerait $u_1=0$ : on ne peut pas imposer une tension continue non nulle.\nRéel : le primaire a une résistance $R_1$ faible : $i_1=\\frac{U}{R_1}$ très élevé et continu, il aimante le noyau jusqu'à saturation (puis échauffement par effet Joule). Danger : un transformateur ne doit jamais être alimenté en continu."
+            },
+            {
+              "type": "Question",
+              "enonce": "Le flux imposé par la tension : montrer que $U_{1,eff}=\\frac{2\\pi}{\\sqrt2}fN_1SB_{max}$ (hors polycopié, classique). Conséquences.",
+              "reponse": "$u_1=N_1S\\frac{dB}{dt}$ avec $B=B_{max}\\sin\\omega t$ : $u_1=N_1SB_{max}\\omega\\cos\\omega t$, donc $U_{1,max}=\\omega N_1SB_{max}$ et $U_{1,eff}=\\frac{2\\pi f}{\\sqrt2}N_1SB_{max}\\approx4{,}44\\,fN_1SB_{max}$.\nConséquences : la tension et la fréquence imposent $B_{max}$, qui doit rester sous la saturation ($\\approx1$ à $2$ T). À tension donnée, diminuer $f$ oblige à augmenter $N_1$ ou $S$ (transformateurs 50 Hz lourds, 400 Hz plus légers en aéronautique). Une tension trop élevée ou une fréquence trop basse sature le noyau."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pertes d'un transformateur réel : énumérer, dire où elles se situent et comment les réduire.",
+              "reponse": "- Pertes cuivre : effet Joule dans les enroulements ($R_1I_1^2+R_2I_2^2$) ; réduites par fils de forte section.\n- Pertes fer par hystérésis : aire du cycle $B(H)$ parcouru ; réduites par un ferromagnétique doux.\n- Pertes fer par courants de Foucault : courants induits dans le noyau conducteur ; réduites par feuilletage ou matériau isolant (ferrite).\nRendements industriels $>95\\%$ (souvent $>98\\%$), ce qui justifie le modèle idéal."
+            },
+            {
+              "type": "Question",
+              "enonce": "Rendement d'un transformateur réel : définition, pertes à vide, pertes en charge. Comment les identifier expérimentalement (hors polycopié) ?",
+              "reponse": "$\\eta=\\frac{P_2}{P_1}=\\frac{P_2}{P_2+P_{fer}+P_{cuivre}}$. Les pertes fer sont quasi indépendantes de la charge (fixées par $U_1$ et $f$, donc par $B_{max}$) ; les pertes cuivre croissent en $I^2$.\nEssai à vide (secondaire ouvert, tension nominale) : la puissance absorbée $\\approx P_{fer}$ (courant faible). Essai en court-circuit (tension réduite, courants nominaux) : la puissance absorbée $\\approx P_{cuivre}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Modèle du transformateur réel : rôle de $R_1$, $R_2$, $L$, $R_f$, $L_1$, $L_2$ (modèle non exigible).",
+              "reponse": "- $R_1,R_2$ : résistances des enroulements : pertes cuivre.\n- $L$ (inductance magnétisante en parallèle) : le courant primaire à vide $i_{1v}\\ne0$ ($L$ est finie car $\\mu_r$ fini) crée le flux, d'où comportement inductif de l'entrée : $u_1$ en avance sur $i_1$ à vide. Pour le noyau torique $L=\\frac{\\mu_0\\mu_rN_1^2S}\\ell$.\n- $R_f$ (en parallèle sur $L$) : pertes fer.\n- $L_1,L_2$ (en série) : flux de fuite, ne participant pas au rapport de transformation. Le polycopié précise que ce modèle n'est pas à connaître."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi un transformateur à vide ($i_2=0$) absorbe-t-il tout de même un courant primaire ? Pourquoi est-il nul pour l'idéal ?",
+              "reponse": "À vide $N_1i_1=H\\ell$ : il faut un courant magnétisant $i_{1v}=\\frac{H\\ell}{N_1}=\\frac{B\\ell}{\\mu N_1}$ pour créer le flux imposé par $u_1$. Pour un noyau idéal, $\\mu_r\\to\\infty$ donc $i_{1v}\\to0$ (équivalent à $L\\to\\infty$). Pour un réel, $L$ est finie, d'où un petit courant à vide (en quadrature, inductif, plus une composante en phase pour les pertes fer)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer qu'un transformateur ne transforme pas les puissances apparentes mais conserve $\\cos\\varphi$ pour une charge donnée (idéal).",
+              "reponse": "$S_1=U_1I_1=\\frac{U_2}m\\cdot mI_2=U_2I_2=S_2$ (en valeurs efficaces). Le déphasage entre $u_1$ et $i_1$ est celui entre $u_2$ et $-i_2$, c'est-à-dire celui de la charge : $\\arg\\left(\\frac{\\underline u_1}{\\underline i_1}\\right)=\\arg\\left(\\frac{\\underline Z_2}{m^2}\\right)=\\arg\\underline Z_2$. Facteur de puissance inchangé, $P_1=P_2$, $Q_1=Q_2$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Un transformateur peut-il augmenter la puissance ? Quel est l'intérêt d'un élévateur de tension (par exemple $m=10$) ?",
+              "reponse": "Non : $P_1=P_2$ (idéal), $P_2\\le P_1$ (réel). Un élévateur $m=10$ multiplie la tension par $10$ mais divise le courant par $10$ ($i_2=-\\frac{i_1}{10}$). L'intérêt est d'adapter le niveau de tension au besoin (transport sous haute tension pour réduire les pertes Joule, sources haute tension) sans création de puissance."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Un transformateur idéal fonctionne avec une tension continue. »",
+              "reponse": "Faux : $u_2=N_2S\\frac{dB}{dt}=0$ en régime continu ; la relation $u_2=mu_1$ n'est valable qu'en alternatif (variable)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Un transformateur idéal $m>1$ augmente la puissance disponible. »",
+              "reponse": "Faux : $u_1i_1=-u_2i_2$, la puissance est conservée ; la tension est multipliée par $m$, le courant divisé par $m$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le signe de $\\frac{u_2}{u_1}$ ne dépend pas de la position des points. »",
+              "reponse": "Faux : $\\frac{u_2}{u_1}=+m$ si les courants entrent par les points (cas 1) et $-m$ dans le cas 2 (un courant sort par un point). $m=\\frac{N_2}{N_1}$ reste positif ; c'est l'orientation relative des enroulements qui fixe le signe."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « $\\underline Z_{eq,2}=m^2\\underline Z_2$. »",
+              "reponse": "Faux : $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$ (secondaire ramené au primaire) ; c'est $\\underline Z_{eq,1}=m^2\\underline Z_1$ pour le primaire ramené au secondaire. Du secondaire vers le primaire on divise par $m^2$, du primaire vers le secondaire on multiplie par $m^2$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le feuilletage du noyau réduit les pertes par hystérésis. »",
+              "reponse": "Faux : il réduit les pertes par courants de Foucault. Les pertes par hystérésis dépendent de l'aire du cycle, donc du choix d'un ferromagnétique doux."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le transformateur idéal consomme un courant à vide non nul. »",
+              "reponse": "Faux : avec $\\mu_r\\to\\infty$, $N_1i_1+N_2i_2=0$ donne $i_1=0$ si $i_2=0$. Un réel absorbe un courant à vide (magnétisant et pertes fer)."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_transformateur.json",
+              "label": "transformateur",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Constitution d'un transformateur : circuit magnétique, enroulements, rôle du ferromagnétique. Différence entre transformateur à noyau et à coque.",
+                  "reponse": "Circuit magnétique ferromagnétique doux sur lequel s'enroulent deux bobinages séparés : primaire ($N_1$ spires) et secondaire ($N_2$ spires). Le ferromagnétique canalise les lignes de champ (forte perméabilité $\\mu_r\\sim10^5$), donc le même flux traverse les deux enroulements.\nNoyau : ferromagnétique à deux membres, les enroulements entourent le circuit. Coque : ferromagnétique à trois membres, enroulements empilés sur la branche centrale ; le flux de la branche centrale se divise en deux dans les branches latérales."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition du transformateur idéal. Quelles hypothèses contient-elle ? Définition du rapport de transformation $m$.",
+                  "reponse": "Idéal : (i) aucune perte (ni pertes fer, ni pertes cuivre) ; (ii) aucun flux de fuite (lignes de champ parfaitement canalisées, même flux dans les deux enroulements). On y ajoute $\\mu_r\\to\\infty$ (courant magnétisant nul) et ferromagnétique non saturé.\nRapport de transformation : $m=\\frac{N_2}{N_1}$ (secondaire sur primaire)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Signification des points • sur le schéma d'un transformateur. Quelle différence entre les conventions « cas 1 » et « cas 2 » ?",
+                  "reponse": "Les points marquent les bornes d'entrée telles que si les courants $i_1$ et $i_2$ « entrent par les points » ils créent des champs de même sens le long d'une ligne de champ du circuit magnétique. Le schéma ne montre pas le sens de bobinage, d'où la nécessité des points.\nCas 1 : $i_1,i_2$ entrent par les points ($\\vec B_1,\\vec B_2$ de même sens) $\\Rightarrow$ $\\frac{u_2}{u_1}=+m$, $\\frac{i_2}{i_1}=-\\frac1m$. Cas 2 : un courant entre par un point, l'autre sort ; mêmes résultats au signe près ($\\frac{u_2}{u_1}=-m$, $\\frac{i_2}{i_1}=+\\frac1m$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Établir la relation de transformation en tension $\\frac{u_2}{u_1}=m$ pour le transformateur idéal.",
+                  "reponse": "Les bobines sont en convention récepteur, flux dans le tore : $\\phi_1=N_1BS$, $\\phi_2=N_2BS$ (même $B$ car pas de fuite). Faraday : $u_1=\\frac{d\\phi_1}{dt}=N_1S\\frac{dB}{dt}$ et $u_2=N_2S\\frac{dB}{dt}$ (on néglige la résistance des enroulements). Donc $\\frac{u_2}{u_1}=\\frac{N_2}{N_1}=m$.\nValable pour tensions alternatives : en régime continu $\\frac{dB}{dt}=0$, donc $u_2=0$ (aucun transfert)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Établir la relation de transformation en courant $\\frac{i_2}{i_1}=-\\frac1m$ (hypothèses utilisées).",
+                  "reponse": "Théorème d'Ampère sur une ligne de champ (longueur $\\ell$) dans le ferromagnétique doux non saturé ($B=\\mu H$) : $H\\ell=\\frac B\\mu\\ell=N_1i_1+N_2i_2$ (courants enlacés tous positifs car entrant par les points).\nComme $\\mu_r\\approx10^5$, $\\frac B\\mu\\approx0$ : $N_1i_1+N_2i_2=0$, soit $\\frac{i_2}{i_1}=-\\frac{N_1}{N_2}=-\\frac1m$.\nHypothèse clé : $\\mu_r\\to\\infty$ donc l'excitation $H$ est nulle : la force magnétomotrice totale est nulle."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Relation de transformation en puissance : démonstration et interprétation du signe.",
+                  "reponse": "$\\frac{u_2}{u_1}=m$ et $\\frac{i_2}{i_1}=-\\frac1m$ donnent $u_2i_2=-u_1i_1$, soit $u_1i_1+u_2i_2=0$.\n$u_1i_1$ : puissance reçue au primaire ; $-u_2i_2$ : puissance fournie par le secondaire (convention récepteur au secondaire). Toute la puissance du primaire est restituée : pas de pertes, rendement $1$. Aussi vrai instantanément (pas seulement en moyenne) : pas de stockage d'énergie dans un transformateur idéal."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Un transformateur abaisse $20$ kV en $230$ V. Calculer $m$, le rapport des courants, et dire pourquoi on transporte l'énergie en haute tension.",
+                  "reponse": "$m=\\frac{230}{20\\,000}\\approx1{,}15\\times10^{-2}$ ($N_1\\approx87\\,N_2$). Courants : $\\left|\\frac{i_2}{i_1}\\right|=\\frac1m\\approx87$ : le courant secondaire est 87 fois plus grand.\nTransport en HT : pour $P=UI\\cos\\varphi$ imposée, $I=\\frac P{U\\cos\\varphi}$ diminue quand $U$ augmente ; les pertes Joule en ligne $R_{ligne}I^2=\\frac{R_{ligne}P^2}{U^2\\cos^2\\varphi}$ varient en $\\frac1{U^2}$ : multiplier $U$ par 10 divise les pertes par 100."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Transfert d'impédance du secondaire vers le primaire : établir $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$.",
+                  "reponse": "Charge $\\underline Z_2$ au secondaire (convention récepteur pour la charge, courant $-i_2$ quitte le transformateur) : $u_2=-\\underline Z_2i_2$.\n$u_1=\\frac{u_2}m=-\\frac{\\underline Z_2i_2}m$ et $i_2=-\\frac{i_1}m$ donnent $u_1=\\frac{\\underline Z_2}{m^2}i_1$. Vu du primaire, {transformateur + secondaire} équivaut à $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$.\nPour un abaisseur ($m<1$) la charge paraît plus grande ; pour un élévateur plus petite."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Transfert d'impédance du primaire vers le secondaire : établir $e_{eq,1}=me_1$ et $\\underline Z_{eq,1}=m^2\\underline Z_1$.",
+                  "reponse": "Primaire alimenté par $e_1$ avec impédance série $\\underline Z_1$ : $u_1=e_1-\\underline Z_1i_1$. Avec $i_1=-mi_2$ : $u_1=e_1+m\\underline Z_1i_2$.\n$u_2=mu_1=me_1+m^2\\underline Z_1i_2$. Vu du secondaire, {primaire + transformateur} est un générateur de Thévenin de f.é.m. $e_{eq,1}=me_1$ et d'impédance interne $\\underline Z_{eq,1}=m^2\\underline Z_1$ (avec $i_2$ en convention récepteur pour le transformateur, donc générateur pour la charge)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Quel est l'intérêt des deux schémas équivalents ? Peut-on utiliser un seul des deux pour tout connaître ?",
+                  "reponse": "Ils évitent d'écrire les deux mailles couplées. Le schéma ramené au primaire donne $i_1$ (et $u_1$) ; le schéma ramené au secondaire donne $u_2$ et $i_2$. Chacun ne donne que les grandeurs du côté où l'on s'est placé ; on passe de l'un à l'autre par $u_2=mu_1$, $i_2=-\\frac{i_1}m$. Il faut donc les deux pour tout connaître."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Application : transformateur idéal, source $e_1$ ($E_{eff}$, $50$ Hz) d'impédance interne $R_g$ au primaire, charge $R$ au secondaire. Déterminer $i_2$ et la puissance reçue par $R$.",
+                  "reponse": "Schéma ramené au secondaire : générateur de Thévenin $me_1$ de résistance interne $m^2R_g$, en série avec $R$ : $I_{2,eff}=\\frac{mE_{eff}}{m^2R_g+R}$. (Par le schéma ramené au primaire : $i_1=\\frac{e_1}{R_g+R/m^2}$ et $i_2=-mi_1$, même résultat.) Puissance dans $R$ : $P=R\\,I_{2,eff}^2=\\frac{Rm^2E_{eff}^2}{(m^2R_g+R)^2}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Adaptation d'impédance : comment choisir $m$ pour que la source d'impédance $R_g$ transfère la puissance maximale à une charge $R$ ? Application : haut-parleur $8\\ \\Omega$ sur amplificateur d'impédance de sortie $800\\ \\Omega$.",
+                  "reponse": "Puissance maximale dans la charge ramenée au primaire quand $\\frac R{m^2}=R_g$ (adaptation), soit $m=\\sqrt{\\frac R{R_g}}$ (équivalent à $m^2R_g=R$ au secondaire).\nApplication : $m=\\sqrt{\\frac8{800}}=0{,}1$, soit $N_2=\\frac{N_1}{10}$ (abaisseur). Puissance transmise alors : $P_{max}=\\frac{E_{eff}^2}{4R_g}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Que se passe-t-il si on applique une tension continue au primaire d'un transformateur idéal, puis d'un transformateur réel ?",
+                  "reponse": "Idéal : $u_2=N_2S\\frac{dB}{dt}=0$, aucun transfert (relation valable en alternatif seulement). Et $u_1=N_1S\\frac{dB}{dt}=0$ imposerait $u_1=0$ : on ne peut pas imposer une tension continue non nulle.\nRéel : le primaire a une résistance $R_1$ faible : $i_1=\\frac{U}{R_1}$ très élevé et continu, il aimante le noyau jusqu'à saturation (puis échauffement par effet Joule). Danger : un transformateur ne doit jamais être alimenté en continu."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Le flux imposé par la tension : montrer que $U_{1,eff}=\\frac{2\\pi}{\\sqrt2}fN_1SB_{max}$ (hors polycopié, classique). Conséquences.",
+                  "reponse": "$u_1=N_1S\\frac{dB}{dt}$ avec $B=B_{max}\\sin\\omega t$ : $u_1=N_1SB_{max}\\omega\\cos\\omega t$, donc $U_{1,max}=\\omega N_1SB_{max}$ et $U_{1,eff}=\\frac{2\\pi f}{\\sqrt2}N_1SB_{max}\\approx4{,}44\\,fN_1SB_{max}$.\nConséquences : la tension et la fréquence imposent $B_{max}$, qui doit rester sous la saturation ($\\approx1$ à $2$ T). À tension donnée, diminuer $f$ oblige à augmenter $N_1$ ou $S$ (transformateurs 50 Hz lourds, 400 Hz plus légers en aéronautique). Une tension trop élevée ou une fréquence trop basse sature le noyau."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pertes d'un transformateur réel : énumérer, dire où elles se situent et comment les réduire.",
+                  "reponse": "- Pertes cuivre : effet Joule dans les enroulements ($R_1I_1^2+R_2I_2^2$) ; réduites par fils de forte section.\n- Pertes fer par hystérésis : aire du cycle $B(H)$ parcouru ; réduites par un ferromagnétique doux.\n- Pertes fer par courants de Foucault : courants induits dans le noyau conducteur ; réduites par feuilletage ou matériau isolant (ferrite).\nRendements industriels $>95\\%$ (souvent $>98\\%$), ce qui justifie le modèle idéal."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Rendement d'un transformateur réel : définition, pertes à vide, pertes en charge. Comment les identifier expérimentalement (hors polycopié) ?",
+                  "reponse": "$\\eta=\\frac{P_2}{P_1}=\\frac{P_2}{P_2+P_{fer}+P_{cuivre}}$. Les pertes fer sont quasi indépendantes de la charge (fixées par $U_1$ et $f$, donc par $B_{max}$) ; les pertes cuivre croissent en $I^2$.\nEssai à vide (secondaire ouvert, tension nominale) : la puissance absorbée $\\approx P_{fer}$ (courant faible). Essai en court-circuit (tension réduite, courants nominaux) : la puissance absorbée $\\approx P_{cuivre}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Modèle du transformateur réel : rôle de $R_1$, $R_2$, $L$, $R_f$, $L_1$, $L_2$ (modèle non exigible).",
+                  "reponse": "- $R_1,R_2$ : résistances des enroulements : pertes cuivre.\n- $L$ (inductance magnétisante en parallèle) : le courant primaire à vide $i_{1v}\\ne0$ ($L$ est finie car $\\mu_r$ fini) crée le flux, d'où comportement inductif de l'entrée : $u_1$ en avance sur $i_1$ à vide. Pour le noyau torique $L=\\frac{\\mu_0\\mu_rN_1^2S}\\ell$.\n- $R_f$ (en parallèle sur $L$) : pertes fer.\n- $L_1,L_2$ (en série) : flux de fuite, ne participant pas au rapport de transformation. Le polycopié précise que ce modèle n'est pas à connaître."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi un transformateur à vide ($i_2=0$) absorbe-t-il tout de même un courant primaire ? Pourquoi est-il nul pour l'idéal ?",
+                  "reponse": "À vide $N_1i_1=H\\ell$ : il faut un courant magnétisant $i_{1v}=\\frac{H\\ell}{N_1}=\\frac{B\\ell}{\\mu N_1}$ pour créer le flux imposé par $u_1$. Pour un noyau idéal, $\\mu_r\\to\\infty$ donc $i_{1v}\\to0$ (équivalent à $L\\to\\infty$). Pour un réel, $L$ est finie, d'où un petit courant à vide (en quadrature, inductif, plus une composante en phase pour les pertes fer)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer qu'un transformateur ne transforme pas les puissances apparentes mais conserve $\\cos\\varphi$ pour une charge donnée (idéal).",
+                  "reponse": "$S_1=U_1I_1=\\frac{U_2}m\\cdot mI_2=U_2I_2=S_2$ (en valeurs efficaces). Le déphasage entre $u_1$ et $i_1$ est celui entre $u_2$ et $-i_2$, c'est-à-dire celui de la charge : $\\arg\\left(\\frac{\\underline u_1}{\\underline i_1}\\right)=\\arg\\left(\\frac{\\underline Z_2}{m^2}\\right)=\\arg\\underline Z_2$. Facteur de puissance inchangé, $P_1=P_2$, $Q_1=Q_2$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Un transformateur peut-il augmenter la puissance ? Quel est l'intérêt d'un élévateur de tension (par exemple $m=10$) ?",
+                  "reponse": "Non : $P_1=P_2$ (idéal), $P_2\\le P_1$ (réel). Un élévateur $m=10$ multiplie la tension par $10$ mais divise le courant par $10$ ($i_2=-\\frac{i_1}{10}$). L'intérêt est d'adapter le niveau de tension au besoin (transport sous haute tension pour réduire les pertes Joule, sources haute tension) sans création de puissance."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Un transformateur idéal fonctionne avec une tension continue. »",
+                  "reponse": "Faux : $u_2=N_2S\\frac{dB}{dt}=0$ en régime continu ; la relation $u_2=mu_1$ n'est valable qu'en alternatif (variable)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Un transformateur idéal $m>1$ augmente la puissance disponible. »",
+                  "reponse": "Faux : $u_1i_1=-u_2i_2$, la puissance est conservée ; la tension est multipliée par $m$, le courant divisé par $m$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le signe de $\\frac{u_2}{u_1}$ ne dépend pas de la position des points. »",
+                  "reponse": "Faux : $\\frac{u_2}{u_1}=+m$ si les courants entrent par les points (cas 1) et $-m$ dans le cas 2 (un courant sort par un point). $m=\\frac{N_2}{N_1}$ reste positif ; c'est l'orientation relative des enroulements qui fixe le signe."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « $\\underline Z_{eq,2}=m^2\\underline Z_2$. »",
+                  "reponse": "Faux : $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$ (secondaire ramené au primaire) ; c'est $\\underline Z_{eq,1}=m^2\\underline Z_1$ pour le primaire ramené au secondaire. Du secondaire vers le primaire on divise par $m^2$, du primaire vers le secondaire on multiplie par $m^2$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le feuilletage du noyau réduit les pertes par hystérésis. »",
+                  "reponse": "Faux : il réduit les pertes par courants de Foucault. Les pertes par hystérésis dépendent de l'aire du cycle, donc du choix d'un ferromagnétique doux."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le transformateur idéal consomme un courant à vide non nul. »",
+                  "reponse": "Faux : avec $\\mu_r\\to\\infty$, $N_1i_1+N_2i_2=0$ donne $i_1=0$ si $i_2=0$. Un réel absorbe un courant à vide (magnétisant et pertes fer)."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
           "isAvantDernier": true,
           "hue": 134.25824175824164,
           "color": "hsl(134.3,100%,56%)"

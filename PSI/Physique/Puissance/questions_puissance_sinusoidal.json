@@ -1,0 +1,157 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Définitions de la valeur moyenne et de la valeur efficace d'un signal $T$-périodique. Pourquoi peut-on choisir $t_0$ quelconque ?",
+    "reponse": "$\\langle s\\rangle=\\frac1T\\int_{t_0}^{t_0+T}s(t)\\,dt$ ; $S_{eff}=\\sqrt{\\langle s^2\\rangle}=\\sqrt{\\frac1T\\int_{t_0}^{t_0+T}s^2(t)\\,dt}$ (racine de la moyenne du carré : « RMS »).\n$t_0$ quelconque : l'intégrale d'une fonction $T$-périodique sur une période ne dépend pas de l'instant de départ."
+  },
+  {
+    "type": "Question",
+    "enonce": "Puissance instantanée et puissance moyenne reçues par un dipôle : définitions, rôle de la convention.",
+    "reponse": "Convention récepteur ($u$ et $i$ fléchées en sens opposés) : $p(t)=u(t)i(t)$ puissance reçue ; $P=\\langle p\\rangle=\\frac1T\\int_{t_0}^{t_0+T}u\\,i\\,dt$. En convention générateur, $p=ui$ est la puissance fournie par le dipôle."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer qu'un condensateur ou une bobine idéale ne consomment aucune puissance moyenne en régime périodique.",
+    "reponse": "Condensateur (récepteur) : $i=C\\frac{du}{dt}$, $P=\\frac1T\\int_{t_0}^{t_0+T}Cu\\frac{du}{dt}dt=\\frac CT\\left[\\frac{u^2}2\\right]_{t_0}^{t_0+T}=0$ car $u(t_0+T)=u(t_0)$.\nBobine : $u=L\\frac{di}{dt}$, $P=\\frac LT\\left[\\frac{i^2}2\\right]=0$ de même. Ils stockent puis restituent l'énergie ($\\frac12Cu^2$, $\\frac12Li^2$ périodiques). Seules les résistances (et dipôles réels, convertisseurs électromécaniques) consomment."
+  },
+  {
+    "type": "Question",
+    "enonce": "Valeur moyenne et valeur efficace d'un signal $s=S_m\\cos(\\omega t+\\varphi_s)$ : calcul complet.",
+    "reponse": "$\\langle s\\rangle=0$ (aire nette nulle sur une période).\n$S_{eff}^2=\\frac{S_m^2}T\\int_0^T\\cos^2(\\omega t+\\varphi_s)dt=\\frac{S_m^2}{2T}\\int_0^T\\left[1+\\cos(2\\omega t+2\\varphi_s)\\right]dt=\\frac{S_m^2}2$ (le cosinus à $2\\omega$ est de moyenne nulle sur $T$, soit deux périodes de ce terme). Donc $S_{eff}=\\frac{S_m}{\\sqrt2}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Valeur efficace d'un signal $s(t)=S_0+S_m\\cos(\\omega t)$ (composante continue + sinus). Valeur efficace d'un créneau symétrique $\\pm A$ et d'un triangle symétrique d'amplitude $A$.",
+    "reponse": "$s_{eff}^2=\\langle S_0^2+2S_0S_m\\cos\\omega t+S_m^2\\cos^2\\omega t\\rangle=S_0^2+\\frac{S_m^2}2$, soit $s_{eff}=\\sqrt{S_0^2+\\frac{S_m^2}2}$ (pas $S_0+\\frac{S_m}{\\sqrt2}$ : les valeurs efficaces ne s'ajoutent pas).\nCréneau symétrique $\\pm A$ : $s^2=A^2$ partout, $s_{eff}=A$.\nTriangle symétrique d'amplitude $A$ : sur un quart de période $s=A\\frac t{T/4}$, donc $\\langle s^2\\rangle=\\frac1{T/4}\\int_0^{T/4}\\left(\\frac{4At}T\\right)^2dt=\\frac{A^2}3$ et $s_{eff}=\\frac A{\\sqrt3}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Impédance complexe : définition, module, argument. Que représente $\\varphi$ ? Convention de signe.",
+    "reponse": "$\\underline Z=\\frac{\\underline u}{\\underline i}=Z\\,e^{j\\varphi}$ avec $Z=|\\underline Z|=\\frac{U_m}{I_m}=\\frac{U_{eff}}{I_{eff}}$ et $\\varphi=\\arg\\underline Z=\\varphi_u-\\varphi_i$ : avance de phase de la tension sur l'intensité (convention récepteur)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Admittance complexe : définition et lien avec $\\varphi$.",
+    "reponse": "$\\underline Y=\\frac{\\underline i}{\\underline u}=\\frac1{\\underline Z}=\\frac1Z e^{-j\\varphi}$ (argument $-\\varphi$, module $\\frac{I_{eff}}{U_{eff}}$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Impédance $\\underline Z=R+jX$ : signification de $R$ et $X$, classification résistif/inductif/capacitif, expression de $\\cos\\varphi$.",
+    "reponse": "$R=\\operatorname{Re}\\underline Z\\ge0$ résistance, $X=\\operatorname{Im}\\underline Z$ réactance (de signe quelconque).\n- $X=0$ : résistif, $\\varphi=0$ ($u$ et $i$ en phase).\n- $X>0$ : inductif, $\\varphi>0$, $u$ en avance sur $i$ (bobine : $X=L\\omega$).\n- $X<0$ : capacitif, $\\varphi<0$, $i$ en avance sur $u$ (condensateur : $X=-\\frac1{C\\omega}$).\n$\\cos\\varphi=\\frac R{|\\underline Z|}=\\frac R{\\sqrt{R^2+X^2}}$, $\\tan\\varphi=\\frac XR$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Établir $P=U_{eff}I_{eff}\\cos\\varphi$ à partir des signaux réels. Donner aussi l'expression de $p(t)$.",
+    "reponse": "$u=U_m\\cos(\\omega t+\\varphi_u)$, $i=I_m\\cos(\\omega t+\\varphi_i)$ : $p=U_mI_m\\cos(\\omega t+\\varphi_u)\\cos(\\omega t+\\varphi_i)=\\frac{U_mI_m}2\\left[\\cos(\\varphi_u-\\varphi_i)+\\cos(2\\omega t+\\varphi_u+\\varphi_i)\\right]$.\nLe second terme est de moyenne nulle sur une période : $P=\\frac{U_mI_m}2\\cos\\varphi=U_{eff}I_{eff}\\cos\\varphi$ (car $U_{eff}I_{eff}=\\frac{U_mI_m}2$).\n$p(t)=U_{eff}I_{eff}\\left[\\cos\\varphi+\\cos(2\\omega t+\\varphi_u+\\varphi_i)\\right]$ : oscille à la pulsation $2\\omega$ autour de sa moyenne $P$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Facteur de puissance : définition, signe, valeurs remarquables. Pourquoi un dipôle purement réactif a-t-il $P=0$ ?",
+    "reponse": "Facteur de puissance $=\\cos\\varphi\\in[0,1]$ (pour un dipôle passif $R\\ge0$, $|\\varphi|\\le\\frac\\pi2$). $\\cos\\varphi=1$ : résistif, toute la puissance apparente est active. Dipôle purement réactif ($R=0$) : $\\varphi=\\pm\\frac\\pi2$, $\\cos\\varphi=0$, donc $P=0$ (cohérent avec bobine/condensateur idéaux).\nRemarque : $\\cos\\varphi$ ne distingue pas inductif/capacitif ($\\cos$ paire)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Puissance moyenne avec les signaux complexes : formule, démonstration. Pourquoi ne peut-on pas définir une « puissance complexe » $\\underline u\\,\\underline i$ ?",
+    "reponse": "$P=\\frac12\\operatorname{Re}(\\underline u\\,\\underline i^*)$ avec $\\underline u=\\sqrt2U_{eff}e^{j(\\omega t+\\varphi_u)}$, $\\underline i=\\sqrt2I_{eff}e^{j(\\omega t+\\varphi_i)}$.\n$\\frac12\\operatorname{Re}\\left(2U_{eff}I_{eff}e^{j(\\varphi_u-\\varphi_i)}\\right)=U_{eff}I_{eff}\\cos\\varphi$ ✓ (la dépendance en $\\omega t$ disparaît : $\\underline i^*$ conjugue la phase).\nLe produit $\\underline u\\,\\underline i$ n'a aucun sens physique : le produit de deux signaux n'est pas linéaire, $\\operatorname{Re}(\\underline u\\underline i)\\ne\\operatorname{Re}\\underline u\\cdot\\operatorname{Re}\\underline i$ (il contient $e^{2j\\omega t}$) ; il faut conjuguer l'un des deux pour obtenir la moyenne."
+  },
+  {
+    "type": "Question",
+    "enonce": "Exprimer $P$ avec $\\operatorname{Re}\\underline Z$ puis avec $\\operatorname{Re}\\underline Y$.",
+    "reponse": "$\\underline Z=\\frac{U_{eff}}{I_{eff}}e^{j\\varphi}\\Rightarrow\\operatorname{Re}\\underline Z=\\frac{U_{eff}}{I_{eff}}\\cos\\varphi$ donc $P=\\operatorname{Re}(\\underline Z)\\,I_{eff}^2$.\n$\\underline Y=\\frac{I_{eff}}{U_{eff}}e^{-j\\varphi}\\Rightarrow\\operatorname{Re}\\underline Y=\\frac{I_{eff}}{U_{eff}}\\cos\\varphi$ donc $P=\\operatorname{Re}(\\underline Y)\\,U_{eff}^2$.\nAttention : $\\operatorname{Re}\\underline Y\\ne\\frac1{\\operatorname{Re}\\underline Z}$ en général (sauf dipôle purement résistif)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Un dipôle $R$ en série avec $L$ est alimenté sous $U_{eff}$. Calculer $I_{eff}$, $\\varphi$, $P$ par les trois formules (cohérence).",
+    "reponse": "$\\underline Z=R+jL\\omega$, $|\\underline Z|=\\sqrt{R^2+L^2\\omega^2}$, $\\tan\\varphi=\\frac{L\\omega}R$. $I_{eff}=\\frac{U_{eff}}{|\\underline Z|}$.\n- $P=U_{eff}I_{eff}\\cos\\varphi=\\frac{U_{eff}^2R}{R^2+L^2\\omega^2}$ ($\\cos\\varphi=\\frac R{|\\underline Z|}$).\n- $P=\\operatorname{Re}(\\underline Z)I_{eff}^2=R\\frac{U_{eff}^2}{R^2+L^2\\omega^2}$ ✓.\n- $\\underline Y=\\frac{R-jL\\omega}{R^2+L^2\\omega^2}$, $P=\\operatorname{Re}\\underline YU_{eff}^2$ ✓.\nTout est dissipé dans $R$ : la bobine ne consomme rien."
+  },
+  {
+    "type": "Question",
+    "enonce": "Représentation de Fresnel : principe, règles, utilité. Pourquoi la longueur des flèches est-elle la valeur efficace ?",
+    "reponse": "Représentation plane de signaux sinusoïdaux de même fréquence : une flèche par signal, de longueur la valeur efficace (ou l'amplitude, tant que c'est cohérent pour tous), l'angle entre deux flèches égal au déphasage ; un signal de référence est placé sur l'axe horizontal ; la somme de signaux = somme vectorielle des flèches (bout à bout).\nUtilité : trouver la valeur efficace d'une somme sans calcul de trigonométrie. (La longueur est proportionnelle à l'amplitude, donc à la valeur efficace ; on choisit $S_{eff}$ par commodité.)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Valeur efficace de $u=u_1+u_2$ avec $u_2$ déphasée de $\\Delta\\varphi$ par rapport à $u_1$ : formule. Cas particuliers $\\Delta\\varphi=0,\\pi,\\frac\\pi2$.",
+    "reponse": "$U_{eff}=\\sqrt{(U_1+U_2\\cos\\Delta\\varphi)^2+(U_2\\sin\\Delta\\varphi)^2}=\\sqrt{U_1^2+U_2^2+2U_1U_2\\cos\\Delta\\varphi}$.\n- $\\Delta\\varphi=0$ : $U_1+U_2$. - $\\Delta\\varphi=\\pi$ : $|U_1-U_2|$. - $\\Delta\\varphi=\\frac\\pi2$ : $\\sqrt{U_1^2+U_2^2}$ (3 V et 4 V en quadrature donnent 5 V).\nLes valeurs efficaces ne s'additionnent pas en général."
+  },
+  {
+    "type": "Question",
+    "enonce": "Circuit RLC série alimenté par $e=\\sqrt2E\\cos(\\omega t+\\varphi)$ : établir $I_{eff}$ par Fresnel.",
+    "reponse": "Loi des mailles $e=u_R+u_L+u_C$. Référence : $u_R$ en phase avec $i$ (flèche horizontale, longueur $RI_{eff}$). $u_L$ en quadrature avance (vers le haut, $L\\omega I_{eff}$). $u_C$ en quadrature retard (vers le bas, $\\frac{I_{eff}}{C\\omega}$). $E$ = somme des flèches ; Pythagore :\n$E^2=(RI_{eff})^2+\\left(L\\omega I_{eff}-\\frac{I_{eff}}{C\\omega}\\right)^2$, soit $I_{eff}=\\frac E{\\sqrt{R^2+\\left(L\\omega-\\frac1{C\\omega}\\right)^2}}$.\nDéphasage : $\\tan\\varphi_{e/i}=\\frac{L\\omega-1/C\\omega}R$. Résultat identique à $|\\underline Z|$ de $\\underline Z=R+j\\left(L\\omega-\\frac1{C\\omega}\\right)$."
+  },
+  {
+    "type": "Question",
+    "enonce": "RLC série : à quelle pulsation $I_{eff}$ est-il maximal ? Valeur de $I_{eff}$, de $P$, des tensions aux bornes de $L$ et $C$ à cette pulsation (coefficient de qualité).",
+    "reponse": "Maximum quand $L\\omega=\\frac1{C\\omega}$ : $\\omega_0=\\frac1{\\sqrt{LC}}$. Alors $\\underline Z=R$ (résistif, $\\varphi=0$), $I_{eff}=\\frac ER$, $P=\\frac{E^2}R$ (maximale pour $E$ donné).\n$U_{L,eff}=L\\omega_0I_{eff}=\\frac{L\\omega_0}RE=QE$ et $U_{C,eff}=\\frac{I_{eff}}{C\\omega_0}=QE$ avec $Q=\\frac{L\\omega_0}R=\\frac1{RC\\omega_0}$. Les deux tensions sont en opposition de phase ($u_L+u_C=0$) mais chacune peut valoir $QE\\gg E$ : surtension à la résonance, attention à la tenue en tension du condensateur."
+  },
+  {
+    "type": "Question",
+    "enonce": "Série de Fourier d'un signal périodique : valeur efficace en fonction des harmoniques. Démonstration par orthogonalité.",
+    "reponse": "Pour $s=\\sum_{k\\ge1}S_{m,k}\\cos(k\\omega t+\\varphi_k)$ (valeur moyenne nulle) : $S_{eff}^2=\\sum_{k\\ge1}\\frac{S_{m,k}^2}2=\\sum_kS_{k,eff}^2$ (somme quadratique).\nPreuve : $s^2=\\sum_k\\sum_lS_kS_l\\cos(k\\omega t+\\varphi_k)\\cos(l\\omega t+\\varphi_l)$ ; pour $k\\ne l$ la moyenne sur $T$ est nulle (produit de cosinus $=\\frac12[\\cos((k-l)\\omega t+\\dots)+\\cos((k+l)\\omega t+\\dots)]$, deux termes de moyenne nulle) ; pour $k=l$ on retrouve $\\frac{S_k^2}2$.\nAvec composante continue $S_0$ : $S_{eff}^2=S_0^2+\\sum_kS_{k,eff}^2$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Puissance moyenne en régime périodique non sinusoïdal : formule et justification. Que devient-elle avec une composante continue ?",
+    "reponse": "$P=\\sum_kU_{k,eff}I_{k,eff}\\cos\\varphi_k$ (somme sur $k\\ge1$ ; le polycopié écrit « $i=1$ » par une coquille d'indice). Justification : par orthogonalité, les produits $u_k\\,i_l$ avec $k\\ne l$ ont une moyenne nulle : seules les puissances de chaque harmonique comptent, il n'y a pas de couplage entre harmoniques différentes.\nAvec composante continue : $P=U_0I_0+\\sum_{k\\ge1}U_{k,eff}I_{k,eff}\\cos\\varphi_k$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Un dipôle linéaire alimenté par $u=U_1\\sqrt2\\cos\\omega t+U_3\\sqrt2\\cos3\\omega t$. Que peut-on dire de $P$ ? Valeur de $I_{eff}$ ?",
+    "reponse": "Linéaire : chaque harmonique voit son impédance $\\underline Z(k\\omega)$ : $I_{k,eff}=\\frac{U_k}{|\\underline Z(k\\omega)|}$ et $\\varphi_k=\\arg\\underline Z(k\\omega)$.\n$P=\\sum_{k=1,3}\\frac{U_k^2}{|\\underline Z(k\\omega)|}\\cos\\varphi_k=\\sum_kRe(\\underline Z(k\\omega))I_{k,eff}^2$ ; $I_{eff}=\\sqrt{I_1^2+I_3^2}$. Pour un dipôle inductif, $\\underline Z(3\\omega)$ est plus grand : le courant est plus « sinusoïdal » que la tension (filtrage)."
+  },
+  {
+    "type": "Question",
+    "enonce": "(Hors polycopié, classique) Puissance apparente, active, réactive : définitions, relation, lien avec $\\frac12\\underline u\\underline i^*$.",
+    "reponse": "$S=U_{eff}I_{eff}$ (en VA), $P=S\\cos\\varphi$ (W), $Q=S\\sin\\varphi$ (var, puissance réactive, signée : $>0$ pour un dipôle inductif). Puissance complexe $\\underline{\\mathcal S}=\\underline U\\,\\underline I^*=P+jQ$ (avec les complexes efficaces), donc $S^2=P^2+Q^2$. $\\underline{\\mathcal S}=\\underline Z I_{eff}^2=RI_{eff}^2+jXI_{eff}^2$ : $P=RI_{eff}^2$, $Q=XI_{eff}^2$.\nBoucherot : $P$ et $Q$ se conservent (s'additionnent) pour des dipôles associés, mais pas $S$."
+  },
+  {
+    "type": "Question",
+    "enonce": "(Hors polycopié, classique) Relèvement du facteur de puissance : une charge consomme $P$ sous $U_{eff}$, de facteur de puissance $\\cos\\varphi_1$ inductif. On place un condensateur $C$ en parallèle pour obtenir $\\cos\\varphi_2$. Calculer $C$.",
+    "reponse": "Le condensateur ne change pas $P$ mais apporte $Q_C=-C\\omega U_{eff}^2$. Avant : $Q_1=P\\tan\\varphi_1$ ; après : $Q_2=P\\tan\\varphi_2=Q_1-C\\omega U_{eff}^2$.\n$C=\\frac{P(\\tan\\varphi_1-\\tan\\varphi_2)}{\\omega U_{eff}^2}$.\nIntérêt : à $P$ et $U_{eff}$ fixés, $I_{eff}=\\frac P{U_{eff}\\cos\\varphi}$ diminue quand $\\cos\\varphi\\to1$, donc les pertes Joule en ligne $R_{ligne}I_{eff}^2$ diminuent d'un facteur $\\left(\\frac{\\cos\\varphi_2}{\\cos\\varphi_1}\\right)^2$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Application : $P=10$ kW, $U_{eff}=230$ V, $f=50$ Hz, $\\cos\\varphi_1=0{,}6$ inductif. Quel $C$ pour $\\cos\\varphi_2=0{,}95$ ? Que gagne-t-on sur le courant en ligne ?",
+    "reponse": "$\\tan\\varphi_1=\\frac{0{,}8}{0{,}6}=1{,}333$ ; $\\cos\\varphi_2=0{,}95\\Rightarrow\\tan\\varphi_2=0{,}329$.\n$C=\\frac{10^4(1{,}333-0{,}329)}{2\\pi\\times50\\times230^2}=\\frac{10040}{1{,}662\\times10^7}\\approx6{,}0\\times10^{-4}$ F $=600\\ \\mu$F.\nCourant : avant $I=\\frac{10^4}{230\\times0{,}6}\\approx72$ A ; après $\\frac{10^4}{230\\times0{,}95}\\approx46$ A : pertes en ligne divisées par $\\left(\\frac{0{,}95}{0{,}6}\\right)^2\\approx2{,}5$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi un voltmètre « moyenne » ne peut-il pas mesurer une tension sinusoïdale, et qu'est-ce qu'un voltmètre « true RMS » ?",
+    "reponse": "La valeur moyenne d'un sinus est nulle : un appareil mesurant $\\langle s\\rangle$ (ou $\\langle|s|\\rangle$ étalonné) donne $0$ (ou une valeur erronée pour une forme non sinusoïdale). Un « true RMS » mesure $\\sqrt{\\langle s^2\\rangle}$ quelle que soit la forme, ce qui est la grandeur pertinente pour la puissance dissipée dans une résistance $P=\\frac{U_{eff}^2}R$ : la tension continue qui dissiperait la même puissance moyenne."
+  },
+  {
+    "type": "Question",
+    "enonce": "Interpréter physiquement la valeur efficace : pourquoi $230$ V efficaces valent-ils $\\approx325$ V en amplitude ?",
+    "reponse": "$U_{eff}$ est la tension continue qui dissipe dans une résistance la même puissance moyenne que la tension variable ($P=\\frac{\\langle u^2\\rangle}R=\\frac{U_{eff}^2}R$). Pour un sinus $U_m=\\sqrt2U_{eff}$ : $230\\sqrt2\\approx325$ V."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Un condensateur idéal en régime sinusoïdal consomme une puissance moyenne non nulle car il y a un courant. »",
+    "reponse": "Faux : $P=U_{eff}I_{eff}\\cos\\left(\\frac\\pi2\\right)=0$ ou directement $\\oint Cu\\,du=0$ : puissance instantanée alternée (échange d'énergie), moyenne nulle."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « $P=U_{eff}I_{eff}$ pour tout dipôle. »",
+    "reponse": "Faux : $P=U_{eff}I_{eff}\\cos\\varphi$. L'égalité n'a lieu que pour un dipôle purement résistif ($\\varphi=0$). $U_{eff}I_{eff}$ est la puissance apparente."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « La valeur efficace de $u_1+u_2$ est $U_{1,eff}+U_{2,eff}$. »",
+    "reponse": "Faux : $\\sqrt{U_1^2+U_2^2+2U_1U_2\\cos\\Delta\\varphi}$ ; égalité seulement si $\\Delta\\varphi=0$ (et pour des fréquences différentes : $\\sqrt{U_1^2+U_2^2}$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « On peut définir la puissance moyenne comme $\\operatorname{Re}(\\underline u\\,\\underline i)$. »",
+    "reponse": "Faux : il faut $\\frac12\\operatorname{Re}(\\underline u\\,\\underline i^*)$ ; $\\operatorname{Re}(\\underline u\\,\\underline i)$ dépend du temps (terme en $e^{2j\\omega t}$) et n'est pas le produit $\\operatorname{Re}\\underline u\\cdot\\operatorname{Re}\\underline i$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « $\\operatorname{Re}\\underline Y=\\frac1{\\operatorname{Re}\\underline Z}$. »",
+    "reponse": "Faux en général : $\\underline Y=\\frac{R-jX}{R^2+X^2}$, donc $\\operatorname{Re}\\underline Y=\\frac R{R^2+X^2}\\ne\\frac1R$ sauf $X=0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Si $u$ et $i$ ont des fréquences différentes, la puissance moyenne est $U_{eff}I_{eff}\\cos\\varphi$. »",
+    "reponse": "Faux : le déphasage n'est pas défini, et pour des fréquences différentes la moyenne du produit est nulle (orthogonalité). $P$ ne se calcule que harmonique par harmonique, avec des harmoniques de même rang dans $u$ et $i$."
+  }
+]

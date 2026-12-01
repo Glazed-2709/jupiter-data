@@ -1,0 +1,132 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Constitution d'un transformateur : circuit magnétique, enroulements, rôle du ferromagnétique. Différence entre transformateur à noyau et à coque.",
+    "reponse": "Circuit magnétique ferromagnétique doux sur lequel s'enroulent deux bobinages séparés : primaire ($N_1$ spires) et secondaire ($N_2$ spires). Le ferromagnétique canalise les lignes de champ (forte perméabilité $\\mu_r\\sim10^5$), donc le même flux traverse les deux enroulements.\nNoyau : ferromagnétique à deux membres, les enroulements entourent le circuit. Coque : ferromagnétique à trois membres, enroulements empilés sur la branche centrale ; le flux de la branche centrale se divise en deux dans les branches latérales."
+  },
+  {
+    "type": "Question",
+    "enonce": "Définition du transformateur idéal. Quelles hypothèses contient-elle ? Définition du rapport de transformation $m$.",
+    "reponse": "Idéal : (i) aucune perte (ni pertes fer, ni pertes cuivre) ; (ii) aucun flux de fuite (lignes de champ parfaitement canalisées, même flux dans les deux enroulements). On y ajoute $\\mu_r\\to\\infty$ (courant magnétisant nul) et ferromagnétique non saturé.\nRapport de transformation : $m=\\frac{N_2}{N_1}$ (secondaire sur primaire)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Signification des points • sur le schéma d'un transformateur. Quelle différence entre les conventions « cas 1 » et « cas 2 » ?",
+    "reponse": "Les points marquent les bornes d'entrée telles que si les courants $i_1$ et $i_2$ « entrent par les points » ils créent des champs de même sens le long d'une ligne de champ du circuit magnétique. Le schéma ne montre pas le sens de bobinage, d'où la nécessité des points.\nCas 1 : $i_1,i_2$ entrent par les points ($\\vec B_1,\\vec B_2$ de même sens) $\\Rightarrow$ $\\frac{u_2}{u_1}=+m$, $\\frac{i_2}{i_1}=-\\frac1m$. Cas 2 : un courant entre par un point, l'autre sort ; mêmes résultats au signe près ($\\frac{u_2}{u_1}=-m$, $\\frac{i_2}{i_1}=+\\frac1m$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Établir la relation de transformation en tension $\\frac{u_2}{u_1}=m$ pour le transformateur idéal.",
+    "reponse": "Les bobines sont en convention récepteur, flux dans le tore : $\\phi_1=N_1BS$, $\\phi_2=N_2BS$ (même $B$ car pas de fuite). Faraday : $u_1=\\frac{d\\phi_1}{dt}=N_1S\\frac{dB}{dt}$ et $u_2=N_2S\\frac{dB}{dt}$ (on néglige la résistance des enroulements). Donc $\\frac{u_2}{u_1}=\\frac{N_2}{N_1}=m$.\nValable pour tensions alternatives : en régime continu $\\frac{dB}{dt}=0$, donc $u_2=0$ (aucun transfert)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Établir la relation de transformation en courant $\\frac{i_2}{i_1}=-\\frac1m$ (hypothèses utilisées).",
+    "reponse": "Théorème d'Ampère sur une ligne de champ (longueur $\\ell$) dans le ferromagnétique doux non saturé ($B=\\mu H$) : $H\\ell=\\frac B\\mu\\ell=N_1i_1+N_2i_2$ (courants enlacés tous positifs car entrant par les points).\nComme $\\mu_r\\approx10^5$, $\\frac B\\mu\\approx0$ : $N_1i_1+N_2i_2=0$, soit $\\frac{i_2}{i_1}=-\\frac{N_1}{N_2}=-\\frac1m$.\nHypothèse clé : $\\mu_r\\to\\infty$ donc l'excitation $H$ est nulle : la force magnétomotrice totale est nulle."
+  },
+  {
+    "type": "Question",
+    "enonce": "Relation de transformation en puissance : démonstration et interprétation du signe.",
+    "reponse": "$\\frac{u_2}{u_1}=m$ et $\\frac{i_2}{i_1}=-\\frac1m$ donnent $u_2i_2=-u_1i_1$, soit $u_1i_1+u_2i_2=0$.\n$u_1i_1$ : puissance reçue au primaire ; $-u_2i_2$ : puissance fournie par le secondaire (convention récepteur au secondaire). Toute la puissance du primaire est restituée : pas de pertes, rendement $1$. Aussi vrai instantanément (pas seulement en moyenne) : pas de stockage d'énergie dans un transformateur idéal."
+  },
+  {
+    "type": "Question",
+    "enonce": "Un transformateur abaisse $20$ kV en $230$ V. Calculer $m$, le rapport des courants, et dire pourquoi on transporte l'énergie en haute tension.",
+    "reponse": "$m=\\frac{230}{20\\,000}\\approx1{,}15\\times10^{-2}$ ($N_1\\approx87\\,N_2$). Courants : $\\left|\\frac{i_2}{i_1}\\right|=\\frac1m\\approx87$ : le courant secondaire est 87 fois plus grand.\nTransport en HT : pour $P=UI\\cos\\varphi$ imposée, $I=\\frac P{U\\cos\\varphi}$ diminue quand $U$ augmente ; les pertes Joule en ligne $R_{ligne}I^2=\\frac{R_{ligne}P^2}{U^2\\cos^2\\varphi}$ varient en $\\frac1{U^2}$ : multiplier $U$ par 10 divise les pertes par 100."
+  },
+  {
+    "type": "Question",
+    "enonce": "Transfert d'impédance du secondaire vers le primaire : établir $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$.",
+    "reponse": "Charge $\\underline Z_2$ au secondaire (convention récepteur pour la charge, courant $-i_2$ quitte le transformateur) : $u_2=-\\underline Z_2i_2$.\n$u_1=\\frac{u_2}m=-\\frac{\\underline Z_2i_2}m$ et $i_2=-\\frac{i_1}m$ donnent $u_1=\\frac{\\underline Z_2}{m^2}i_1$. Vu du primaire, {transformateur + secondaire} équivaut à $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$.\nPour un abaisseur ($m<1$) la charge paraît plus grande ; pour un élévateur plus petite."
+  },
+  {
+    "type": "Question",
+    "enonce": "Transfert d'impédance du primaire vers le secondaire : établir $e_{eq,1}=me_1$ et $\\underline Z_{eq,1}=m^2\\underline Z_1$.",
+    "reponse": "Primaire alimenté par $e_1$ avec impédance série $\\underline Z_1$ : $u_1=e_1-\\underline Z_1i_1$. Avec $i_1=-mi_2$ : $u_1=e_1+m\\underline Z_1i_2$.\n$u_2=mu_1=me_1+m^2\\underline Z_1i_2$. Vu du secondaire, {primaire + transformateur} est un générateur de Thévenin de f.é.m. $e_{eq,1}=me_1$ et d'impédance interne $\\underline Z_{eq,1}=m^2\\underline Z_1$ (avec $i_2$ en convention récepteur pour le transformateur, donc générateur pour la charge)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Quel est l'intérêt des deux schémas équivalents ? Peut-on utiliser un seul des deux pour tout connaître ?",
+    "reponse": "Ils évitent d'écrire les deux mailles couplées. Le schéma ramené au primaire donne $i_1$ (et $u_1$) ; le schéma ramené au secondaire donne $u_2$ et $i_2$. Chacun ne donne que les grandeurs du côté où l'on s'est placé ; on passe de l'un à l'autre par $u_2=mu_1$, $i_2=-\\frac{i_1}m$. Il faut donc les deux pour tout connaître."
+  },
+  {
+    "type": "Question",
+    "enonce": "Application : transformateur idéal, source $e_1$ ($E_{eff}$, $50$ Hz) d'impédance interne $R_g$ au primaire, charge $R$ au secondaire. Déterminer $i_2$ et la puissance reçue par $R$.",
+    "reponse": "Schéma ramené au secondaire : générateur de Thévenin $me_1$ de résistance interne $m^2R_g$, en série avec $R$ : $I_{2,eff}=\\frac{mE_{eff}}{m^2R_g+R}$. (Par le schéma ramené au primaire : $i_1=\\frac{e_1}{R_g+R/m^2}$ et $i_2=-mi_1$, même résultat.) Puissance dans $R$ : $P=R\\,I_{2,eff}^2=\\frac{Rm^2E_{eff}^2}{(m^2R_g+R)^2}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Adaptation d'impédance : comment choisir $m$ pour que la source d'impédance $R_g$ transfère la puissance maximale à une charge $R$ ? Application : haut-parleur $8\\ \\Omega$ sur amplificateur d'impédance de sortie $800\\ \\Omega$.",
+    "reponse": "Puissance maximale dans la charge ramenée au primaire quand $\\frac R{m^2}=R_g$ (adaptation), soit $m=\\sqrt{\\frac R{R_g}}$ (équivalent à $m^2R_g=R$ au secondaire).\nApplication : $m=\\sqrt{\\frac8{800}}=0{,}1$, soit $N_2=\\frac{N_1}{10}$ (abaisseur). Puissance transmise alors : $P_{max}=\\frac{E_{eff}^2}{4R_g}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Que se passe-t-il si on applique une tension continue au primaire d'un transformateur idéal, puis d'un transformateur réel ?",
+    "reponse": "Idéal : $u_2=N_2S\\frac{dB}{dt}=0$, aucun transfert (relation valable en alternatif seulement). Et $u_1=N_1S\\frac{dB}{dt}=0$ imposerait $u_1=0$ : on ne peut pas imposer une tension continue non nulle.\nRéel : le primaire a une résistance $R_1$ faible : $i_1=\\frac{U}{R_1}$ très élevé et continu, il aimante le noyau jusqu'à saturation (puis échauffement par effet Joule). Danger : un transformateur ne doit jamais être alimenté en continu."
+  },
+  {
+    "type": "Question",
+    "enonce": "Le flux imposé par la tension : montrer que $U_{1,eff}=\\frac{2\\pi}{\\sqrt2}fN_1SB_{max}$ (hors polycopié, classique). Conséquences.",
+    "reponse": "$u_1=N_1S\\frac{dB}{dt}$ avec $B=B_{max}\\sin\\omega t$ : $u_1=N_1SB_{max}\\omega\\cos\\omega t$, donc $U_{1,max}=\\omega N_1SB_{max}$ et $U_{1,eff}=\\frac{2\\pi f}{\\sqrt2}N_1SB_{max}\\approx4{,}44\\,fN_1SB_{max}$.\nConséquences : la tension et la fréquence imposent $B_{max}$, qui doit rester sous la saturation ($\\approx1$ à $2$ T). À tension donnée, diminuer $f$ oblige à augmenter $N_1$ ou $S$ (transformateurs 50 Hz lourds, 400 Hz plus légers en aéronautique). Une tension trop élevée ou une fréquence trop basse sature le noyau."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pertes d'un transformateur réel : énumérer, dire où elles se situent et comment les réduire.",
+    "reponse": "- Pertes cuivre : effet Joule dans les enroulements ($R_1I_1^2+R_2I_2^2$) ; réduites par fils de forte section.\n- Pertes fer par hystérésis : aire du cycle $B(H)$ parcouru ; réduites par un ferromagnétique doux.\n- Pertes fer par courants de Foucault : courants induits dans le noyau conducteur ; réduites par feuilletage ou matériau isolant (ferrite).\nRendements industriels $>95\\%$ (souvent $>98\\%$), ce qui justifie le modèle idéal."
+  },
+  {
+    "type": "Question",
+    "enonce": "Rendement d'un transformateur réel : définition, pertes à vide, pertes en charge. Comment les identifier expérimentalement (hors polycopié) ?",
+    "reponse": "$\\eta=\\frac{P_2}{P_1}=\\frac{P_2}{P_2+P_{fer}+P_{cuivre}}$. Les pertes fer sont quasi indépendantes de la charge (fixées par $U_1$ et $f$, donc par $B_{max}$) ; les pertes cuivre croissent en $I^2$.\nEssai à vide (secondaire ouvert, tension nominale) : la puissance absorbée $\\approx P_{fer}$ (courant faible). Essai en court-circuit (tension réduite, courants nominaux) : la puissance absorbée $\\approx P_{cuivre}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Modèle du transformateur réel : rôle de $R_1$, $R_2$, $L$, $R_f$, $L_1$, $L_2$ (modèle non exigible).",
+    "reponse": "- $R_1,R_2$ : résistances des enroulements : pertes cuivre.\n- $L$ (inductance magnétisante en parallèle) : le courant primaire à vide $i_{1v}\\ne0$ ($L$ est finie car $\\mu_r$ fini) crée le flux, d'où comportement inductif de l'entrée : $u_1$ en avance sur $i_1$ à vide. Pour le noyau torique $L=\\frac{\\mu_0\\mu_rN_1^2S}\\ell$.\n- $R_f$ (en parallèle sur $L$) : pertes fer.\n- $L_1,L_2$ (en série) : flux de fuite, ne participant pas au rapport de transformation. Le polycopié précise que ce modèle n'est pas à connaître."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi un transformateur à vide ($i_2=0$) absorbe-t-il tout de même un courant primaire ? Pourquoi est-il nul pour l'idéal ?",
+    "reponse": "À vide $N_1i_1=H\\ell$ : il faut un courant magnétisant $i_{1v}=\\frac{H\\ell}{N_1}=\\frac{B\\ell}{\\mu N_1}$ pour créer le flux imposé par $u_1$. Pour un noyau idéal, $\\mu_r\\to\\infty$ donc $i_{1v}\\to0$ (équivalent à $L\\to\\infty$). Pour un réel, $L$ est finie, d'où un petit courant à vide (en quadrature, inductif, plus une composante en phase pour les pertes fer)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer qu'un transformateur ne transforme pas les puissances apparentes mais conserve $\\cos\\varphi$ pour une charge donnée (idéal).",
+    "reponse": "$S_1=U_1I_1=\\frac{U_2}m\\cdot mI_2=U_2I_2=S_2$ (en valeurs efficaces). Le déphasage entre $u_1$ et $i_1$ est celui entre $u_2$ et $-i_2$, c'est-à-dire celui de la charge : $\\arg\\left(\\frac{\\underline u_1}{\\underline i_1}\\right)=\\arg\\left(\\frac{\\underline Z_2}{m^2}\\right)=\\arg\\underline Z_2$. Facteur de puissance inchangé, $P_1=P_2$, $Q_1=Q_2$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Un transformateur peut-il augmenter la puissance ? Quel est l'intérêt d'un élévateur de tension (par exemple $m=10$) ?",
+    "reponse": "Non : $P_1=P_2$ (idéal), $P_2\\le P_1$ (réel). Un élévateur $m=10$ multiplie la tension par $10$ mais divise le courant par $10$ ($i_2=-\\frac{i_1}{10}$). L'intérêt est d'adapter le niveau de tension au besoin (transport sous haute tension pour réduire les pertes Joule, sources haute tension) sans création de puissance."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Un transformateur idéal fonctionne avec une tension continue. »",
+    "reponse": "Faux : $u_2=N_2S\\frac{dB}{dt}=0$ en régime continu ; la relation $u_2=mu_1$ n'est valable qu'en alternatif (variable)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Un transformateur idéal $m>1$ augmente la puissance disponible. »",
+    "reponse": "Faux : $u_1i_1=-u_2i_2$, la puissance est conservée ; la tension est multipliée par $m$, le courant divisé par $m$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le signe de $\\frac{u_2}{u_1}$ ne dépend pas de la position des points. »",
+    "reponse": "Faux : $\\frac{u_2}{u_1}=+m$ si les courants entrent par les points (cas 1) et $-m$ dans le cas 2 (un courant sort par un point). $m=\\frac{N_2}{N_1}$ reste positif ; c'est l'orientation relative des enroulements qui fixe le signe."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « $\\underline Z_{eq,2}=m^2\\underline Z_2$. »",
+    "reponse": "Faux : $\\underline Z_{eq,2}=\\frac{\\underline Z_2}{m^2}$ (secondaire ramené au primaire) ; c'est $\\underline Z_{eq,1}=m^2\\underline Z_1$ pour le primaire ramené au secondaire. Du secondaire vers le primaire on divise par $m^2$, du primaire vers le secondaire on multiplie par $m^2$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le feuilletage du noyau réduit les pertes par hystérésis. »",
+    "reponse": "Faux : il réduit les pertes par courants de Foucault. Les pertes par hystérésis dépendent de l'aire du cycle, donc du choix d'un ferromagnétique doux."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le transformateur idéal consomme un courant à vide non nul. »",
+    "reponse": "Faux : avec $\\mu_r\\to\\infty$, $N_1i_1+N_2i_2=0$ donne $i_1=0$ si $i_2=0$. Un réel absorbe un courant à vide (magnétisant et pertes fer)."
+  }
+]

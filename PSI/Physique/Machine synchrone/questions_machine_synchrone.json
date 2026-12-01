@@ -1,0 +1,177 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Architecture d'une machine synchrone : stator, rotor, entrefer. Pourquoi « synchrone » ?",
+    "reponse": "Symétrie de révolution autour de l'axe du rotor. Stator : partie fixe externe liée au bâti. Rotor : partie mobile interne. Les deux sont en ferromagnétique doux, séparés par un entrefer d'épaisseur $e$.\n« Synchrone » : en régime permanent le rotor tourne à la même vitesse angulaire que le champ magnétique tournant du stator ($\\omega_R=\\omega$, pulsation des courants statoriques)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Principe de fonctionnement en moteur et en alternateur. Exemples d'utilisation.",
+    "reponse": "Moteur : le stator crée un champ tournant ; le rotor (dipôle magnétique) subit un couple qui tend à l'aligner sur ce champ et l'entraîne à la même vitesse. Alternateur : un couple extérieur fait tourner le rotor ; son champ tournant induit des courants dans les phases du stator : conversion mécanique $\\to$ électrique.\nMoteur : TGV, voitures électriques (hors Tesla, asynchrone). Alternateur : toutes les centrales (hydraulique, éolien, nucléaire, gaz, charbon)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Structure du stator : encoches, bobinages. Pourquoi une seule phase ne crée pas de champ tournant ? Pourquoi 2 (programme) ou 3 phases ?",
+    "reponse": "Les fils passent dans des encoches, s'enroulent en bout de machine et reviennent par l'encoche opposée dans le sens inverse ; plusieurs encoches successives forment une phase.\nUne seule phase parcourue par $i_1(t)$ crée un champ de direction fixe $K_Si_1(t)\\cos\\theta$ qui pulse sans tourner. Il faut au moins deux circuits décalés dans l'espace et alimentés par des courants décalés dans le temps. Programme PSI : diphasé, circuits $C_1,C_2$ tournés de $\\frac\\pi2$, courants en quadrature. Industriel : triphasé, circuits tournés de $\\frac{2\\pi}3$ (le polycopié écrit $\\frac\\pi3$), courants déphasés de $\\frac{2\\pi}3$ ; le programme se limite au diphasé."
+  },
+  {
+    "type": "Question",
+    "enonce": "Rotor : rotor bobiné ou aimant permanent ? Pôles lisses ou saillants ? Cadre exigible en PSI.",
+    "reponse": "Le rotor est un dipôle magnétique : bobine parcourue par un courant continu $I_R$ (rotor bobiné) ou aimant permanent (encombrement réduit, petite puissance, voitures électriques).\nPôles lisses : entrefer d'épaisseur constante ; hautes vitesses (1500 à 3000 tr/min), alternateurs rapides. Pôles saillants : symétrie de révolution brisée, nombreux enroulements, plus facile à réaliser mais vitesses plus faibles.\nPSI : machines à pôles lisses, diphasées, ferromagnétique doux non saturé $\\mu=\\mu_0\\mu_r$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Champ créé dans l'entrefer par une spire statorique : établir $B_e=\\frac{\\mu_0i_1}{2e}$ avec ses hypothèses.",
+    "reponse": "Hypothèses : machine longue (pas d'effets de bord, le plan de la figure est plan de symétrie, champ contenu dedans) ; lignes de champ normales aux interfaces ferro/air, donc champ radial dans l'entrefer ; entrefer étroit : $B$ indépendant de $r$ ; $\\mu_r\\gg1$.\nLa spire est un plan de symétrie des courants : $\\vec B$ est antisymétrique par rapport à ce plan, donc $B_r$ change de signe de part et d'autre.\nAmpère sur une ligne de champ (traverse l'entrefer deux fois) : $\\oint\\vec H\\cdot d\\vec\\ell=\\int_{ferro}\\frac{B}{\\mu_0\\mu_r}d\\ell+\\frac{2|B_e|}{\\mu_0}e=i_1$. Le terme dans le fer est négligeable ($\\mu_r\\gg1$) : $|B_e|=\\frac{\\mu_0i_1}{2e}$. Signe $+$ d'un côté ($\\theta\\in]0,\\pi[$), $-$ de l'autre : créneau d'amplitude $\\frac{\\mu_0i_1}{2e}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Champ créé par une phase complète : forme, constante $K_S$. Pourquoi sinusoïdal en $\\theta$ ?",
+    "reponse": "Une phase compte $N$ enroulements dans des encoches repérées par $\\theta_0$ ; le champ est la somme de $N$ créneaux de même amplitude décalés de $\\theta_0$. Avec beaucoup d'encoches judicieusement réparties, la somme tend vers une sinusoïde : $\\vec B_{S1}=K_Si_1(t)\\cos\\theta\\,\\vec u_r$ (phase de normale $Ox$), $K_S$ constante géométrique (nombre de spires, entrefer, $\\mu_0$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Champ de la seconde phase statorique, puis champ total pour $i_1=I_S\\cos\\omega t$, $i_2=I_S\\sin\\omega t$ : démontrer $B_S=K_SI_S\\cos(\\theta-\\omega t)$.",
+    "reponse": "Phase 2 tournée de $\\frac\\pi2$ : $\\theta\\to\\theta-\\frac\\pi2$, même $K_S$ : $\\vec B_{S2}=K_Si_2\\cos\\left(\\theta-\\frac\\pi2\\right)\\vec u_r=K_Si_2\\sin\\theta\\,\\vec u_r$.\nTotal : $\\vec B_S=K_SI_S(\\cos\\omega t\\cos\\theta+\\sin\\omega t\\sin\\theta)\\vec u_r=K_SI_S\\cos(\\theta-\\omega t)\\vec u_r$.\nConditions : même amplitude, quadrature de phase, phases identiques géométriquement."
+  },
+  {
+    "type": "Question",
+    "enonce": "Interpréter $\\cos(\\theta-\\omega t)$ : champ tournant / glissant. Vitesse, sens, comment inverser le sens de rotation ?",
+    "reponse": "Onde progressive $f(\\theta-\\omega t)$ (analogue de $f(x-ct)$) se propageant vers les $\\theta$ croissants. Le maximum est en $\\theta=\\omega t$ : il tourne à vitesse angulaire $\\omega$ (celle des courants), dans le sens trigonométrique.\nInversion : permuter les deux phases (par exemple $i_2=-I_S\\sin\\omega t$) donne $\\cos\\omega t\\cos\\theta-\\sin\\omega t\\sin\\theta=\\cos(\\theta+\\omega t)$ : rotation inverse."
+  },
+  {
+    "type": "Question",
+    "enonce": "Une seule phase alimentée par $i_1=I_S\\cos\\omega t$ : décomposer le champ $K_SI_S\\cos\\omega t\\cos\\theta$ en champs tournants. Intérêt.",
+    "reponse": "$\\cos\\omega t\\cos\\theta=\\frac12[\\cos(\\theta-\\omega t)+\\cos(\\theta+\\omega t)]$ : un champ tournant direct et un champ tournant inverse de même amplitude $\\frac{K_SI_S}2$ : champ pulsant, valeur moyenne du couple nulle sur un rotor synchrone. Une deuxième phase en quadrature élimine l'onde inverse (les termes en $\\cos(\\theta+\\omega t)$ se compensent) et double l'onde directe."
+  },
+  {
+    "type": "Question",
+    "enonce": "Champ rotorique : expression et signification de $\\alpha_R$, $K_R$, $I_R$.",
+    "reponse": "Rotor parcouru par un courant continu $I_R$ avec encoches : $\\vec B_R=K_RI_R\\cos(\\theta-\\alpha_R)\\vec u_r$ ; $\\alpha_R$ repère la position angulaire du rotor (direction du maximum du champ rotorique), $K_R$ constante géométrique. Pour $\\alpha_R=0$ on retrouve la forme d'une phase du stator."
+  },
+  {
+    "type": "Question",
+    "enonce": "Énergie électromagnétique de l'entrefer : pourquoi n'est-ce que l'entrefer qui compte ? Établir l'expression en fonction de $\\alpha_R$ et $\\omega t$.",
+    "reponse": "$E_m=\\iiint\\frac{B^2}{2\\mu_0\\mu_r}d\\tau$ : la densité d'énergie dans le fer est $\\mu_r$ fois plus faible que dans l'air, négligeable ; reste $E_m=\\iiint_{entrefer}\\frac{(\\vec B_S+\\vec B_R)^2}{2\\mu_0}d\\tau$, $d\\tau=R\\,d\\theta\\,e\\,\\ell$.\nTermes : $I_1=\\int_0^{2\\pi}K_S^2I_S^2\\cos^2(\\theta-\\omega t)d\\theta=\\pi K_S^2I_S^2$ ; $I_2=\\pi K_R^2I_R^2$ (le polycopié écrit $K_S^2I_S^2$, coquille) ; terme croisé $I_3=2K_SK_RI_SI_R\\int_0^{2\\pi}\\cos(\\theta-\\omega t)\\cos(\\theta-\\alpha_R)d\\theta=2\\pi K_SK_RI_SI_R\\cos(\\alpha_R-\\omega t)$ (le $\\cos(2\\theta-\\dots)$ est de moyenne nulle).\n$E_m=\\frac{\\pi eR\\ell}{2\\mu_0}\\left(K_S^2I_S^2+K_R^2I_R^2+2K_SK_RI_SI_R\\cos(\\alpha_R-\\omega t)\\right)=\\frac V{4\\mu_0}(\\dots)$ avec $V=2\\pi Re\\ell$ volume de l'entrefer."
+  },
+  {
+    "type": "Question",
+    "enonce": "Couple sur le rotor : formule $\\Gamma=\\frac{\\partial E_m}{\\partial\\alpha_R}$ et calcul.",
+    "reponse": "$\\Gamma=\\frac{\\partial E_m}{\\partial\\alpha_R}=\\frac V{4\\mu_0}\\times2K_SK_RI_SI_R\\times(-\\sin(\\alpha_R-\\omega t))=\\frac{V}{2\\mu_0}K_SK_RI_SI_R\\sin(\\omega t-\\alpha_R)$.\n(Les termes en $K_S^2,K_R^2$ ne dépendent pas de $\\alpha_R$.) Le couple est issu du seul terme croisé, produit des deux champs : il n'existe que si stator et rotor sont tous deux excités."
+  },
+  {
+    "type": "Question",
+    "enonce": "Condition de synchronisme : énoncé et démonstration. Que se passe-t-il si elle n'est pas respectée ?",
+    "reponse": "Rotor à $\\omega_R$ constant : $\\alpha_R=\\omega_Rt-\\alpha$ donc $\\langle\\Gamma\\rangle=\\frac V{2\\mu_0}K_SK_RI_SI_R\\langle\\sin((\\omega-\\omega_R)t+\\alpha)\\rangle$. Si $\\omega_R\\ne\\omega$, la moyenne d'un sinus de pulsation non nulle est nulle : couple moyen nul (couple alterné, pas d'entraînement).\nCondition de synchronisme : $\\omega_R=\\omega$. Alors $\\Gamma=\\Gamma_{max}\\sin\\alpha$ avec $\\Gamma_{max}=\\frac V{2\\mu_0}K_SK_RI_SI_R$, constant : couple non nul."
+  },
+  {
+    "type": "Question",
+    "enonce": "Signification de l'angle $\\alpha$ et signe du couple selon moteur ou alternateur. Pourquoi $\\alpha<0$ en alternateur ?",
+    "reponse": "$\\alpha$ est l'écart angulaire entre le moment magnétique du rotor et le maximum du champ statorique ($\\alpha_R=\\omega t-\\alpha$). Moteur : $\\Gamma>0$, $\\alpha>0$, le rotor est en retard sur le champ tournant. Alternateur : le rotor, entraîné par un couple extérieur, crée un champ tournant qui induit des courants dans le stator ; par la loi de Lenz ils s'opposent à la rotation : $\\Gamma<0$, $\\alpha<0$, rotor en avance."
+  },
+  {
+    "type": "Question",
+    "enonce": "Stabilité des points de fonctionnement d'un moteur synchrone : théorème du moment cinétique, deux points $\\alpha_1,\\alpha_2$.",
+    "reponse": "$J\\frac{d\\omega}{dt}=\\Gamma-\\Gamma_c=0$ en régime permanent ; pour $\\Gamma_c<\\Gamma_{max}$, deux solutions $\\alpha_1<\\frac\\pi2$ et $\\alpha_2=\\pi-\\alpha_1>\\frac\\pi2$ de $\\Gamma_{max}\\sin\\alpha=\\Gamma_c$.\nEn $\\alpha_1$ : si $\\Gamma_c$ augmente, le rotor ralentit, $\\alpha$ augmente, $\\Gamma=\\Gamma_{max}\\sin\\alpha$ augmente (croissante sur $[0,\\frac\\pi2]$) : il se « raccroche », stable. En $\\alpha_2$ : $\\alpha$ augmente mais $\\Gamma$ diminue : le rotor ralentit davantage, décroche : instable.\nDomaine stable : $\\alpha\\in[0,\\frac\\pi2[$ (avec asservissement on peut stabiliser au-delà)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Décrochage : à quelle condition ? Que se passe-t-il quand $\\Gamma_c>\\Gamma_{max}$ ? Application : $\\Gamma_{max}=300$ N·m, $\\Gamma_c=150$ N·m.",
+    "reponse": "Si $\\Gamma_c>\\Gamma_{max}=\\frac V{2\\mu_0}K_SK_RI_SI_R$ aucun point d'équilibre n'existe : le rotor ralentit, perd le synchronisme, et le couple moyen devient nul : le moteur s'arrête (décrochage).\nApplication : $\\sin\\alpha_1=\\frac{150}{300}=0{,}5$, $\\alpha_1=30^\\circ$ (stable) ; $\\alpha_2=150^\\circ$ (instable). Marge : on peut doubler la charge avant décrochage."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi un moteur synchrone ne démarre-t-il pas seul ? Trois solutions de démarrage.",
+    "reponse": "Au démarrage $\\omega_R=0\\ne\\omega$ : couple moyen nul (couple alterné de valeur moyenne nulle), la condition de synchronisme n'est pas satisfaite. Solutions :\n- Lanceur : moteur à courant continu qui amène le rotor près de $\\omega$, puis on le coupe (presque abandonné, coût).\n- Onduleur : fréquence variable, on démarre à $f\\approx0$ où le rotor s'accroche, puis on monte $f$ lentement (batteries, TGV).\n- Démarrage asynchrone : rotor non alimenté, champ variable induit des courants dans le rotor, forces de Laplace le lancent ; près de la vitesse, on rebranche l'alimentation rotorique."
+  },
+  {
+    "type": "Question",
+    "enonce": "Schéma électrique équivalent du rotor : justifier $R_R$ seul (pas de $L_R$ ni de mutuelle).",
+    "reponse": "Résistance $R_R$ du bobinage : oui. Auto-induction : $u_L=L_R\\frac{dI_R}{dt}=0$ car $I_R$ est continu. Induction mutuelle : le rotor tourne à la même vitesse que le champ statorique, le flux du champ statorique à travers le rotor est constant : pas de f.é.m. Le rotor se réduit à $R_R$ avec $U_R=R_RI_R$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Flux et f.é.m. induits dans la phase $C_1$ du stator : auto-induction, mutuelle entre phases, mutuelle rotor-stator.",
+    "reponse": "- Auto : $\\phi_{S1\\to S1}=L_Si_1$, $e_{1\\to1}=-L_S\\frac{di_1}{dt}$.\n- Entre phases statoriques : le flux de $\\vec B_{S2}$ à travers $C_1$ est nul ($C_1$ et $C_2$ décalés de $\\frac\\pi2$ : le flux d'un champ en $\\sin\\theta$ à travers une phase en $\\cos\\theta$ est $\\int\\sin\\theta\\cos\\theta\\,d\\theta=0$) : pas de mutuelle entre phases.\n- Rotor : $\\Phi_{R\\to S1}=M_1(\\alpha_R)I_R=\\sqrt2M_0\\cos\\alpha_R\\,I_R$ (maximal pour $\\alpha_R=0$, nul pour $\\frac\\pi2$), d'où $e_{R\\to S1}=-\\frac{d\\Phi_{R\\to S1}}{dt}=\\sqrt2M_0I_R\\sin\\alpha_R\\,\\frac{d\\alpha_R}{dt}=\\sqrt2M_0I_R\\omega\\sin\\alpha_R$ (facteur $\\sqrt2$ pour simplifier). Valeur efficace $E_{eff}=M_0I_R\\omega=\\varphi_0\\omega$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Inducteur / induit dans la machine synchrone : définitions et attribution.",
+    "reponse": "Inducteur : circuit qui génère le champ donnant naissance à la force (contre-)électromotrice. Induit : circuit où apparaît la f.(c.)é.m. Ici le rotor est l'inducteur (champ rotorique $\\vec B_R$ tournant), le stator est l'induit (la f.c.é.m. apparaît dans ses phases)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Schéma équivalent d'une phase statorique en moteur : composants, orientation, expression de la f.c.é.m., écriture de la loi des mailles.",
+    "reponse": "Tension d'alimentation $u_1$, résistance $R_S$, inductance $L_S$ et f.c.é.m. $e_1'$ en série, toutes en convention récepteur : $u_1=R_Si_1+L_S\\frac{di_1}{dt}+e_1'$. Valeur efficace $E'_{eff}=M_0I_R\\omega=\\varphi_0\\omega$ : proportionnelle à la vitesse de rotation.\nOrientation en récepteur car la machine absorbe de l'énergie électrique pour la convertir. En complexe (Fresnel) : $\\underline U=\\underline E'+(R_S+jL_S\\omega)\\underline I$. Hors polycopié, le diagramme sert à lier $U$, $E'$, $I$ et l'angle interne."
+  },
+  {
+    "type": "Question",
+    "enonce": "Schéma équivalent en alternateur : différences avec le moteur. Valeur de la f.é.m. à vide.",
+    "reponse": "Mêmes éléments $R_S$, $L_S$, mais la f.é.m. $e_1$ est orientée en convention générateur : $\\underline E=\\underline V+(R_S+jL_S\\omega)\\underline I$ où $\\underline V$ est la tension de sortie de la phase. $E_{eff}=\\varphi_0\\omega$ ; à vide ($I=0$) : $V_{eff}=\\varphi_0\\omega=M_0I_R\\omega$, donc proportionnelle à la vitesse et au courant d'excitation $I_R$ (réglage de la tension par $I_R$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Bilan de puissance du moteur synchrone : $P_e$, pertes, $P_{em}$, $P_u$, rendement. Expression des pertes cuivre.",
+    "reponse": "$P_e=\\langle u_1i_1\\rangle+\\langle u_2i_2\\rangle+U_RI_R$.\nPertes cuivre : $P_{cuivre}=2R_SI_{S,eff}^2+R_RI_R^2$ (deux phases).\n$P_{em}=P_e-P_{cuivre}=\\Gamma_{em}\\omega$.\n$P_{meca}=P_{em}-P_{fer}$ ; $P_u=P_e-P_{cuivre}-P_{fer}-P_{frott}=\\Gamma_u\\omega$.\n$\\eta=\\frac{P_u}{P_e}\\approx90\\%$. Pertes collectives $P_{col}=P_{fer}+P_{frott}$ (dépendent de la vitesse)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Bilan de puissance de l'alternateur.",
+    "reponse": "Entrée mécanique $P_e=\\Gamma_{op}\\omega$ ($\\Gamma_{op}$ couple de l'opérateur sur l'arbre). Pertes : frottements $P_{frott}$, fer $P_{fer}$, cuivre rotor et stator. Sortie électrique : $P_s=P_e-P_{frott}-P_{fer}-P_{cuivre}$ (le polycopié écrit $P_s=P_e-P_{fer}-P_{cuivre}$ en oubliant $P_{frott}$, pourtant cité juste avant). Rendement $\\eta=\\frac{P_s}{P_e}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Moteur synchrone : $P_u=100$ kW à $3000$ tr/min. Calculer $\\Gamma_u$. Même question à $1500$ tr/min. Si $P_e=111$ kW, rendement.",
+    "reponse": "$\\omega=\\frac{2\\pi\\times3000}{60}=314$ rad/s : $\\Gamma_u=\\frac{10^5}{314}\\approx318$ N·m. À $1500$ tr/min, $\\omega=157$ rad/s : $\\Gamma_u\\approx637$ N·m (même puissance, couple double). $\\eta=\\frac{100}{111}\\approx90\\%$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Hors polycopié : nombre de paires de pôles $p$ et vitesse de synchronisme. Application à $50$ Hz.",
+    "reponse": "Avec $p$ paires de pôles le champ tournant a pour pulsation spatiale $\\omega/p$ : $\\omega_R=\\frac\\omega p$, soit $N=\\frac{60f}p$ tr/min. À $f=50$ Hz : $p=1$ : $3000$ tr/min ; $p=2$ : $1500$ tr/min (les « 1500 à 3000 tr/min » des pôles lisses) ; $p=10$ : $300$ tr/min (alternateur hydraulique à pôles saillants, vitesses lentes). Le programme étudie $p=1$ (bipolaire)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer que $P_{em}=\\Gamma\\omega$ est cohérent avec $P_{em}=2E'_{eff}I_{eff}\\cos\\psi$ (hors polycopié, ordre de grandeur).",
+    "reponse": "La puissance électromagnétique est celle absorbée par les f.c.é.m. des deux phases : $P_{em}=2\\langle e'i\\rangle=2E'_{eff}I_{eff}\\cos\\psi$ avec $\\psi$ le déphasage entre $e'$ et $i$ ; avec $E'_{eff}=\\varphi_0\\omega$ : $\\Gamma=\\frac{P_{em}}\\omega=2\\varphi_0I_{eff}\\cos\\psi$. Couple proportionnel au courant statorique et à $\\varphi_0=M_0I_R$ (flux d'excitation) ; il s'annule si $\\psi=\\frac\\pi2$ (courant en quadrature)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi la f.c.é.m. est-elle proportionnelle à $\\omega$ et quelle conséquence sur l'appel de courant au démarrage / en vitesse ?",
+    "reponse": "$E'_{eff}=\\varphi_0\\omega$ proportionnelle à la vitesse : à l'arrêt $E'=0$, le courant est limité seulement par $R_S+jL_S\\omega$ (grand si $U$ est nominal) : d'où un onduleur à fréquence et tension croissantes ($\\frac Uf$ constant). À vitesse nominale $E'$ s'oppose à la tension d'alimentation et limite le courant."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi le rotor d'un alternateur à vide ne subit-il qu'un couple de frottements, et quel est l'effet de la charge ?",
+    "reponse": "À vide, pas de courant statorique : pas de champ statorique, donc pas de couple électromagnétique ; l'opérateur ne fournit que les pertes ($P_{frott}$, $P_{fer}$). En charge, le courant statorique crée un champ tournant qui, par la loi de Lenz, s'oppose à la rotation : $\\Gamma<0$, qu'il faut compenser par $\\Gamma_{op}$ ; la puissance mécanique fournie croît avec la charge."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Une machine synchrone peut démarrer seule sur le réseau $50$ Hz avec un rotor initialement immobile. »",
+    "reponse": "Faux : à $\\omega_R=0\\ne\\omega$ le couple moyen est nul ; il faut lanceur, onduleur ou démarrage asynchrone."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le champ créé par une seule phase alimentée en alternatif est tournant. »",
+    "reponse": "Faux : il est pulsant ($\\propto\\cos\\omega t\\cos\\theta$), somme de deux champs tournants en sens opposés. Il faut deux phases en quadrature (deux circuits à $\\frac\\pi2$) pour obtenir $\\cos(\\theta-\\omega t)$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Pour $\\alpha\\in]\\frac\\pi2,\\pi[$ le point de fonctionnement est stable car $\\Gamma>0$. »",
+    "reponse": "Faux : le signe du couple ne suffit pas, il faut que $\\Gamma$ croisse avec $\\alpha$ : sur $]\\frac\\pi2,\\pi[$, $\\Gamma_{max}\\sin\\alpha$ décroît : instable (décrochage). Stable sur $[0,\\frac\\pi2[$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le moteur synchrone tourne à une vitesse inférieure à celle du champ statorique d'un glissement $g$. »",
+    "reponse": "Faux : c'est la machine asynchrone qui glisse. Synchrone : $\\omega_R=\\omega$ exactement ; seul l'angle $\\alpha$ varie avec la charge."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « En alternateur, la f.é.m. induite est indépendante de la vitesse de rotation. »",
+    "reponse": "Faux : $E_{eff}=\\varphi_0\\omega=M_0I_R\\omega$, proportionnelle à $\\omega$ (et à $I_R$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le couple moyen d'un moteur synchrone est non nul même si $\\omega_R\\ne\\omega$. »",
+    "reponse": "Faux : $\\langle\\sin((\\omega-\\omega_R)t+\\alpha)\\rangle=0$ si $\\omega\\ne\\omega_R$."
+  }
+]
