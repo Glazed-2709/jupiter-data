@@ -1,0 +1,502 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Citation n°1 — Le temps : quelle citation de Ronsard illustre « carpe diem » ?",
+    "reponse": "« Cueillez dès aujourd'hui les roses de la vie. »\nRonsard, Sonnets pour Hélène, 1578"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°2 — Le temps : quelle citation de Lamartine illustre « désir d'arrêter le temps » ?",
+    "reponse": "« Ô temps, suspends ton vol ! et vous, heures propices, / Suspendez votre cours ! »\nLamartine, « Le Lac », Méditations poétiques, 1820"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°3 — Le temps : quelle citation de Baudelaire illustre « le temps comme menace » ?",
+    "reponse": "« Horloge ! dieu sinistre, effrayant, impassible »\nBaudelaire, « L'Horloge », Les Fleurs du Mal, 1857"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°4 — Le temps : quelle citation de Apollinaire illustre « fuite du temps, permanence du sujet » ?",
+    "reponse": "« Vienne la nuit sonne l'heure / Les jours s'en vont je demeure »\nApollinaire, « Le Pont Mirabeau », Alcools, 1913"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°5 — Le temps : quelle citation de Proust illustre « mémoire involontaire (madeleine) » ?",
+    "reponse": "« Et tout d'un coup le souvenir m'est apparu. »\nProust, Du côté de chez Swann, 1913"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°6 — Le temps : quelle citation de Proust illustre « l'art sauve du temps » ?",
+    "reponse": "« La seule vie par conséquent réellement vécue, c'est la littérature. »\nProust, Le Temps retrouvé, 1927"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°7 — Le temps : quelle citation de Beckett illustre « temps immobile, attente » ?",
+    "reponse": "« Alors, on y va ? — Allons-y. [Ils ne bougent pas.] »\nBeckett, En attendant Godot, 1952"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°8 — Le temps : quelle citation de Verlaine illustre « mélancolie, temps qui passe » ?",
+    "reponse": "« Les sanglots longs / Des violons / De l'automne »\nVerlaine, « Chanson d'automne », Poèmes saturniens, 1866"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°9 — Le temps : quelle citation de Baudelaire illustre « ennui, temps écrasant » ?",
+    "reponse": "« Quand le ciel bas et lourd pèse comme un couvercle »\nBaudelaire, « Spleen », Les Fleurs du Mal, 1857"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°10 — Le temps : quelle citation de Apollinaire illustre « rupture avec le passé, modernité » ?",
+    "reponse": "« À la fin tu es las de ce monde ancien »\nApollinaire, « Zone », Alcools, 1913"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°11 — Le travail : quelle citation de Boileau illustre « travail de l'artisan-poète » ?",
+    "reponse": "« Vingt fois sur le métier remettez votre ouvrage »\nBoileau, Art poétique, 1674"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°12 — Le travail : quelle citation de La Fontaine illustre « le travail est la vraie richesse » ?",
+    "reponse": "« Travaillez, prenez de la peine : / C'est le fonds qui manque le moins. »\nLa Fontaine, « Le Laboureur et ses enfants », Fables, 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°13 — Le travail : quelle citation de La Fontaine illustre « reproche à l'imprévoyance » ?",
+    "reponse": "« Vous chantiez ? j'en suis fort aise : Eh bien ! dansez maintenant. »\nLa Fontaine, « La Cigale et la Fourmi », Fables, 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°14 — Le travail : quelle citation de Voltaire illustre « l'action concrète contre la métaphysique » ?",
+    "reponse": "« Il faut cultiver notre jardin. »\nVoltaire, Candide, 1759"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°15 — Le travail : quelle citation de Voltaire illustre « vertu du travail » ?",
+    "reponse": "« Le travail éloigne de nous trois grands maux : l'ennui, le vice et le besoin. »\nVoltaire, Candide, 1759"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°16 — Le travail : quelle citation de Rimbaud illustre « écrire est un travail » ?",
+    "reponse": "« La main à plume vaut la main à charrue. »\nRimbaud, « Mauvais sang », Une saison en enfer, 1873"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°17 — Le travail : quelle citation de Zola illustre « le travail comme force collective » ?",
+    "reponse": "« Des hommes poussaient, une armée noire, vengeresse »\nZola, Germinal, 1885 (dernière page)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°18 — Le travail : quelle citation de Zola illustre « le travail contre la mort, malgré l'échec » ?",
+    "reponse": "« Allons travailler. »\nZola, L'Œuvre, 1886 (dernière phrase)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°19 — Le travail : quelle citation de Zola illustre « le travail qui dévore » ?",
+    "reponse": "« Écoute, le travail a pris mon existence. »\nZola, L'Œuvre, 1886, ch. IX (Sandoz) — p. 395, ton GF"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°20 — Le travail : quelle citation de Camus illustre « travail absurde, révolte heureuse » ?",
+    "reponse": "« Il faut imaginer Sisyphe heureux. »\nCamus, Le Mythe de Sisyphe, 1942"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°21 — Politique et pouvoir : quelle citation de Montesquieu illustre « séparation des pouvoirs » ?",
+    "reponse": "« Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. »\nMontesquieu, De l'esprit des lois, 1748, XI, 4"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°22 — Politique et pouvoir : quelle citation de Rousseau illustre « liberté naturelle et société » ?",
+    "reponse": "« L'homme est né libre, et partout il est dans les fers. »\nRousseau, Du contrat social, 1762"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°23 — Politique et pouvoir : quelle citation de La Fontaine illustre « force contre droit » ?",
+    "reponse": "« La raison du plus fort est toujours la meilleure »\nLa Fontaine, « Le Loup et l'Agneau », Fables, 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°24 — Politique et pouvoir : quelle citation de La Fontaine illustre « justice inégale » ?",
+    "reponse": "« Selon que vous serez puissant ou misérable, / Les jugements de cour vous rendront blanc ou noir. »\nLa Fontaine, « Les Animaux malades de la peste », 1678"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°25 — Politique et pouvoir : quelle citation de Beaumarchais illustre « critique des privilèges » ?",
+    "reponse": "« Vous vous êtes donné la peine de naître, et rien de plus. »\nBeaumarchais, Le Mariage de Figaro, 1784, V, 3"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°26 — Politique et pouvoir : quelle citation de Hugo illustre « résistance au pouvoir » ?",
+    "reponse": "« Et s'il n'en reste qu'un, je serai celui-là ! »\nHugo, « Ultima verba », Châtiments, 1853"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°27 — Politique et pouvoir : quelle citation de Corneille illustre « clémence politique » ?",
+    "reponse": "« Soyons amis, Cinna, c'est moi qui t'en convie. »\nCorneille, Cinna, 1642, V, 3"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°28 — Politique et pouvoir : quelle citation de Pascal illustre « force et justice » ?",
+    "reponse": "« Ne pouvant faire que ce qui est juste fût fort, on a fait que ce qui est fort fût juste. »\nPascal, Pensées, posth. 1670"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°29 — Politique et pouvoir : quelle citation de Voltaire illustre « combat contre le fanatisme » ?",
+    "reponse": "« Écrasez l'infâme. »\nVoltaire, formule récurrente de sa correspondance"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°30 — Politique et pouvoir : quelle citation de Zola illustre « engagement de l'écrivain » ?",
+    "reponse": "« La vérité est en marche, et rien ne l'arrêtera. »\nZola, Le Figaro, 25 novembre 1897 (affaire Dreyfus)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°31 — L'amour : quelle citation de Racine illustre « passion fatale » ?",
+    "reponse": "« C'est Vénus tout entière à sa proie attachée. »\nRacine, Phèdre, 1677, I, 3"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°32 — L'amour : quelle citation de Corneille illustre « aveu en litote » ?",
+    "reponse": "« Va, je ne te hais point. »\nCorneille, Le Cid, 1637, III, 4"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°33 — L'amour : quelle citation de Musset illustre « l'amour vaut la souffrance » ?",
+    "reponse": "« J'ai souffert souvent, je me suis trompé quelquefois, mais j'ai aimé. »\nMusset, On ne badine pas avec l'amour, 1834, II, 5"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°34 — L'amour : quelle citation de Aragon illustre « amour et douleur » ?",
+    "reponse": "« Il n'y a pas d'amour heureux »\nAragon, La Diane française, 1944"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°35 — L'amour : quelle citation de Pascal illustre « l'amour échappe à la raison » ?",
+    "reponse": "« Le cœur a ses raisons que la raison ne connaît point. »\nPascal, Pensées, posth. 1670"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°36 — L'amour : quelle citation de Racine illustre « amour et jalousie » ?",
+    "reponse": "« Je t'aimais inconstant, qu'aurais-je fait fidèle ? »\nRacine, Andromaque, 1667, IV, 5"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°37 — L'amour : quelle citation de Stendhal illustre « désir et idéal » ?",
+    "reponse": "« La beauté n'est que la promesse du bonheur. »\nStendhal, De l'amour, 1822"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°38 — L'amour : quelle citation de Verlaine illustre « amour idéal » ?",
+    "reponse": "« Je fais souvent ce rêve étrange et pénétrant / D'une femme inconnue, et que j'aime, et qui m'aime »\nVerlaine, « Mon rêve familier », Poèmes saturniens, 1866"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°39 — L'amour : quelle citation de Éluard illustre « amour et surréalisme » ?",
+    "reponse": "« La terre est bleue comme une orange »\nÉluard, L'Amour la poésie, 1929"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°40 — L'amour : quelle citation de Baudelaire illustre « amour impossible, fugitif » ?",
+    "reponse": "« Ô toi que j'eusse aimée, ô toi qui le savais ! »\nBaudelaire, « À une passante », Les Fleurs du Mal, 1857"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°41 — La mort : quelle citation de Pascal illustre « angoisse devant l'infini » ?",
+    "reponse": "« Le silence éternel de ces espaces infinis m'effraie. »\nPascal, Pensées, posth. 1670"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°42 — La mort : quelle citation de Hugo illustre « deuil du père » ?",
+    "reponse": "« Et quand j'arriverai, je mettrai sur ta tombe / Un bouquet de houx vert et de bruyère en fleur. »\nHugo, « Demain, dès l'aube… », Les Contemplations, 1856"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°43 — La mort : quelle citation de Hugo illustre « mort héroïque » ?",
+    "reponse": "« Je suis tombé par terre, / C'est la faute à Voltaire »\nHugo, Les Misérables, 1862 (Gavroche)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°44 — La mort : quelle citation de Camus illustre « indifférence, absurde » ?",
+    "reponse": "« Aujourd'hui, maman est morte. »\nCamus, L'Étranger, 1942 (première phrase)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°45 — La mort : quelle citation de Malherbe illustre « brièveté de la vie » ?",
+    "reponse": "« Et rose, elle a vécu ce que vivent les roses, / L'espace d'un matin. »\nMalherbe, « Consolation à M. du Périer », 1599"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°46 — La mort : quelle citation de Montaigne illustre « apprivoiser la mort » ?",
+    "reponse": "« Que philosopher, c'est apprendre à mourir »\nMontaigne, Essais, 1580, I, 20"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°47 — La mort : quelle citation de Villon illustre « appel à la compassion » ?",
+    "reponse": "« Frères humains qui après nous vivez, / N'ayez les cœurs contre nous endurcis »\nVillon, « Ballade des pendus », 1489"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°48 — La mort : quelle citation de Yourcenar illustre « lucidité » ?",
+    "reponse": "« Tâchons d'entrer dans la mort les yeux ouverts. »\nYourcenar, Mémoires d'Hadrien, 1951"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°49 — La mort : quelle citation de Baudelaire illustre « mort comme voyage » ?",
+    "reponse": "« Ô Mort, vieux capitaine, il est temps ! levons l'ancre ! »\nBaudelaire, « Le Voyage », Les Fleurs du Mal, 1861"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°50 — La mort : quelle citation de La Fontaine illustre « peur de mourir » ?",
+    "reponse": "« Plutôt souffrir que mourir, / C'est la devise des hommes. »\nLa Fontaine, « La Mort et le Bûcheron », 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°51 — La nature : quelle citation de Rousseau illustre « bonté naturelle » ?",
+    "reponse": "« Tout est bien sortant des mains de l'Auteur des choses ; tout dégénère entre les mains de l'homme. »\nRousseau, Émile, 1762"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°52 — La nature : quelle citation de Baudelaire illustre « nature symbolique » ?",
+    "reponse": "« La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles »\nBaudelaire, « Correspondances », Les Fleurs du Mal, 1857"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°53 — La nature : quelle citation de Lamartine illustre « nature et solitude » ?",
+    "reponse": "« Un seul être vous manque, et tout est dépeuplé. »\nLamartine, « L'Isolement », Méditations poétiques, 1820"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°54 — La nature : quelle citation de Hugo illustre « nature sublime » ?",
+    "reponse": "« Cette faucille d'or dans le champ des étoiles »\nHugo, « Booz endormi », La Légende des siècles, 1859"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°55 — La nature : quelle citation de Rimbaud illustre « fusion avec la nature » ?",
+    "reponse": "« Par les soirs bleus d'été, j'irai dans les sentiers »\nRimbaud, « Sensation », 1870"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°56 — La nature : quelle citation de Ronsard illustre « nature et fuite du temps » ?",
+    "reponse": "« Mignonne, allons voir si la rose / Qui ce matin avait déclose / Sa robe de pourpre au soleil »\nRonsard, Odes, 1550"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°57 — La nature : quelle citation de Vigny illustre « nature indifférente » ?",
+    "reponse": "« La Nature t'attend dans un silence austère »\nVigny, « La Maison du berger », 1844"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°58 — La nature : quelle citation de Chateaubriand illustre « nature et mal du siècle » ?",
+    "reponse": "« Levez-vous vite, orages désirés »\nChateaubriand, René, 1802"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°59 — La nature : quelle citation de Du Bellay illustre « nostalgie du pays » ?",
+    "reponse": "« Heureux qui, comme Ulysse, a fait un beau voyage »\nDu Bellay, Les Regrets, 1558"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°60 — La nature : quelle citation de La Fontaine illustre « faiblesse qui résiste » ?",
+    "reponse": "« Je plie, et ne romps pas. »\nLa Fontaine, « Le Chêne et le Roseau », Fables, 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°61 — La liberté : quelle citation de La Boétie illustre « la servitude est consentie » ?",
+    "reponse": "« Soyez résolus de ne plus servir, et vous voilà libres. »\nLa Boétie, Discours de la servitude volontaire, 1576"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°62 — La liberté : quelle citation de Éluard illustre « poème de la Résistance » ?",
+    "reponse": "« Je suis né pour te connaître / Pour te nommer / Liberté. »\nÉluard, « Liberté », Poésie et vérité, 1942"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°63 — La liberté : quelle citation de Sartre illustre « liberté et responsabilité » ?",
+    "reponse": "« L'homme est condamné à être libre. »\nSartre, L'existentialisme est un humanisme, 1946"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°64 — La liberté : quelle citation de Beaumarchais illustre « liberté d'expression » ?",
+    "reponse": "« Sans la liberté de blâmer, il n'est point d'éloge flatteur. »\nBeaumarchais, Le Mariage de Figaro, 1784, V, 3"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°65 — La liberté : quelle citation de La Fontaine illustre « la liberté vaut plus que le confort » ?",
+    "reponse": "« Je ne voudrais pas même à ce prix un trésor. »\nLa Fontaine, « Le Loup et le Chien », Fables, 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°66 — La liberté : quelle citation de Rabelais illustre « utopie libertaire » ?",
+    "reponse": "« Fais ce que voudras. »\nRabelais, Gargantua, 1534 (abbaye de Thélème)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°67 — La liberté : quelle citation de Hugo illustre « liberté romantique » ?",
+    "reponse": "« Je suis une force qui va ! »\nHugo, Hernani, 1830, III, 4"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°68 — La liberté : quelle citation de Beauvoir illustre « liberté contre le déterminisme » ?",
+    "reponse": "« On ne naît pas femme : on le devient. »\nBeauvoir, Le Deuxième Sexe, 1949"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°69 — La liberté : quelle citation de Rimbaud illustre « liberté de la création poétique » ?",
+    "reponse": "« Je est un autre. »\nRimbaud, Lettre du voyant, 1871"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°70 — La liberté : quelle citation de Camus illustre « révolte et solidarité » ?",
+    "reponse": "« Je me révolte, donc nous sommes. »\nCamus, L'Homme révolté, 1951"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°71 — Argent et société : quelle citation de Balzac illustre « ambition de Rastignac » ?",
+    "reponse": "« À nous deux maintenant ! »\nBalzac, Le Père Goriot, 1835 (dernière phrase)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°72 — Argent et société : quelle citation de Molière illustre « avarice d'Harpagon » ?",
+    "reponse": "« Sans dot ! »\nMolière, L'Avare, 1668, I, 5"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°73 — Argent et société : quelle citation de Molière illustre « hypocrisie dévote » ?",
+    "reponse": "« Couvrez ce sein que je ne saurais voir. »\nMolière, Tartuffe, 1669, III, 2"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°74 — Argent et société : quelle citation de Sartre illustre « regard d'autrui » ?",
+    "reponse": "« L'enfer, c'est les autres. »\nSartre, Huis clos, 1944"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°75 — Argent et société : quelle citation de La Bruyère illustre « paysans misérables » ?",
+    "reponse": "« Ils sont des hommes. »\nLa Bruyère, Les Caractères, 1688, « De l'homme »"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°76 — Argent et société : quelle citation de Hugo illustre « engagement social » ?",
+    "reponse": "« Tant qu'il y aura sur la terre ignorance et misère, des livres de la nature de celui-ci pourront ne pas être inutiles. »\nHugo, Les Misérables, 1862 (préface)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°77 — Argent et société : quelle citation de La Fontaine illustre « flatterie intéressée » ?",
+    "reponse": "« Tout flatteur / Vit aux dépens de celui qui l'écoute »\nLa Fontaine, « Le Corbeau et le Renard », Fables, 1668"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°78 — Argent et société : quelle citation de Rousseau illustre « origine de la propriété » ?",
+    "reponse": "« Le premier qui, ayant enclos un terrain, s'avisa de dire : Ceci est à moi »\nRousseau, Discours sur l'inégalité, 1755"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°79 — Argent et société : quelle citation de Molière illustre « ridicule de l'ascension sociale » ?",
+    "reponse": "« Il y a plus de quarante ans que je dis de la prose sans que j'en susse rien »\nMolière, Le Bourgeois gentilhomme, 1670, II, 4"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°80 — Argent et société : quelle citation de La Rochefoucauld illustre « hypocrisie sociale » ?",
+    "reponse": "« L'hypocrisie est un hommage que le vice rend à la vertu. »\nLa Rochefoucauld, Maximes, 1665"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°81 — L'art et la création : quelle citation de Gautier illustre « art éternel » ?",
+    "reponse": "« Tout passe. — L'art robuste / Seul a l'éternité »\nGautier, « L'Art », Émaux et Camées, 1857"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°82 — L'art et la création : quelle citation de Boileau illustre « clarté classique » ?",
+    "reponse": "« Ce que l'on conçoit bien s'énonce clairement »\nBoileau, Art poétique, 1674"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°83 — L'art et la création : quelle citation de Flaubert illustre « impersonnalité » ?",
+    "reponse": "« L'auteur, dans son œuvre, doit être comme Dieu dans l'univers, présent partout, et visible nulle part. »\nFlaubert, lettre à Mlle Leroyer de Chantepie, 1857"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°84 — L'art et la création : quelle citation de Mallarmé illustre « mission du poète » ?",
+    "reponse": "« Donner un sens plus pur aux mots de la tribu »\nMallarmé, « Le Tombeau d'Edgar Poe », 1877"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°85 — L'art et la création : quelle citation de Zola illustre « définition naturaliste » ?",
+    "reponse": "« Une œuvre d'art est un coin de la création vu à travers un tempérament. »\nZola, Mes Haines, 1866"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°86 — L'art et la création : quelle citation de Proust illustre « l'art révèle les mondes » ?",
+    "reponse": "« Grâce à l'art, au lieu de voir un seul monde, le nôtre, nous le voyons se multiplier. »\nProust, Le Temps retrouvé, 1927"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°87 — L'art et la création : quelle citation de Stendhal illustre « réalisme » ?",
+    "reponse": "« Un roman est un miroir qui se promène sur une grande route. »\nStendhal, Le Rouge et le Noir, 1830"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°88 — L'art et la création : quelle citation de Baudelaire illustre « esthétique moderne » ?",
+    "reponse": "« La modernité, c'est le transitoire, le fugitif, le contingent »\nBaudelaire, Le Peintre de la vie moderne, 1863"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°89 — L'art et la création : quelle citation de Malraux illustre « l'art défie la mort » ?",
+    "reponse": "« L'art est un anti-destin. »\nMalraux, Les Voix du silence, 1951"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°90 — L'art et la création : quelle citation de Balzac illustre « contre la copie » ?",
+    "reponse": "« La mission de l'art n'est pas de copier la nature, mais de l'exprimer ! »\nBalzac, Le Chef-d'œuvre inconnu, 1831/1837 (Frenhofer)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°91 — La guerre et la violence : quelle citation de Rimbaud illustre « horreur sous un décor paisible » ?",
+    "reponse": "« Il a deux trous rouges au côté droit. »\nRimbaud, « Le Dormeur du val », 1870"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°92 — La guerre et la violence : quelle citation de Hugo illustre « défaite de Napoléon » ?",
+    "reponse": "« Waterloo ! Waterloo ! Waterloo ! morne plaine ! »\nHugo, « L'Expiation », Châtiments, 1853"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°93 — La guerre et la violence : quelle citation de Voltaire illustre « ironie contre la guerre » ?",
+    "reponse": "« Boucherie héroïque »\nVoltaire, Candide, 1759, ch. 3"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°94 — La guerre et la violence : quelle citation de Rousseau illustre « guerre et droit » ?",
+    "reponse": "« La guerre n'est donc point une relation d'homme à homme, mais une relation d'État à État »\nRousseau, Du contrat social, 1762, I, 4"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°95 — La guerre et la violence : quelle citation de Corneille illustre « violence politique (Camille) » ?",
+    "reponse": "« Rome, unique objet de mon ressentiment ! »\nCorneille, Horace, 1640, IV, 5"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°96 — La guerre et la violence : quelle citation de Rimbaud illustre « guerre et indifférence du ciel » ?",
+    "reponse": "« Tandis que les crachats rouges de la mitraille / Sifflent tout le jour par l'infini du ciel bleu »\nRimbaud, « Le Mal », 1870"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°97 — La guerre et la violence : quelle citation de Prévert illustre « pacifisme » ?",
+    "reponse": "« Quelle connerie la guerre »\nPrévert, « Barbara », Paroles, 1946"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°98 — La guerre et la violence : quelle citation de Aragon illustre « union dans la Résistance » ?",
+    "reponse": "« Celui qui croyait au ciel / Celui qui n'y croyait pas »\nAragon, « La Rose et le Réséda », 1943"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°99 — La guerre et la violence : quelle citation de Hugo illustre « la pitié du soldat » ?",
+    "reponse": "« Mon père, ce héros au sourire si doux »\nHugo, « Après la bataille », La Légende des siècles, 1859"
+  },
+  {
+    "type": "Question",
+    "enonce": "Citation n°100 — La guerre et la violence : quelle citation de Giraudoux illustre « menace de guerre » ?",
+    "reponse": "« La guerre de Troie n'aura pas lieu »\nGiraudoux, titre, 1935"
+  }
+]

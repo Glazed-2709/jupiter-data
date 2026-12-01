@@ -4,6 +4,25 @@
   "description": "",
   "children": [
     {
+      "name": "Français",
+      "path": "Français",
+      "description": "",
+      "children": [],
+      "files": [
+        {
+          "name": "litterature_100_citations.json",
+          "path": "Fran%C3%A7ais/litterature_100_citations.json",
+          "corrige": false
+        }
+      ],
+      "questions": [],
+      "questionSets": [],
+      "hasQuestions": false,
+      "isAvantDernier": false,
+      "hue": 119.6231446153846,
+      "color": "hsl(119.6,100%,56%)"
+    },
+    {
       "name": "Maths",
       "path": "Maths",
       "description": "",
@@ -18,8 +37,8 @@
           "questionSets": [],
           "hasQuestions": false,
           "isAvantDernier": false,
-          "hue": 119.6231446153846,
-          "color": "hsl(119.6,100%,56%)"
+          "hue": 171.6231446153846,
+          "color": "hsl(171.6,100%,60%)"
         }
       ],
       "files": [],
@@ -729,8 +748,8 @@
       ],
       "hasQuestions": true,
       "isAvantDernier": true,
-      "hue": 119.6231446153846,
-      "color": "hsl(119.6,100%,56%)"
+      "hue": 171.6231446153846,
+      "color": "hsl(171.6,100%,60%)"
     }
   ],
   "files": [],

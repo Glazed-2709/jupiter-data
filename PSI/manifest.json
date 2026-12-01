@@ -4969,6 +4969,596 @@
           "color": "hsl(251.1,100%,60%)"
         },
         {
+          "name": "Séries entières",
+          "path": "Mathématiques/Séries entières",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Mathématiques/Séries entières/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "Cours – Séries entières.pdf",
+                  "path": "Math%C3%A9matiques/S%C3%A9ries%20enti%C3%A8res/Cours/Cours%20%E2%80%93%20S%C3%A9ries%20enti%C3%A8res.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 336.1153846153845,
+              "color": "hsl(336.1,100%,56%)"
+            },
+            {
+              "name": "TD",
+              "path": "Mathématiques/Séries entières/TD",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "Exercices – Séries entières.pdf",
+                  "path": "Math%C3%A9matiques/S%C3%A9ries%20enti%C3%A8res/TD/Exercices%20%E2%80%93%20S%C3%A9ries%20enti%C3%A8res.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 28.115384615384528,
+              "color": "hsl(28.1,100%,56%)"
+            }
+          ],
+          "files": [],
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Définition d'une série entière de la variable complexe, et de son domaine de convergence. Que sait-on de la structure de l'ensemble des séries entières ?",
+              "reponse": "Série entière : série de fonctions $\\sum a_n z^n$ avec $(a_n)\\in\\mathbb{C}^{\\mathbb N}$ et $z\\in\\mathbb{C}$.\nDomaine de convergence : $\\{z\\in\\mathbb{C}\\mid \\sum a_nz^n \\text{ converge}\\}$ (contient toujours $0$).\nStructure : $\\mathbb{C}$-espace vectoriel pour $\\sum a_nz^n+\\sum b_nz^n=\\sum(a_n+b_n)z^n$ et $\\lambda\\sum a_nz^n=\\sum\\lambda a_nz^n$ (et le produit de Cauchy en fait une algèbre)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Énoncer le lemme d'Abel et le démontrer.",
+              "reponse": "Énoncé : soit $r_0\\ge0$ tel que $(a_nr_0^n)_n$ soit bornée. Alors pour tout $z$ avec $|z|<r_0$, $\\sum a_nz^n$ converge absolument.\nPreuve : soit $M$ avec $|a_n|r_0^n\\le M$. Pour $|z|<r_0$ : $|a_nz^n|=|a_n|r_0^n\\left(\\frac{|z|}{r_0}\\right)^n\\le M q^n$ avec $q=\\frac{|z|}{r_0}<1$. Série géométrique convergente, donc convergence absolue par comparaison."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition du rayon de convergence $R$ de $\\sum a_nz^n$. Pourquoi est-ce bien défini (valeurs possibles, ensemble considéré) ?",
+              "reponse": "$R=\\sup\\{r\\ge0\\mid (a_nr^n)_n \\text{ bornée}\\}\\in[0,+\\infty]$.\nL'ensemble est non vide ($r=0$ : $a_n0^n$ est bornée) et c'est un intervalle contenant $0$ : si $r'\\le r$ et $(a_nr^n)$ bornée alors $|a_nr'^n|\\le|a_nr^n|$, donc bornée. Le sup existe dans $[0,+\\infty]$ (valeur $+\\infty$ si l'ensemble n'est pas majoré)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Théorème fondamental : que dit-on de la convergence de $\\sum a_nz^n$ selon la position de $|z|$ par rapport à $R$ ? Démontrer.",
+              "reponse": "- $|z|<R$ : convergence absolue.\n- $|z|>R$ : divergence grossière.\n- $|z|=R$ : on ne peut rien dire a priori (cercle d'incertitude).\nPreuve : si $|z|<R$, par définition du sup il existe $r_0\\in\\,]|z|,R]$ avec $(a_nr_0^n)$ bornée (sinon $|z|$ majorerait l'ensemble), puis lemme d'Abel. Si $|z|>R$, $(a_n|z|^n)$ n'est pas bornée (sinon $|z|\\le R$), donc ne tend pas vers $0$ : divergence grossière."
+            },
+            {
+              "type": "Question",
+              "enonce": "Cercle d'incertitude : donner trois séries entières de rayon $1$ qui se comportent de façon très différente sur le cercle $|z|=1$.",
+              "reponse": "- $\\sum z^n$ : diverge grossièrement en tout point du cercle.\n- $\\sum \\frac{z^n}{n^2}$ : converge absolument en tout point du cercle.\n- $\\sum_{n\\ge1}\\frac{z^n}{n}$ : diverge en $z=1$ (harmonique), converge en $z=-1$ (CSSA).\nLe rayon seul ne détermine donc rien sur le cercle."
+            },
+            {
+              "type": "Question",
+              "enonce": "Si $\\sum a_nz_0^n$ converge, que peut-on dire de $R$ ? Et si elle diverge ? Et si elle converge sans converger absolument ?",
+              "reponse": "- Convergence en $z_0$ : $a_nz_0^n\\to0$, donc bornée, donc $|z_0|\\le R$ (lemme d'Abel).\n- Divergence en $z_0$ : $|z_0|\\ge R$ (sinon convergence absolue).\n- Convergence semi-convergente en $z_0$ : $R=|z_0|$. En effet $R\\ge|z_0|$, et si $R>|z_0|$ on aurait convergence absolue en $z_0$, contradiction.\nExemple : $\\sum\\frac{(-1)^n}{n}$ converge sans converger absolument $\\Rightarrow$ $R(\\sum\\frac{x^n}{n})=1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Propositions de caractérisation : si $\\sum a_nz^n$ converge absolument pour $|z|<\\rho$ et diverge grossièrement pour $|z|>\\rho$, que vaut $R$ ? Même question avec « $a_nz^n\\to0$ pour $|z|<\\rho$ » et « $(a_nz^n)$ non bornée / diverge pour $|z|>\\rho$ ». Pourquoi ces variantes sont-elles utiles ?",
+              "reponse": "Dans les deux cas $R=\\rho$.\nPreuve : pour $|z|<\\rho$, $(a_nz^n)$ est bornée donc $R\\ge|z|$, d'où $R\\ge\\rho$ ; pour $|z|>\\rho$, la suite ne tend pas vers $0$, donc n'est pas bornée (ou diverge), donc $R\\le|z|$, d'où $R\\le\\rho$.\nUtiles pour les séries lacunaires ou quand d'Alembert direct ne s'applique pas : on fixe $z$ et on étudie $|a_nz^n|$ directement."
+            },
+            {
+              "type": "Question",
+              "enonce": "Règle de d'Alembert pour les séries entières : énoncé et démonstration. Pourquoi ne s'applique-t-elle pas aux séries lacunaires ?",
+              "reponse": "Si $\\left|\\frac{a_{n+1}}{a_n}\\right|\\to\\ell\\in[0,+\\infty]$ alors $R=\\frac1\\ell$ (avec $\\frac10=+\\infty$, $\\frac1{+\\infty}=0$).\nPreuve : $\\left|\\frac{a_{n+1}z^{n+1}}{a_nz^n}\\right|\\to\\ell|z|$. Si $\\ell|z|<1$ la série $\\sum|a_nz^n|$ converge (d'Alembert numérique), si $\\ell|z|>1$ divergence grossière. On conclut avec la caractérisation $\\rho=\\frac1\\ell$.\nLacunaire : certains $a_n$ sont nuls, le quotient n'est pas défini ou n'a pas de limite. Remède : appliquer d'Alembert à la suite des termes $u_n(z)=a_nz^n$ à $z$ fixé (version classique)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer le rayon de $\\sum \\frac{z^n}{n^2}$, de $\\sum\\frac{(-1)^n(n!)^2}{(2n+1)!}z^n$ et de $\\sum n!\\,z^n$, $\\sum\\frac{z^n}{n!}$.",
+              "reponse": "- $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{n^2}{(n+1)^2}\\to1$ : $R=1$.\n- $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{(n+1)^2}{(2n+3)(2n+2)}\\to\\frac14$ : $R=4$.\n- $\\left|\\frac{a_{n+1}}{a_n}\\right|=n+1\\to+\\infty$ : $R=0$ (converge seulement en $0$).\n- $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac1{n+1}\\to0$ : $R=+\\infty$ (exponentielle)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Rayon de $\\sum \\frac{z^{3n+1}}{2^n}$ et de $\\sum z^{n^2}$ (séries lacunaires).",
+              "reponse": "1) Terme $u_n=\\frac{z^{3n+1}}{2^n}$ : $\\left|\\frac{u_{n+1}}{u_n}\\right|=\\frac{|z|^3}2$. Si $|z|<2^{1/3}$ converge, si $|z|>2^{1/3}$ diverge : $R=2^{1/3}$.\n2) $\\sum z^{n^2}$ : si $|z|<1$, $|z|^{n^2}\\le|z|^n$ donc convergence absolue ; si $|z|>1$, $|z|^{n^2}\\to+\\infty$ : divergence grossière. $R=1$. (Pour $|z|=1$ : le terme vaut de module $1$, divergence grossière aussi.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Rayon de $\\sum\\cos\\!\\left(\\frac{n\\pi}5\\right)z^n$. D'Alembert marche-t-il ?",
+              "reponse": "D'Alembert ne donne rien : $\\frac{\\cos((n+1)\\pi/5)}{\\cos(n\\pi/5)}$ n'a pas de limite (le quotient dépend de $n$ mod $10$).\nDirect : $|a_n|\\le1$ donc $(a_n\\cdot1^n)$ bornée, $R\\ge1$. Mais $a_{10k}=1$ donc pour $|z|>1$, $|a_{10k}z^{10k}|\\to+\\infty$ : non bornée, $R\\le1$. Donc $R=1$.\nLeçon : d'Alembert est suffisant pas nécessaire, $R=1/\\ell$ si $\\ell$ existe, mais $\\ell$ peut ne pas exister."
+            },
+            {
+              "type": "Question",
+              "enonce": "Si $|a_n|^{1/n}\\to\\ell$, que vaut $R$ ? (démonstration à partir de la caractérisation). Donner un exemple où c'est plus pratique que d'Alembert.",
+              "reponse": "$R=\\frac1\\ell$. En effet $|a_nz^n|^{1/n}\\to\\ell|z|$ : si $\\ell|z|<1$, à partir d'un rang $|a_nz^n|\\le q^n$ avec $q<1$ (convergence absolue) ; si $\\ell|z|>1$, à partir d'un rang $|a_nz^n|\\ge1$, divergence grossière. On conclut par la caractérisation avec $\\rho=\\frac1\\ell$.\n(La règle de Cauchy est une forme faible de la formule de Hadamard, hors programme avec $\\limsup$ mais redémontrable ainsi.)\nExemple : $\\sum\\left(\\frac{n+1}{2n+3}\\right)^nz^n$ : $|a_n|^{1/n}=\\frac{n+1}{2n+3}\\to\\frac12$, $R=2$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Produit par un scalaire non nul, somme : quel est le rayon de $\\lambda\\sum a_nz^n$ ? Que dire du rayon de la somme $\\sum(a_n+b_n)z^n$ ? Cas d'égalité, cas de rayons égaux (contre-exemple).",
+              "reponse": "- $\\lambda\\ne0$ : même rayon $R$, somme $\\lambda f$. (Si $\\lambda=0$ le rayon devient $+\\infty$.)\n- Somme : $R\\ge\\min(R_a,R_b)$, et si $R_a\\ne R_b$ alors $R=\\min(R_a,R_b)$ ; sur $D(0,\\min)$ la somme vaut $f_a+f_b$.\n- Si $R_a=R_b$, inégalité possiblement stricte : $a_n=1$, $b_n=-1$ : $R_a=R_b=1$ mais $\\sum(a_n+b_n)z^n=0$, rayon $+\\infty$.\nPreuve du cas $R_a<R_b$ : pour $R_a<|z|<R_b$, $\\sum a_nz^n$ diverge grossièrement et $b_nz^n\\to0$ donc $(a_n+b_n)z^n\\not\\to0$, d'où $R\\le R_a$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Produit de Cauchy de séries entières : énoncé. Donner un exemple où le rayon du produit est strictement plus grand que $\\min(R_a,R_b)$.",
+              "reponse": "Avec $c_n=\\sum_{k=0}^na_kb_{n-k}$ : $R(\\sum c_nz^n)\\ge\\min(R_a,R_b)$ et $\\forall z\\in D(0,\\min(R_a,R_b))$, $\\sum_{n}c_nz^n=f_a(z)f_b(z)$ (produit de séries absolument convergentes).\nContre-exemple d'égalité : $(1-z)\\times\\sum z^n$, i.e. $a=(1,-1,0,\\dots)$ ($R_a=+\\infty$), $b_n=1$ ($R_b=1$) : $c_0=1$, $c_n=1-1=0$ pour $n\\ge1$. Le produit est $1$, rayon $+\\infty>1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Démontrer $e^ze^w=e^{z+w}$ pour $z,w\\in\\mathbb{C}$ avec le produit de Cauchy.",
+              "reponse": "Les séries $\\sum\\frac{z^n}{n!}$ et $\\sum\\frac{w^n}{n!}$ convergent absolument. Leur produit de Cauchy a pour terme :\n$c_n=\\sum_{k=0}^n\\frac{z^k}{k!}\\frac{w^{n-k}}{(n-k)!}=\\frac1{n!}\\sum_{k=0}^n\\binom nkz^kw^{n-k}=\\frac{(z+w)^n}{n!}$.\nDonc $e^ze^w=\\sum\\frac{(z+w)^n}{n!}=e^{z+w}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Rayon de convergence et multiplication par $n^\\alpha$ : énoncé et démonstration. Conséquence pour série dérivée et série primitive.",
+              "reponse": "Pour $\\alpha\\in\\mathbb{R}$, $\\sum n^\\alpha a_nz^n$ a le même rayon que $\\sum a_nz^n$.\nPreuve : soit $r<R$ ; choisir $r<r'<R$ : $|n^\\alpha a_nr^n|=n^\\alpha\\left(\\frac r{r'}\\right)^n\\cdot|a_nr'^n|$, produit d'une suite qui tend vers $0$ et d'une suite bornée, donc bornée : $R'\\ge R$. Réciproquement appliquer ce résultat avec $-\\alpha$ à $\\sum n^\\alpha a_nz^n$ : $R\\ge R'$.\nConséquence : $\\sum na_nz^{n-1}$ (dérivée) et $\\sum\\frac{a_n}{n+1}z^{n+1}$ (primitive) ont même rayon que $\\sum a_nz^n$ (multiplication par $z$ ou $z^{-1}$ ne change pas le rayon, et $n\\mapsto n$, $n\\mapsto\\frac1{n+1}\\sim\\frac1n$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comparaison des rayons : $|a_n|\\le|b_n|$, $a_n=O(b_n)$, $a_n=o(b_n)$, $a_n\\sim b_n$. Énoncer les conclusions et démontrer celle sur $O$. Piège sur les équivalents.",
+              "reponse": "- $|a_n|\\le|b_n|$ (ou $a_n=O(b_n)$, ou $o$) $\\Rightarrow R_a\\ge R_b$.\n- $a_n\\sim b_n\\Rightarrow R_a=R_b$.\nPreuve ($O$) : $|a_n|\\le M|b_n|$ à partir d'un rang. Si $(b_nr^n)$ est bornée alors $(a_nr^n)$ aussi, donc l'ensemble défini pour $b$ est inclus dans celui de $a$ : $R_a\\ge R_b$.\nÉquivalents : $a_n\\sim b_n$ donne $a_n=O(b_n)$ et $b_n=O(a_n)$ d'où $R_a=R_b$. Piège : la réciproque est fausse ($a_n=1$ et $b_n=n$ ont le même rayon $1$ sans être équivalentes)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer le rayon de $\\sum\\ln(n)z^n$, $\\sum\\sin(n)z^n$ et de la série génératrice de Fibonacci $\\sum F_nz^n$ ($F_0=0,F_1=1$, $F_{n+2}=F_{n+1}+F_n$).",
+              "reponse": "- $\\ln n$ : pour $n\\ge3$, $1\\le\\ln n\\le n$. $1=O(\\ln n)$ donne $R\\le R(\\sum z^n)=1$ et $\\ln n=O(n)$ donne $R\\ge R(\\sum nz^n)=1$. D'où $R=1$.\n- $\\sin n$ : $|\\sin n|\\le1$ donne $R\\ge1$ ; $\\sin n\\not\\to0$ (admis, classique) donc divergence grossière en $|z|=1$, $R=1$.\n- Fibonacci : $F_n\\sim\\frac{\\varphi^n}{\\sqrt5}$ avec $\\varphi=\\frac{1+\\sqrt5}2$, donc $R=R(\\sum\\varphi^nz^n)=\\frac1\\varphi=\\frac{\\sqrt5-1}2$. La somme est $\\frac z{1-z-z^2}$ sur $D(0,1/\\varphi)$ (racine de $1-z-z^2$ de plus petit module $=1/\\varphi$, cohérent)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Soit $R$ le rayon de $\\sum a_nz^n$. Rayon de $\\sum a_nz^{2n}$ ? de $\\sum a_n^2z^n$ ? de $\\sum|a_n|z^n$ ? de $\\sum\\overline{a_n}z^n$ ?",
+              "reponse": "- $\\sum a_nz^{2n}$ : $\\sqrt R$. (Converge ssi $z^2\\in D(0,R)$ ; poser $w=z^2$.)\n- $\\sum a_n^2z^n$ : $R^2$ (si $(a_nr^n)$ est bornée alors $(a_n^2r^{2n})$ aussi, et réciproquement).\n- $\\sum|a_n|z^n$ : $R$ (même ensemble de $r$ car $||a_n|r^n|=|a_nr^n|$).\n- $\\sum\\overline{a_n}z^n$ : $R$ (idem, mêmes modules)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Convergence normale de la série entière sur $[-r,r]\\subset\\,]-R,R[$ : démonstration. Pourquoi n'y a-t-il pas en général convergence normale (ni uniforme) sur $]-R,R[$ tout entier ? Que se passe-t-il si $\\sum|a_n|R^n$ converge ?",
+              "reponse": "Preuve : pour $0\\le r<R$, $\\sup_{|x|\\le r}|a_nx^n|=|a_n|r^n$ et $\\sum|a_n|r^n$ converge (convergence absolue en $x=r<R$). CVN sur $[-r,r]$.\nPas sur $]-R,R[$ en général : $\\sum x^n$ sur $]-1,1[$, $\\sup|x^n|=1$ ne tend pas vers $0$, pas même CVU (le reste $\\sum_{k>n}x^k=\\frac{x^{n+1}}{1-x}$ est non borné).\nSi $\\sum|a_n|R^n$ converge : CVN sur $[-R,R]$ (puisque $\\sup=|a_n|R^n$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Continuité de la somme d'une série entière : énoncé (variable réelle et complexe). Exemple d'utilisation du cas $[-R,R]$.",
+              "reponse": "$S$ est continue sur $]-R,R[$ (CVN sur tout segment, termes continus). Si $\\sum|a_n|R^n$ converge, $S$ est continue sur $[-R,R]$. Complexe : continue sur $D(0,R)$, et sur le disque fermé si $\\sum|a_n|R^n$ converge.\nExemple : $S(x)=\\sum\\frac{x^n}{n^2}$ est continue sur $[-1,1]$ car $\\sum\\frac1{n^2}$ converge ; donc $\\lim_{x\\to1^-}S(x)=\\sum\\frac1{n^2}=\\frac{\\pi^2}6$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Dérivation terme à terme des séries entières : énoncé, démonstration, conséquence $\\mathcal C^\\infty$ et formule pour $S^{(p)}$.",
+              "reponse": "$S$ est $\\mathcal C^1$ sur $]-R,R[$ et $S'(x)=\\sum_{n\\ge1}na_nx^{n-1}$.\nPreuve : la série dérivée a même rayon $R$ (multiplication par $n$), donc converge normalement sur tout segment de $]-R,R[$ ; les $x\\mapsto a_nx^n$ sont $\\mathcal C^1$ et $\\sum a_nx^n$ converge simplement : théorème de dérivation des séries de fonctions.\nPar récurrence : $S\\in\\mathcal C^\\infty(]-R,R[)$ et $S^{(p)}(x)=\\sum_{n\\ge p}n(n-1)\\cdots(n-p+1)a_nx^{n-p}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Coefficients d'une série entière en fonction de la somme. Unicité : si $\\sum a_nx^n=\\sum b_nx^n$ au voisinage de $0$, que dire ? Corollaire sur la parité.",
+              "reponse": "$S^{(p)}(0)=p!\\,a_p$, donc $a_p=\\frac{S^{(p)}(0)}{p!}$.\nUnicité : si $\\sum a_nx^n=\\sum b_nx^n$ sur un voisinage de $0$, alors les dérivées en $0$ coïncident et $a_n=b_n$ pour tout $n$. En particulier si $\\sum a_nx^n=0$ sur un voisinage de $0$, tous les $a_n$ sont nuls.\nParité : $S(-x)=\\sum(-1)^na_nx^n$. Si $S$ est paire, par unicité $(-1)^na_n=a_n$, donc $a_n=0$ pour $n$ impair. Impaire : $a_n=0$ pour $n$ pair. (Réciproque vraie : coefficients impairs nuls $\\Rightarrow$ $S$ paire.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Primitivation terme à terme : énoncé. En déduire le DSE de $\\ln(1-x)$ avec rayon.",
+              "reponse": "Sur $]-R,R[$, $\\int_0^xS(t)\\,dt=\\sum_{n\\ge0}\\frac{a_n}{n+1}x^{n+1}$ (série primitive, même rayon).\nPour $|x|<1$ : $\\frac1{1-t}=\\sum t^n$, donc $-\\ln(1-x)=\\int_0^x\\frac{dt}{1-t}=\\sum_{n\\ge0}\\frac{x^{n+1}}{n+1}=\\sum_{n\\ge1}\\frac{x^n}n$. Rayon $1$.\nDe même $\\frac1{1+t^2}=\\sum(-1)^nt^{2n}$ donne $\\arctan x=\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$ sur $]-1,1[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Intégration terme à terme sur un segment $[a,b]\\subset\\,]-R,R[$ : énoncé. Pourquoi est-ce justifié ?",
+              "reponse": "$\\int_a^b\\left(\\sum a_nt^n\\right)dt=\\sum\\int_a^ba_nt^n\\,dt$.\nJustification : convergence normale sur $[a,b]\\subset[-r,r]$ avec $r<R$, donc convergence uniforme, d'où intégration terme à terme sur un segment."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\int_0^1\\frac{\\ln(1-t)}t\\,dt$. Attention : la CVN a-t-elle lieu sur $[0,1]$ ? Comment justifier l'interversion ?",
+              "reponse": "$\\frac{\\ln(1-t)}t=-\\sum_{n\\ge1}\\frac{t^{n-1}}n$ sur $]-1,1[$. L'intervalle $[0,1]$ n'est pas dans $]-1,1[$ et il n'y a pas CVN sur $[0,1[$ : $\\sup\\left|\\frac{t^{n-1}}n\\right|=\\frac1n$, série harmonique divergente.\nMéthode sûre : pour $x\\in[0,1[$, $\\int_0^x\\frac{\\ln(1-t)}tdt=-\\sum_{n\\ge1}\\frac{x^n}{n^2}$. Le membre de droite est continu sur $[-1,1]$ (car $\\sum\\frac1{n^2}<\\infty$, CVN) ; l'intégrale est convergente en $1$ ($\\ln(1-t)$ intégrable). En faisant $x\\to1^-$ : $\\int_0^1\\frac{\\ln(1-t)}tdt=-\\sum\\frac1{n^2}=-\\frac{\\pi^2}6$.\n(Autre justification : théorème d'intégration terme à terme pour séries de fonctions de signe constant.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Série dérivée et série primitive ont le même rayon, mais le même domaine de convergence ? Donner un exemple.",
+              "reponse": "Non. Les rayons sont égaux, mais le comportement sur le cercle peut changer.\nExemple : $\\sum_{n\\ge1}\\frac{x^n}{n^2}$ converge en $x=1$ et $x=-1$. Sa série dérivée $\\sum\\frac{x^{n-1}}n$ diverge en $1$ (harmonique) et converge en $-1$. La série primitive $\\sum\\frac{x^{n+1}}{n^2(n+1)}$ converge encore mieux.\nMoralité : on peut perdre ou gagner la convergence au bord par dérivation / primitivation."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition de « $f$ est développable en série entière (DSE) en $0$ ». Condition nécessaire ? Est-elle suffisante ? Contre-exemple.",
+              "reponse": "$f$ DSE en $0$ s'il existe $\\sum a_nx^n$ de rayon $R>0$ avec $f(x)=\\sum a_nx^n$ sur $]-R,R[$.\nNécessaire : $f$ est $\\mathcal C^\\infty$ au voisinage de $0$ (somme de série entière).\nNon suffisante : $f(x)=e^{-1/x^2}$ ($f(0)=0$) est $\\mathcal C^\\infty$ avec $f^{(n)}(0)=0$ pour tout $n$. Si elle était DSE, par unicité tous les $a_n$ seraient nuls, donc $f=0$ au voisinage de $0$, absurde car $f(x)>0$ pour $x\\ne0$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Fonctions non DSE en $0$ : donner trois exemples avec la raison.",
+              "reponse": "- $x\\mapsto|x|$ : non dérivable en $0$ (pas $\\mathcal C^1$) donc pas $\\mathcal C^\\infty$.\n- $x\\mapsto\\sqrt{x}$ ou $\\ln x$ : non définies / non régulières en $0$.\n- $e^{-1/x^2}$ (prolongée par $0$) : $\\mathcal C^\\infty$ plate en $0$, non nulle ailleurs.\nTest : $f$ DSE $\\Rightarrow$ série de Taylor de rayon $>0$ et convergeant vers $f$ près de $0$ ; échec de l'un ou l'autre point suffit."
+            },
+            {
+              "type": "Question",
+              "enonce": "Série de Taylor d'une fonction DSE : formule et conséquence pratique pour calculer des dérivées en $0$. Calculer $f^{(2k)}(0)$ pour $f(x)=\\frac1{1+x^2}$.",
+              "reponse": "Si $f$ est DSE sur $]-R,R[$ : $f(x)=\\sum\\frac{f^{(n)}(0)}{n!}x^n$.\nPratique : trouver $a_n$ par un DSE usuel, puis $f^{(n)}(0)=n!\\,a_n$.\n$\\frac1{1+x^2}=\\sum(-1)^kx^{2k}$, donc $a_{2k}=(-1)^k$ et $f^{(2k)}(0)=(-1)^k(2k)!$ ; dérivées impaires nulles (fonction paire). De même $\\arctan^{(2n+1)}(0)=(-1)^n(2n)!$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Opérations sur les DSE : somme, produit, dérivée, primitive. Précisions sur l'intervalle de validité.",
+              "reponse": "Si $f,g$ sont DSE sur $]-R,R[$ et $\\lambda\\in\\mathbb{C}$ : $f+g$, $\\lambda f$, $fg$ sont DSE sur $]-R,R[$, avec combinaison linéaire des coefficients, ou produit de Cauchy. Les dérivées et primitives successives de $f$ sont DSE sur $]-R,R[$ avec DSE obtenu terme à terme. Le rayon ne diminue pas (il peut augmenter pour la somme ou le produit)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Donner le DSE de $\\frac1{(1-x)^2}$, de $\\frac1{(1-x)^3}$ et de $\\frac{-\\ln(1-x)}{1-x}$ (coefficients harmoniques).",
+              "reponse": "- $\\frac1{(1-x)^2}=\\left(\\frac1{1-x}\\right)'=\\sum_{n\\ge1}nx^{n-1}=\\sum_{n\\ge0}(n+1)x^n$, $R=1$.\n- $\\frac1{(1-x)^3}=\\frac12\\left(\\frac1{(1-x)^2}\\right)'=\\sum_{n\\ge0}\\frac{(n+1)(n+2)}2x^n$.\n- $\\frac{-\\ln(1-x)}{1-x}$ : produit de Cauchy de $\\sum_{k\\ge1}\\frac{x^k}k$ et $\\sum x^m$ : $c_n=\\sum_{k=1}^n\\frac1k=H_n$. Donc $\\frac{-\\ln(1-x)}{1-x}=\\sum_{n\\ge1}H_nx^n$, $R=1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "DSE par décomposition en éléments simples : $f(x)=\\frac1{x^2-5x+6}$. Rayon ?",
+              "reponse": "$x^2-5x+6=(x-2)(x-3)$, $\\frac1{(x-2)(x-3)}=\\frac1{x-3}-\\frac1{x-2}=\\frac1{2-x}-\\frac1{3-x}$.\n$\\frac1{2-x}=\\frac12\\frac1{1-x/2}=\\sum\\frac{x^n}{2^{n+1}}$ ($|x|<2$), $\\frac1{3-x}=\\sum\\frac{x^n}{3^{n+1}}$ ($|x|<3$).\n$f(x)=\\sum_{n\\ge0}\\left(\\frac1{2^{n+1}}-\\frac1{3^{n+1}}\\right)x^n$, $R=2$ (rayons distincts : $\\min(2,3)$, cohérent avec le pôle en $2$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "DSE de $\\ln(1+x+x^2)$ avec le rayon. Astuce.",
+              "reponse": "$1+x+x^2=\\frac{1-x^3}{1-x}$, donc $\\ln(1+x+x^2)=\\ln(1-x^3)-\\ln(1-x)$ pour $|x|<1$.\n$=-\\sum_{k\\ge1}\\frac{x^{3k}}k+\\sum_{n\\ge1}\\frac{x^n}n=\\sum_{n\\ge1}c_nx^n$ avec $c_n=\\frac1n-\\frac3n\\mathbb 1_{3\\mid n}$, soit $c_n=\\frac1n$ si $3\\nmid n$ et $-\\frac2n$ si $3\\mid n$. Rayon $1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "DSE de $\\cos^2x$ et de $\\sin x\\cos x$ par linéarisation.",
+              "reponse": "$\\cos^2x=\\frac{1+\\cos2x}2=1+\\frac12\\sum_{n\\ge1}\\frac{(-1)^n(2x)^{2n}}{(2n)!}=1+\\sum_{n\\ge1}\\frac{(-1)^n2^{2n-1}}{(2n)!}x^{2n}$ pour tout $x\\in\\mathbb{R}$. (Le terme constant vaut $\\frac{1+1}2=1$.)\n$\\sin x\\cos x=\\frac12\\sin2x=\\sum_{n\\ge0}\\frac{(-1)^n2^{2n}}{(2n+1)!}x^{2n+1}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Formule de Taylor avec reste intégral et inégalité de Taylor-Lagrange : énoncés. Application : montrer que $e^x$ est DSE sur $\\mathbb{R}$ avec cette méthode.",
+              "reponse": "Reste intégral ($f\\in\\mathcal C^{p+1}(I)$, $a\\in I$) : $f(x)=\\sum_{k=0}^p\\frac{(x-a)^k}{k!}f^{(k)}(a)+\\int_a^x\\frac{(x-t)^p}{p!}f^{(p+1)}(t)\\,dt$ (récurrence par IPP).\nTaylor-Lagrange : $\\left|f(x)-\\sum_{k=0}^p\\frac{(x-a)^k}{k!}f^{(k)}(a)\\right|\\le\\frac{|x-a|^{p+1}}{(p+1)!}\\sup_{[a,x]}|f^{(p+1)}|$.\nApplication : pour $f=\\exp$, $a=0$, $x$ fixé : reste $\\le\\frac{|x|^{p+1}}{(p+1)!}e^{|x|}\\to0$ quand $p\\to\\infty$ (croissances comparées). Donc $e^x=\\sum\\frac{x^n}{n!}$ pour tout $x\\in\\mathbb{R}$. Pareil pour $\\sin,\\cos$ (dérivées majorées par $1$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Retrouver les DSE de $\\cos,\\sin,\\operatorname{ch},\\operatorname{sh}$ à partir de l'exponentielle.",
+              "reponse": "$e^{ix}=\\sum\\frac{(ix)^n}{n!}$. Séparer $n$ pair ($i^{2k}=(-1)^k$) et impair ($i^{2k+1}=i(-1)^k$) :\n$\\cos x=\\operatorname{Re}e^{ix}=\\sum\\frac{(-1)^k}{(2k)!}x^{2k}$, $\\sin x=\\operatorname{Im}e^{ix}=\\sum\\frac{(-1)^k}{(2k+1)!}x^{2k+1}$ (rayon $+\\infty$).\n$\\operatorname{ch}x=\\frac{e^x+e^{-x}}2=\\sum\\frac{x^{2k}}{(2k)!}$, $\\operatorname{sh}x=\\frac{e^x-e^{-x}}2=\\sum\\frac{x^{2k+1}}{(2k+1)!}$ (les termes de degré de mauvaise parité s'annulent)."
+            },
+            {
+              "type": "Question",
+              "enonce": "DSE de $(1+x)^\\alpha$ ($\\alpha\\in\\mathbb{R}$) : énoncé, rayon, et démonstration par équation différentielle.",
+              "reponse": "$(1+x)^\\alpha=1+\\sum_{n\\ge1}\\frac{\\alpha(\\alpha-1)\\cdots(\\alpha-n+1)}{n!}x^n$ pour $|x|<1$ ; rayon $1$ si $\\alpha\\notin\\mathbb N$ ($+\\infty$ si $\\alpha\\in\\mathbb N$ : polynôme, binôme de Newton).\nRayon : $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{|\\alpha-n|}{n+1}\\to1$.\nPreuve : $f(x)=(1+x)^\\alpha$ vérifie $(1+x)f'=\\alpha f$, $f(0)=1$. Soit $g=\\sum a_nx^n$, rayon $R=1$, avec $a_{n+1}(n+1)=(\\alpha-n)a_n$ : alors $(1+x)g'-\\alpha g=0$. Les deux fonctions résolvent la même équation linéaire d'ordre 1 avec la même valeur en $0$ sur $]-1,1[$ : égalité par unicité de Cauchy-Lipschitz linéaire."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer le DSE de $\\frac1{\\sqrt{1-x}}$ et de $\\arcsin x$.",
+              "reponse": "$(1-x)^{-1/2}=\\sum\\frac{(-\\frac12)(-\\frac32)\\cdots(-\\frac{2n-1}2)}{n!}(-x)^n=\\sum\\frac{1\\cdot3\\cdots(2n-1)}{2^nn!}x^n=\\sum\\binom{2n}n\\frac{x^n}{4^n}$ (car $1\\cdot3\\cdots(2n-1)=\\frac{(2n)!}{2^nn!}$), $R=1$. Test : $1+\\frac x2+\\frac38x^2+\\dots$ ✓.\nAvec $x\\to t^2$ : $\\frac1{\\sqrt{1-t^2}}=\\sum\\binom{2n}n\\frac{t^{2n}}{4^n}$. Primitive nulle en $0$ :\n$\\arcsin x=\\sum_{n\\ge0}\\binom{2n}n\\frac{x^{2n+1}}{4^n(2n+1)}$, $R=1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer par dérivation que $\\arctan x=\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$ et que $\\frac12\\ln\\frac{1+x}{1-x}=\\sum\\frac{x^{2n+1}}{2n+1}$ ($|x|<1$).",
+              "reponse": "$\\arctan'(x)=\\frac1{1+x^2}=\\sum(-1)^nx^{2n}$ ($|x|<1$). Primitive nulle en $0$ ($\\arctan0=0$) : $\\arctan x=\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$.\n$\\left(\\frac12\\ln\\frac{1+x}{1-x}\\right)'=\\frac12\\left(\\frac1{1+x}+\\frac1{1-x}\\right)=\\frac1{1-x^2}=\\sum x^{2n}$ ; primitive nulle en $0$ : $\\sum\\frac{x^{2n+1}}{2n+1}$. C'est $\\operatorname{argth}x$. Rayon $1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Prolongement par continuité : montrer que $x\\mapsto\\frac{\\sin x}x$ et $x\\mapsto\\frac{e^x-1}x$ se prolongent en des fonctions $\\mathcal C^\\infty$ sur $\\mathbb{R}$.",
+              "reponse": "$\\frac{\\sin x}x=\\sum_{n\\ge0}\\frac{(-1)^n}{(2n+1)!}x^{2n}$ pour $x\\ne0$ ; cette série est de rayon $+\\infty$, sa somme est $\\mathcal C^\\infty$ sur $\\mathbb{R}$ et vaut $1$ en $0$.\n$\\frac{e^x-1}x=\\sum_{n\\ge1}\\frac{x^{n-1}}{n!}=\\sum_{n\\ge0}\\frac{x^n}{(n+1)!}$, somme $\\mathcal C^\\infty$, valeur $1$ en $0$.\nMéthode générale : développer, factoriser la puissance de $x$ par division, la somme obtenue est $\\mathcal C^\\infty$ sur le disque de convergence, y compris en $0$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\sum_{n\\ge0}\\frac{x^n}{(2n)!}$ pour tout $x\\in\\mathbb{R}$ (distinguer le signe).",
+              "reponse": "Rayon $+\\infty$.\n$x\\ge0$ : $x=u^2$, $\\sum\\frac{u^{2n}}{(2n)!}=\\operatorname{ch}u=\\operatorname{ch}\\sqrt x$.\n$x<0$ : $x=-u^2$, $\\sum\\frac{(-1)^nu^{2n}}{(2n)!}=\\cos u=\\cos\\sqrt{-x}$.\nDonc $S(x)=\\operatorname{ch}\\sqrt x$ si $x\\ge0$, $\\cos\\sqrt{-x}$ si $x<0$ ; $S(0)=1$ et $S$ est $\\mathcal C^\\infty$ sur $\\mathbb{R}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\sum_{n\\ge2}\\frac{x^n}{n(n-1)}$ (domaine de validité, valeurs en $\\pm1$).",
+              "reponse": "$R=1$. DES : $\\frac1{n(n-1)}=\\frac1{n-1}-\\frac1n$. Pour $|x|<1$ :\n$\\sum_{n\\ge2}\\frac{x^n}{n-1}=x\\sum_{m\\ge1}\\frac{x^m}m=-x\\ln(1-x)$, $\\sum_{n\\ge2}\\frac{x^n}n=-\\ln(1-x)-x$.\nSomme $=-x\\ln(1-x)+\\ln(1-x)+x=(1-x)\\ln(1-x)+x$.\nAux bords : $\\sum\\frac1{n(n-1)}$ converge absolument donc $S$ est continue sur $[-1,1]$ : $S(1)=\\lim(1-x)\\ln(1-x)+1=1$ ; $S(-1)=2\\ln2-1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\sum_{n\\ge0}nx^n$ et $\\sum_{n\\ge0}n^2x^n$ pour $|x|<1$. En déduire $\\sum\\frac n{2^n}$ et $\\sum\\frac{n^2}{2^n}$.",
+              "reponse": "$\\sum nx^n=x\\sum nx^{n-1}=x\\left(\\frac1{1-x}\\right)'=\\frac x{(1-x)^2}$.\n$\\sum n^2x^n=x\\left(\\sum nx^n\\right)'=x\\cdot\\frac{(1-x)^2+2x(1-x)}{(1-x)^4}=\\frac{x(1+x)}{(1-x)^3}$.\n$x=\\frac12$ : $\\sum\\frac n{2^n}=\\frac{1/2}{1/4}=2$ ; $\\sum\\frac{n^2}{2^n}=\\frac{(1/2)(3/2)}{1/8}=6$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\sum_{n\\ge0}\\frac{(-1)^n}{2n+1}$. Pourquoi ne peut-on pas utiliser directement la continuité sur $[-R,R]$ du cours ? Comment justifier ?",
+              "reponse": "Valeur : $\\frac\\pi4$ ($=\\arctan1$). Obstacle : la série entière $\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$ a pour rayon $1$, mais $\\sum|a_n|R^n=\\sum\\frac1{2n+1}$ diverge, donc le théorème du cours (continuité sur $[-R,R]$ si $\\sum|a_n|R^n$ cv) ne s'applique pas.\nJustification : pour $x\\in[0,1]$ la série $\\sum\\frac{(-1)^nx^{2n+1}}{2n+1}$ vérifie le critère spécial des séries alternées (la suite $\\frac{x^{2n+1}}{2n+1}$ décroît vers $0$), donc son reste est majoré par $\\frac{x^{2n+3}}{2n+3}\\le\\frac1{2n+3}$ : convergence uniforme sur $[0,1]$, d'où continuité en $1$. On en déduit $\\sum\\frac{(-1)^n}{2n+1}=\\lim_{x\\to1^-}\\arctan x=\\frac\\pi4$. (Théorème d'Abel radial : hors programme PSI, admis seulement si l'énoncé le donne.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\sum_{n\\ge1}\\frac{(-1)^{n+1}}n$.",
+              "reponse": "Pour $|x|<1$ : $\\ln(1+x)=\\sum_{n\\ge1}\\frac{(-1)^{n+1}}nx^n$. En $x=1$ : série alternée convergente. Pour passer à la limite : CSSA donne un reste $\\le\\frac{x^{n+1}}{n+1}\\le\\frac1{n+1}$ uniformément sur $[0,1]$, donc continuité de la somme en $1$ ; la somme vaut $\\lim_{x\\to1^-}\\ln(1+x)=\\ln2$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Résolution d'une équation différentielle par série entière : $4xy''+2y'-y=0$. Chercher les solutions DSE.",
+              "reponse": "Soit $y=\\sum a_nx^n$ de rayon $R>0$ solution. Alors $4xy''=\\sum4n(n-1)a_nx^{n-1}$, $2y'=\\sum2na_nx^{n-1}$. Coefficient de $x^n$ ($n\\ge0$) :\n$4(n+1)na_{n+1}+2(n+1)a_{n+1}-a_n=2(n+1)(2n+1)a_{n+1}-a_n=0$, soit $a_{n+1}=\\frac{a_n}{(2n+2)(2n+1)}$, donc $a_n=\\frac{a_0}{(2n)!}$.\nRéciproquement $\\sum\\frac{x^n}{(2n)!}$ est de rayon $+\\infty$ et convient (synthèse). Solution DSE : $y=a_0\\sum\\frac{x^n}{(2n)!}$, soit $a_0\\operatorname{ch}\\sqrt x$ sur $\\mathbb{R}_+$. Méthode : analyse (récurrence sur les $a_n$ par unicité des coefficients), synthèse (rayon via d'Alembert)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si $\\sum a_nz^n$ a pour rayon $R$, alors elle converge en tout point du cercle $|z|=R$. » Même question : « elle diverge en tout point du cercle ».",
+              "reponse": "Faux dans les deux cas. $\\sum\\frac{z^n}{n^2}$ ($R=1$) converge en tout point du cercle ; $\\sum z^n$ diverge partout sur le cercle ; $\\sum\\frac{z^n}n$ converge en $-1$ et diverge en $1$. Sur le cercle d'incertitude, tout est possible."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si $a_n\\sim b_n$ alors $R_a=R_b$ » ; « Si $R_a=R_b$ alors $a_n\\sim b_n$ » ; « Si $R_a=R_b$ alors $R(\\sum(a_n+b_n)z^n)=R_a$ ».",
+              "reponse": "1) Vrai ($O$ dans les deux sens).\n2) Faux : $a_n=1$, $b_n=n$ ont le même rayon $1$, non équivalentes.\n3) Faux : $b_n=-a_n$ donne la série nulle, rayon $+\\infty$ (en général $R\\ge\\min$, égalité assurée si $R_a\\ne R_b$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « $\\sum a_nx^n$ converge uniformément sur $]-R,R[$. » ; « La somme est de classe $\\mathcal C^\\infty$ sur $[-R,R]$ si elle y est définie. » Contre-exemples.",
+              "reponse": "1) Faux : $\\sum x^n$ sur $]-1,1[$ ne converge pas uniformément (reste $\\frac{x^{n+1}}{1-x}$ non borné). On a seulement CVN sur tout segment de $]-R,R[$.\n2) Faux : $\\sum\\frac{x^n}{n^2}$ est continue sur $[-1,1]$ mais sa dérivée $\\sum\\frac{x^{n-1}}n=-\\frac{\\ln(1-x)}x$ explose en $1$ : la somme n'est pas dérivable en $1$ (dérivée tend vers $+\\infty$). La régularité $\\mathcal C^\\infty$ n'est garantie que sur l'intérieur $]-R,R[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Toute fonction $\\mathcal C^\\infty$ en $0$ est DSE. » ; « Si $f$ est paire et DSE alors son DSE ne contient que des puissances paires » ; « Si le DSE ne contient que des puissances paires alors $f$ est paire ».",
+              "reponse": "1) Faux : $e^{-1/x^2}$ ($f(0)=0$) a toutes ses dérivées nulles en $0$ mais n'est pas nulle.\n2) Vrai : unicité des coefficients, $a_n=(-1)^na_n$ pour tout $n$, donc $a_n=0$ si $n$ impair.\n3) Vrai : $f(-x)=\\sum a_{2k}x^{2k}=f(x)$ sur $]-R,R[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si $\\left|\\frac{a_{n+1}}{a_n}\\right|$ n'a pas de limite, la série entière n'a pas de rayon calculable par d'Alembert. » ; « Si $\\left|\\frac{a_{n+1}}{a_n}\\right|\\to\\ell$ alors $R=1/\\ell$. »",
+              "reponse": "1) Vrai pour la règle de d'Alembert version « quotient des coefficients », mais le rayon existe toujours : on le calcule à $z$ fixé (version classique), par encadrement ($O$, $\\sim$), ou par la définition du sup (exemple $\\sum\\cos\\!\\left(\\frac{n\\pi}5\\right)z^n$, $R=1$).\n2) Vrai (avec $\\frac1{+\\infty}=0$ et $\\frac10=+\\infty$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Tableau de synthèse : donner les DSE de $e^x,\\sin,\\cos,\\operatorname{sh},\\operatorname{ch},\\frac1{1-x},\\frac1{1+x},-\\ln(1-x),\\ln(1+x),\\arctan,\\frac12\\ln\\frac{1+x}{1-x}$ avec rayons. Astuce mnémotechnique de parenté.",
+              "reponse": "$e^x=\\sum\\frac{x^n}{n!}$ ($\\infty$) ; $\\sin=\\sum\\frac{(-1)^nx^{2n+1}}{(2n+1)!}$ ($\\infty$) ; $\\cos=\\sum\\frac{(-1)^nx^{2n}}{(2n)!}$ ($\\infty$) ; $\\operatorname{sh}=\\sum\\frac{x^{2n+1}}{(2n+1)!}$, $\\operatorname{ch}=\\sum\\frac{x^{2n}}{(2n)!}$ ($\\infty$).\n$\\frac1{1-x}=\\sum x^n$, $\\frac1{1+x}=\\sum(-1)^nx^n$, $-\\ln(1-x)=\\sum_{n\\ge1}\\frac{x^n}n$, $\\ln(1+x)=\\sum_{n\\ge1}\\frac{(-1)^{n+1}}nx^n$, $\\arctan=\\sum\\frac{(-1)^nx^{2n+1}}{2n+1}$, $\\frac12\\ln\\frac{1+x}{1-x}=\\sum\\frac{x^{2n+1}}{2n+1}$ (tous $R=1$).\nParenté : remplacer $x\\to ix$ passe de ch/sh à cos/sin (signe $(-1)^n$), $x\\to-x$ passe de $\\frac1{1-x}$ à $\\frac1{1+x}$, intégrer $\\frac1{1\\mp x}$ donne $\\ln$, intégrer $\\frac1{1\\pm x^2}$ donne $\\arctan$ / $\\operatorname{argth}$."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_series_entieres.json",
+              "label": "series_entieres",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Définition d'une série entière de la variable complexe, et de son domaine de convergence. Que sait-on de la structure de l'ensemble des séries entières ?",
+                  "reponse": "Série entière : série de fonctions $\\sum a_n z^n$ avec $(a_n)\\in\\mathbb{C}^{\\mathbb N}$ et $z\\in\\mathbb{C}$.\nDomaine de convergence : $\\{z\\in\\mathbb{C}\\mid \\sum a_nz^n \\text{ converge}\\}$ (contient toujours $0$).\nStructure : $\\mathbb{C}$-espace vectoriel pour $\\sum a_nz^n+\\sum b_nz^n=\\sum(a_n+b_n)z^n$ et $\\lambda\\sum a_nz^n=\\sum\\lambda a_nz^n$ (et le produit de Cauchy en fait une algèbre)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Énoncer le lemme d'Abel et le démontrer.",
+                  "reponse": "Énoncé : soit $r_0\\ge0$ tel que $(a_nr_0^n)_n$ soit bornée. Alors pour tout $z$ avec $|z|<r_0$, $\\sum a_nz^n$ converge absolument.\nPreuve : soit $M$ avec $|a_n|r_0^n\\le M$. Pour $|z|<r_0$ : $|a_nz^n|=|a_n|r_0^n\\left(\\frac{|z|}{r_0}\\right)^n\\le M q^n$ avec $q=\\frac{|z|}{r_0}<1$. Série géométrique convergente, donc convergence absolue par comparaison."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition du rayon de convergence $R$ de $\\sum a_nz^n$. Pourquoi est-ce bien défini (valeurs possibles, ensemble considéré) ?",
+                  "reponse": "$R=\\sup\\{r\\ge0\\mid (a_nr^n)_n \\text{ bornée}\\}\\in[0,+\\infty]$.\nL'ensemble est non vide ($r=0$ : $a_n0^n$ est bornée) et c'est un intervalle contenant $0$ : si $r'\\le r$ et $(a_nr^n)$ bornée alors $|a_nr'^n|\\le|a_nr^n|$, donc bornée. Le sup existe dans $[0,+\\infty]$ (valeur $+\\infty$ si l'ensemble n'est pas majoré)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Théorème fondamental : que dit-on de la convergence de $\\sum a_nz^n$ selon la position de $|z|$ par rapport à $R$ ? Démontrer.",
+                  "reponse": "- $|z|<R$ : convergence absolue.\n- $|z|>R$ : divergence grossière.\n- $|z|=R$ : on ne peut rien dire a priori (cercle d'incertitude).\nPreuve : si $|z|<R$, par définition du sup il existe $r_0\\in\\,]|z|,R]$ avec $(a_nr_0^n)$ bornée (sinon $|z|$ majorerait l'ensemble), puis lemme d'Abel. Si $|z|>R$, $(a_n|z|^n)$ n'est pas bornée (sinon $|z|\\le R$), donc ne tend pas vers $0$ : divergence grossière."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Cercle d'incertitude : donner trois séries entières de rayon $1$ qui se comportent de façon très différente sur le cercle $|z|=1$.",
+                  "reponse": "- $\\sum z^n$ : diverge grossièrement en tout point du cercle.\n- $\\sum \\frac{z^n}{n^2}$ : converge absolument en tout point du cercle.\n- $\\sum_{n\\ge1}\\frac{z^n}{n}$ : diverge en $z=1$ (harmonique), converge en $z=-1$ (CSSA).\nLe rayon seul ne détermine donc rien sur le cercle."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Si $\\sum a_nz_0^n$ converge, que peut-on dire de $R$ ? Et si elle diverge ? Et si elle converge sans converger absolument ?",
+                  "reponse": "- Convergence en $z_0$ : $a_nz_0^n\\to0$, donc bornée, donc $|z_0|\\le R$ (lemme d'Abel).\n- Divergence en $z_0$ : $|z_0|\\ge R$ (sinon convergence absolue).\n- Convergence semi-convergente en $z_0$ : $R=|z_0|$. En effet $R\\ge|z_0|$, et si $R>|z_0|$ on aurait convergence absolue en $z_0$, contradiction.\nExemple : $\\sum\\frac{(-1)^n}{n}$ converge sans converger absolument $\\Rightarrow$ $R(\\sum\\frac{x^n}{n})=1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Propositions de caractérisation : si $\\sum a_nz^n$ converge absolument pour $|z|<\\rho$ et diverge grossièrement pour $|z|>\\rho$, que vaut $R$ ? Même question avec « $a_nz^n\\to0$ pour $|z|<\\rho$ » et « $(a_nz^n)$ non bornée / diverge pour $|z|>\\rho$ ». Pourquoi ces variantes sont-elles utiles ?",
+                  "reponse": "Dans les deux cas $R=\\rho$.\nPreuve : pour $|z|<\\rho$, $(a_nz^n)$ est bornée donc $R\\ge|z|$, d'où $R\\ge\\rho$ ; pour $|z|>\\rho$, la suite ne tend pas vers $0$, donc n'est pas bornée (ou diverge), donc $R\\le|z|$, d'où $R\\le\\rho$.\nUtiles pour les séries lacunaires ou quand d'Alembert direct ne s'applique pas : on fixe $z$ et on étudie $|a_nz^n|$ directement."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Règle de d'Alembert pour les séries entières : énoncé et démonstration. Pourquoi ne s'applique-t-elle pas aux séries lacunaires ?",
+                  "reponse": "Si $\\left|\\frac{a_{n+1}}{a_n}\\right|\\to\\ell\\in[0,+\\infty]$ alors $R=\\frac1\\ell$ (avec $\\frac10=+\\infty$, $\\frac1{+\\infty}=0$).\nPreuve : $\\left|\\frac{a_{n+1}z^{n+1}}{a_nz^n}\\right|\\to\\ell|z|$. Si $\\ell|z|<1$ la série $\\sum|a_nz^n|$ converge (d'Alembert numérique), si $\\ell|z|>1$ divergence grossière. On conclut avec la caractérisation $\\rho=\\frac1\\ell$.\nLacunaire : certains $a_n$ sont nuls, le quotient n'est pas défini ou n'a pas de limite. Remède : appliquer d'Alembert à la suite des termes $u_n(z)=a_nz^n$ à $z$ fixé (version classique)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer le rayon de $\\sum \\frac{z^n}{n^2}$, de $\\sum\\frac{(-1)^n(n!)^2}{(2n+1)!}z^n$ et de $\\sum n!\\,z^n$, $\\sum\\frac{z^n}{n!}$.",
+                  "reponse": "- $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{n^2}{(n+1)^2}\\to1$ : $R=1$.\n- $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{(n+1)^2}{(2n+3)(2n+2)}\\to\\frac14$ : $R=4$.\n- $\\left|\\frac{a_{n+1}}{a_n}\\right|=n+1\\to+\\infty$ : $R=0$ (converge seulement en $0$).\n- $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac1{n+1}\\to0$ : $R=+\\infty$ (exponentielle)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Rayon de $\\sum \\frac{z^{3n+1}}{2^n}$ et de $\\sum z^{n^2}$ (séries lacunaires).",
+                  "reponse": "1) Terme $u_n=\\frac{z^{3n+1}}{2^n}$ : $\\left|\\frac{u_{n+1}}{u_n}\\right|=\\frac{|z|^3}2$. Si $|z|<2^{1/3}$ converge, si $|z|>2^{1/3}$ diverge : $R=2^{1/3}$.\n2) $\\sum z^{n^2}$ : si $|z|<1$, $|z|^{n^2}\\le|z|^n$ donc convergence absolue ; si $|z|>1$, $|z|^{n^2}\\to+\\infty$ : divergence grossière. $R=1$. (Pour $|z|=1$ : le terme vaut de module $1$, divergence grossière aussi.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Rayon de $\\sum\\cos\\!\\left(\\frac{n\\pi}5\\right)z^n$. D'Alembert marche-t-il ?",
+                  "reponse": "D'Alembert ne donne rien : $\\frac{\\cos((n+1)\\pi/5)}{\\cos(n\\pi/5)}$ n'a pas de limite (le quotient dépend de $n$ mod $10$).\nDirect : $|a_n|\\le1$ donc $(a_n\\cdot1^n)$ bornée, $R\\ge1$. Mais $a_{10k}=1$ donc pour $|z|>1$, $|a_{10k}z^{10k}|\\to+\\infty$ : non bornée, $R\\le1$. Donc $R=1$.\nLeçon : d'Alembert est suffisant pas nécessaire, $R=1/\\ell$ si $\\ell$ existe, mais $\\ell$ peut ne pas exister."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Si $|a_n|^{1/n}\\to\\ell$, que vaut $R$ ? (démonstration à partir de la caractérisation). Donner un exemple où c'est plus pratique que d'Alembert.",
+                  "reponse": "$R=\\frac1\\ell$. En effet $|a_nz^n|^{1/n}\\to\\ell|z|$ : si $\\ell|z|<1$, à partir d'un rang $|a_nz^n|\\le q^n$ avec $q<1$ (convergence absolue) ; si $\\ell|z|>1$, à partir d'un rang $|a_nz^n|\\ge1$, divergence grossière. On conclut par la caractérisation avec $\\rho=\\frac1\\ell$.\n(La règle de Cauchy est une forme faible de la formule de Hadamard, hors programme avec $\\limsup$ mais redémontrable ainsi.)\nExemple : $\\sum\\left(\\frac{n+1}{2n+3}\\right)^nz^n$ : $|a_n|^{1/n}=\\frac{n+1}{2n+3}\\to\\frac12$, $R=2$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Produit par un scalaire non nul, somme : quel est le rayon de $\\lambda\\sum a_nz^n$ ? Que dire du rayon de la somme $\\sum(a_n+b_n)z^n$ ? Cas d'égalité, cas de rayons égaux (contre-exemple).",
+                  "reponse": "- $\\lambda\\ne0$ : même rayon $R$, somme $\\lambda f$. (Si $\\lambda=0$ le rayon devient $+\\infty$.)\n- Somme : $R\\ge\\min(R_a,R_b)$, et si $R_a\\ne R_b$ alors $R=\\min(R_a,R_b)$ ; sur $D(0,\\min)$ la somme vaut $f_a+f_b$.\n- Si $R_a=R_b$, inégalité possiblement stricte : $a_n=1$, $b_n=-1$ : $R_a=R_b=1$ mais $\\sum(a_n+b_n)z^n=0$, rayon $+\\infty$.\nPreuve du cas $R_a<R_b$ : pour $R_a<|z|<R_b$, $\\sum a_nz^n$ diverge grossièrement et $b_nz^n\\to0$ donc $(a_n+b_n)z^n\\not\\to0$, d'où $R\\le R_a$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Produit de Cauchy de séries entières : énoncé. Donner un exemple où le rayon du produit est strictement plus grand que $\\min(R_a,R_b)$.",
+                  "reponse": "Avec $c_n=\\sum_{k=0}^na_kb_{n-k}$ : $R(\\sum c_nz^n)\\ge\\min(R_a,R_b)$ et $\\forall z\\in D(0,\\min(R_a,R_b))$, $\\sum_{n}c_nz^n=f_a(z)f_b(z)$ (produit de séries absolument convergentes).\nContre-exemple d'égalité : $(1-z)\\times\\sum z^n$, i.e. $a=(1,-1,0,\\dots)$ ($R_a=+\\infty$), $b_n=1$ ($R_b=1$) : $c_0=1$, $c_n=1-1=0$ pour $n\\ge1$. Le produit est $1$, rayon $+\\infty>1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Démontrer $e^ze^w=e^{z+w}$ pour $z,w\\in\\mathbb{C}$ avec le produit de Cauchy.",
+                  "reponse": "Les séries $\\sum\\frac{z^n}{n!}$ et $\\sum\\frac{w^n}{n!}$ convergent absolument. Leur produit de Cauchy a pour terme :\n$c_n=\\sum_{k=0}^n\\frac{z^k}{k!}\\frac{w^{n-k}}{(n-k)!}=\\frac1{n!}\\sum_{k=0}^n\\binom nkz^kw^{n-k}=\\frac{(z+w)^n}{n!}$.\nDonc $e^ze^w=\\sum\\frac{(z+w)^n}{n!}=e^{z+w}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Rayon de convergence et multiplication par $n^\\alpha$ : énoncé et démonstration. Conséquence pour série dérivée et série primitive.",
+                  "reponse": "Pour $\\alpha\\in\\mathbb{R}$, $\\sum n^\\alpha a_nz^n$ a le même rayon que $\\sum a_nz^n$.\nPreuve : soit $r<R$ ; choisir $r<r'<R$ : $|n^\\alpha a_nr^n|=n^\\alpha\\left(\\frac r{r'}\\right)^n\\cdot|a_nr'^n|$, produit d'une suite qui tend vers $0$ et d'une suite bornée, donc bornée : $R'\\ge R$. Réciproquement appliquer ce résultat avec $-\\alpha$ à $\\sum n^\\alpha a_nz^n$ : $R\\ge R'$.\nConséquence : $\\sum na_nz^{n-1}$ (dérivée) et $\\sum\\frac{a_n}{n+1}z^{n+1}$ (primitive) ont même rayon que $\\sum a_nz^n$ (multiplication par $z$ ou $z^{-1}$ ne change pas le rayon, et $n\\mapsto n$, $n\\mapsto\\frac1{n+1}\\sim\\frac1n$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comparaison des rayons : $|a_n|\\le|b_n|$, $a_n=O(b_n)$, $a_n=o(b_n)$, $a_n\\sim b_n$. Énoncer les conclusions et démontrer celle sur $O$. Piège sur les équivalents.",
+                  "reponse": "- $|a_n|\\le|b_n|$ (ou $a_n=O(b_n)$, ou $o$) $\\Rightarrow R_a\\ge R_b$.\n- $a_n\\sim b_n\\Rightarrow R_a=R_b$.\nPreuve ($O$) : $|a_n|\\le M|b_n|$ à partir d'un rang. Si $(b_nr^n)$ est bornée alors $(a_nr^n)$ aussi, donc l'ensemble défini pour $b$ est inclus dans celui de $a$ : $R_a\\ge R_b$.\nÉquivalents : $a_n\\sim b_n$ donne $a_n=O(b_n)$ et $b_n=O(a_n)$ d'où $R_a=R_b$. Piège : la réciproque est fausse ($a_n=1$ et $b_n=n$ ont le même rayon $1$ sans être équivalentes)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer le rayon de $\\sum\\ln(n)z^n$, $\\sum\\sin(n)z^n$ et de la série génératrice de Fibonacci $\\sum F_nz^n$ ($F_0=0,F_1=1$, $F_{n+2}=F_{n+1}+F_n$).",
+                  "reponse": "- $\\ln n$ : pour $n\\ge3$, $1\\le\\ln n\\le n$. $1=O(\\ln n)$ donne $R\\le R(\\sum z^n)=1$ et $\\ln n=O(n)$ donne $R\\ge R(\\sum nz^n)=1$. D'où $R=1$.\n- $\\sin n$ : $|\\sin n|\\le1$ donne $R\\ge1$ ; $\\sin n\\not\\to0$ (admis, classique) donc divergence grossière en $|z|=1$, $R=1$.\n- Fibonacci : $F_n\\sim\\frac{\\varphi^n}{\\sqrt5}$ avec $\\varphi=\\frac{1+\\sqrt5}2$, donc $R=R(\\sum\\varphi^nz^n)=\\frac1\\varphi=\\frac{\\sqrt5-1}2$. La somme est $\\frac z{1-z-z^2}$ sur $D(0,1/\\varphi)$ (racine de $1-z-z^2$ de plus petit module $=1/\\varphi$, cohérent)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Soit $R$ le rayon de $\\sum a_nz^n$. Rayon de $\\sum a_nz^{2n}$ ? de $\\sum a_n^2z^n$ ? de $\\sum|a_n|z^n$ ? de $\\sum\\overline{a_n}z^n$ ?",
+                  "reponse": "- $\\sum a_nz^{2n}$ : $\\sqrt R$. (Converge ssi $z^2\\in D(0,R)$ ; poser $w=z^2$.)\n- $\\sum a_n^2z^n$ : $R^2$ (si $(a_nr^n)$ est bornée alors $(a_n^2r^{2n})$ aussi, et réciproquement).\n- $\\sum|a_n|z^n$ : $R$ (même ensemble de $r$ car $||a_n|r^n|=|a_nr^n|$).\n- $\\sum\\overline{a_n}z^n$ : $R$ (idem, mêmes modules)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Convergence normale de la série entière sur $[-r,r]\\subset\\,]-R,R[$ : démonstration. Pourquoi n'y a-t-il pas en général convergence normale (ni uniforme) sur $]-R,R[$ tout entier ? Que se passe-t-il si $\\sum|a_n|R^n$ converge ?",
+                  "reponse": "Preuve : pour $0\\le r<R$, $\\sup_{|x|\\le r}|a_nx^n|=|a_n|r^n$ et $\\sum|a_n|r^n$ converge (convergence absolue en $x=r<R$). CVN sur $[-r,r]$.\nPas sur $]-R,R[$ en général : $\\sum x^n$ sur $]-1,1[$, $\\sup|x^n|=1$ ne tend pas vers $0$, pas même CVU (le reste $\\sum_{k>n}x^k=\\frac{x^{n+1}}{1-x}$ est non borné).\nSi $\\sum|a_n|R^n$ converge : CVN sur $[-R,R]$ (puisque $\\sup=|a_n|R^n$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Continuité de la somme d'une série entière : énoncé (variable réelle et complexe). Exemple d'utilisation du cas $[-R,R]$.",
+                  "reponse": "$S$ est continue sur $]-R,R[$ (CVN sur tout segment, termes continus). Si $\\sum|a_n|R^n$ converge, $S$ est continue sur $[-R,R]$. Complexe : continue sur $D(0,R)$, et sur le disque fermé si $\\sum|a_n|R^n$ converge.\nExemple : $S(x)=\\sum\\frac{x^n}{n^2}$ est continue sur $[-1,1]$ car $\\sum\\frac1{n^2}$ converge ; donc $\\lim_{x\\to1^-}S(x)=\\sum\\frac1{n^2}=\\frac{\\pi^2}6$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Dérivation terme à terme des séries entières : énoncé, démonstration, conséquence $\\mathcal C^\\infty$ et formule pour $S^{(p)}$.",
+                  "reponse": "$S$ est $\\mathcal C^1$ sur $]-R,R[$ et $S'(x)=\\sum_{n\\ge1}na_nx^{n-1}$.\nPreuve : la série dérivée a même rayon $R$ (multiplication par $n$), donc converge normalement sur tout segment de $]-R,R[$ ; les $x\\mapsto a_nx^n$ sont $\\mathcal C^1$ et $\\sum a_nx^n$ converge simplement : théorème de dérivation des séries de fonctions.\nPar récurrence : $S\\in\\mathcal C^\\infty(]-R,R[)$ et $S^{(p)}(x)=\\sum_{n\\ge p}n(n-1)\\cdots(n-p+1)a_nx^{n-p}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Coefficients d'une série entière en fonction de la somme. Unicité : si $\\sum a_nx^n=\\sum b_nx^n$ au voisinage de $0$, que dire ? Corollaire sur la parité.",
+                  "reponse": "$S^{(p)}(0)=p!\\,a_p$, donc $a_p=\\frac{S^{(p)}(0)}{p!}$.\nUnicité : si $\\sum a_nx^n=\\sum b_nx^n$ sur un voisinage de $0$, alors les dérivées en $0$ coïncident et $a_n=b_n$ pour tout $n$. En particulier si $\\sum a_nx^n=0$ sur un voisinage de $0$, tous les $a_n$ sont nuls.\nParité : $S(-x)=\\sum(-1)^na_nx^n$. Si $S$ est paire, par unicité $(-1)^na_n=a_n$, donc $a_n=0$ pour $n$ impair. Impaire : $a_n=0$ pour $n$ pair. (Réciproque vraie : coefficients impairs nuls $\\Rightarrow$ $S$ paire.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Primitivation terme à terme : énoncé. En déduire le DSE de $\\ln(1-x)$ avec rayon.",
+                  "reponse": "Sur $]-R,R[$, $\\int_0^xS(t)\\,dt=\\sum_{n\\ge0}\\frac{a_n}{n+1}x^{n+1}$ (série primitive, même rayon).\nPour $|x|<1$ : $\\frac1{1-t}=\\sum t^n$, donc $-\\ln(1-x)=\\int_0^x\\frac{dt}{1-t}=\\sum_{n\\ge0}\\frac{x^{n+1}}{n+1}=\\sum_{n\\ge1}\\frac{x^n}n$. Rayon $1$.\nDe même $\\frac1{1+t^2}=\\sum(-1)^nt^{2n}$ donne $\\arctan x=\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$ sur $]-1,1[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Intégration terme à terme sur un segment $[a,b]\\subset\\,]-R,R[$ : énoncé. Pourquoi est-ce justifié ?",
+                  "reponse": "$\\int_a^b\\left(\\sum a_nt^n\\right)dt=\\sum\\int_a^ba_nt^n\\,dt$.\nJustification : convergence normale sur $[a,b]\\subset[-r,r]$ avec $r<R$, donc convergence uniforme, d'où intégration terme à terme sur un segment."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\int_0^1\\frac{\\ln(1-t)}t\\,dt$. Attention : la CVN a-t-elle lieu sur $[0,1]$ ? Comment justifier l'interversion ?",
+                  "reponse": "$\\frac{\\ln(1-t)}t=-\\sum_{n\\ge1}\\frac{t^{n-1}}n$ sur $]-1,1[$. L'intervalle $[0,1]$ n'est pas dans $]-1,1[$ et il n'y a pas CVN sur $[0,1[$ : $\\sup\\left|\\frac{t^{n-1}}n\\right|=\\frac1n$, série harmonique divergente.\nMéthode sûre : pour $x\\in[0,1[$, $\\int_0^x\\frac{\\ln(1-t)}tdt=-\\sum_{n\\ge1}\\frac{x^n}{n^2}$. Le membre de droite est continu sur $[-1,1]$ (car $\\sum\\frac1{n^2}<\\infty$, CVN) ; l'intégrale est convergente en $1$ ($\\ln(1-t)$ intégrable). En faisant $x\\to1^-$ : $\\int_0^1\\frac{\\ln(1-t)}tdt=-\\sum\\frac1{n^2}=-\\frac{\\pi^2}6$.\n(Autre justification : théorème d'intégration terme à terme pour séries de fonctions de signe constant.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Série dérivée et série primitive ont le même rayon, mais le même domaine de convergence ? Donner un exemple.",
+                  "reponse": "Non. Les rayons sont égaux, mais le comportement sur le cercle peut changer.\nExemple : $\\sum_{n\\ge1}\\frac{x^n}{n^2}$ converge en $x=1$ et $x=-1$. Sa série dérivée $\\sum\\frac{x^{n-1}}n$ diverge en $1$ (harmonique) et converge en $-1$. La série primitive $\\sum\\frac{x^{n+1}}{n^2(n+1)}$ converge encore mieux.\nMoralité : on peut perdre ou gagner la convergence au bord par dérivation / primitivation."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition de « $f$ est développable en série entière (DSE) en $0$ ». Condition nécessaire ? Est-elle suffisante ? Contre-exemple.",
+                  "reponse": "$f$ DSE en $0$ s'il existe $\\sum a_nx^n$ de rayon $R>0$ avec $f(x)=\\sum a_nx^n$ sur $]-R,R[$.\nNécessaire : $f$ est $\\mathcal C^\\infty$ au voisinage de $0$ (somme de série entière).\nNon suffisante : $f(x)=e^{-1/x^2}$ ($f(0)=0$) est $\\mathcal C^\\infty$ avec $f^{(n)}(0)=0$ pour tout $n$. Si elle était DSE, par unicité tous les $a_n$ seraient nuls, donc $f=0$ au voisinage de $0$, absurde car $f(x)>0$ pour $x\\ne0$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Fonctions non DSE en $0$ : donner trois exemples avec la raison.",
+                  "reponse": "- $x\\mapsto|x|$ : non dérivable en $0$ (pas $\\mathcal C^1$) donc pas $\\mathcal C^\\infty$.\n- $x\\mapsto\\sqrt{x}$ ou $\\ln x$ : non définies / non régulières en $0$.\n- $e^{-1/x^2}$ (prolongée par $0$) : $\\mathcal C^\\infty$ plate en $0$, non nulle ailleurs.\nTest : $f$ DSE $\\Rightarrow$ série de Taylor de rayon $>0$ et convergeant vers $f$ près de $0$ ; échec de l'un ou l'autre point suffit."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Série de Taylor d'une fonction DSE : formule et conséquence pratique pour calculer des dérivées en $0$. Calculer $f^{(2k)}(0)$ pour $f(x)=\\frac1{1+x^2}$.",
+                  "reponse": "Si $f$ est DSE sur $]-R,R[$ : $f(x)=\\sum\\frac{f^{(n)}(0)}{n!}x^n$.\nPratique : trouver $a_n$ par un DSE usuel, puis $f^{(n)}(0)=n!\\,a_n$.\n$\\frac1{1+x^2}=\\sum(-1)^kx^{2k}$, donc $a_{2k}=(-1)^k$ et $f^{(2k)}(0)=(-1)^k(2k)!$ ; dérivées impaires nulles (fonction paire). De même $\\arctan^{(2n+1)}(0)=(-1)^n(2n)!$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Opérations sur les DSE : somme, produit, dérivée, primitive. Précisions sur l'intervalle de validité.",
+                  "reponse": "Si $f,g$ sont DSE sur $]-R,R[$ et $\\lambda\\in\\mathbb{C}$ : $f+g$, $\\lambda f$, $fg$ sont DSE sur $]-R,R[$, avec combinaison linéaire des coefficients, ou produit de Cauchy. Les dérivées et primitives successives de $f$ sont DSE sur $]-R,R[$ avec DSE obtenu terme à terme. Le rayon ne diminue pas (il peut augmenter pour la somme ou le produit)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Donner le DSE de $\\frac1{(1-x)^2}$, de $\\frac1{(1-x)^3}$ et de $\\frac{-\\ln(1-x)}{1-x}$ (coefficients harmoniques).",
+                  "reponse": "- $\\frac1{(1-x)^2}=\\left(\\frac1{1-x}\\right)'=\\sum_{n\\ge1}nx^{n-1}=\\sum_{n\\ge0}(n+1)x^n$, $R=1$.\n- $\\frac1{(1-x)^3}=\\frac12\\left(\\frac1{(1-x)^2}\\right)'=\\sum_{n\\ge0}\\frac{(n+1)(n+2)}2x^n$.\n- $\\frac{-\\ln(1-x)}{1-x}$ : produit de Cauchy de $\\sum_{k\\ge1}\\frac{x^k}k$ et $\\sum x^m$ : $c_n=\\sum_{k=1}^n\\frac1k=H_n$. Donc $\\frac{-\\ln(1-x)}{1-x}=\\sum_{n\\ge1}H_nx^n$, $R=1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "DSE par décomposition en éléments simples : $f(x)=\\frac1{x^2-5x+6}$. Rayon ?",
+                  "reponse": "$x^2-5x+6=(x-2)(x-3)$, $\\frac1{(x-2)(x-3)}=\\frac1{x-3}-\\frac1{x-2}=\\frac1{2-x}-\\frac1{3-x}$.\n$\\frac1{2-x}=\\frac12\\frac1{1-x/2}=\\sum\\frac{x^n}{2^{n+1}}$ ($|x|<2$), $\\frac1{3-x}=\\sum\\frac{x^n}{3^{n+1}}$ ($|x|<3$).\n$f(x)=\\sum_{n\\ge0}\\left(\\frac1{2^{n+1}}-\\frac1{3^{n+1}}\\right)x^n$, $R=2$ (rayons distincts : $\\min(2,3)$, cohérent avec le pôle en $2$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "DSE de $\\ln(1+x+x^2)$ avec le rayon. Astuce.",
+                  "reponse": "$1+x+x^2=\\frac{1-x^3}{1-x}$, donc $\\ln(1+x+x^2)=\\ln(1-x^3)-\\ln(1-x)$ pour $|x|<1$.\n$=-\\sum_{k\\ge1}\\frac{x^{3k}}k+\\sum_{n\\ge1}\\frac{x^n}n=\\sum_{n\\ge1}c_nx^n$ avec $c_n=\\frac1n-\\frac3n\\mathbb 1_{3\\mid n}$, soit $c_n=\\frac1n$ si $3\\nmid n$ et $-\\frac2n$ si $3\\mid n$. Rayon $1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "DSE de $\\cos^2x$ et de $\\sin x\\cos x$ par linéarisation.",
+                  "reponse": "$\\cos^2x=\\frac{1+\\cos2x}2=1+\\frac12\\sum_{n\\ge1}\\frac{(-1)^n(2x)^{2n}}{(2n)!}=1+\\sum_{n\\ge1}\\frac{(-1)^n2^{2n-1}}{(2n)!}x^{2n}$ pour tout $x\\in\\mathbb{R}$. (Le terme constant vaut $\\frac{1+1}2=1$.)\n$\\sin x\\cos x=\\frac12\\sin2x=\\sum_{n\\ge0}\\frac{(-1)^n2^{2n}}{(2n+1)!}x^{2n+1}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Formule de Taylor avec reste intégral et inégalité de Taylor-Lagrange : énoncés. Application : montrer que $e^x$ est DSE sur $\\mathbb{R}$ avec cette méthode.",
+                  "reponse": "Reste intégral ($f\\in\\mathcal C^{p+1}(I)$, $a\\in I$) : $f(x)=\\sum_{k=0}^p\\frac{(x-a)^k}{k!}f^{(k)}(a)+\\int_a^x\\frac{(x-t)^p}{p!}f^{(p+1)}(t)\\,dt$ (récurrence par IPP).\nTaylor-Lagrange : $\\left|f(x)-\\sum_{k=0}^p\\frac{(x-a)^k}{k!}f^{(k)}(a)\\right|\\le\\frac{|x-a|^{p+1}}{(p+1)!}\\sup_{[a,x]}|f^{(p+1)}|$.\nApplication : pour $f=\\exp$, $a=0$, $x$ fixé : reste $\\le\\frac{|x|^{p+1}}{(p+1)!}e^{|x|}\\to0$ quand $p\\to\\infty$ (croissances comparées). Donc $e^x=\\sum\\frac{x^n}{n!}$ pour tout $x\\in\\mathbb{R}$. Pareil pour $\\sin,\\cos$ (dérivées majorées par $1$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Retrouver les DSE de $\\cos,\\sin,\\operatorname{ch},\\operatorname{sh}$ à partir de l'exponentielle.",
+                  "reponse": "$e^{ix}=\\sum\\frac{(ix)^n}{n!}$. Séparer $n$ pair ($i^{2k}=(-1)^k$) et impair ($i^{2k+1}=i(-1)^k$) :\n$\\cos x=\\operatorname{Re}e^{ix}=\\sum\\frac{(-1)^k}{(2k)!}x^{2k}$, $\\sin x=\\operatorname{Im}e^{ix}=\\sum\\frac{(-1)^k}{(2k+1)!}x^{2k+1}$ (rayon $+\\infty$).\n$\\operatorname{ch}x=\\frac{e^x+e^{-x}}2=\\sum\\frac{x^{2k}}{(2k)!}$, $\\operatorname{sh}x=\\frac{e^x-e^{-x}}2=\\sum\\frac{x^{2k+1}}{(2k+1)!}$ (les termes de degré de mauvaise parité s'annulent)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "DSE de $(1+x)^\\alpha$ ($\\alpha\\in\\mathbb{R}$) : énoncé, rayon, et démonstration par équation différentielle.",
+                  "reponse": "$(1+x)^\\alpha=1+\\sum_{n\\ge1}\\frac{\\alpha(\\alpha-1)\\cdots(\\alpha-n+1)}{n!}x^n$ pour $|x|<1$ ; rayon $1$ si $\\alpha\\notin\\mathbb N$ ($+\\infty$ si $\\alpha\\in\\mathbb N$ : polynôme, binôme de Newton).\nRayon : $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{|\\alpha-n|}{n+1}\\to1$.\nPreuve : $f(x)=(1+x)^\\alpha$ vérifie $(1+x)f'=\\alpha f$, $f(0)=1$. Soit $g=\\sum a_nx^n$, rayon $R=1$, avec $a_{n+1}(n+1)=(\\alpha-n)a_n$ : alors $(1+x)g'-\\alpha g=0$. Les deux fonctions résolvent la même équation linéaire d'ordre 1 avec la même valeur en $0$ sur $]-1,1[$ : égalité par unicité de Cauchy-Lipschitz linéaire."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer le DSE de $\\frac1{\\sqrt{1-x}}$ et de $\\arcsin x$.",
+                  "reponse": "$(1-x)^{-1/2}=\\sum\\frac{(-\\frac12)(-\\frac32)\\cdots(-\\frac{2n-1}2)}{n!}(-x)^n=\\sum\\frac{1\\cdot3\\cdots(2n-1)}{2^nn!}x^n=\\sum\\binom{2n}n\\frac{x^n}{4^n}$ (car $1\\cdot3\\cdots(2n-1)=\\frac{(2n)!}{2^nn!}$), $R=1$. Test : $1+\\frac x2+\\frac38x^2+\\dots$ ✓.\nAvec $x\\to t^2$ : $\\frac1{\\sqrt{1-t^2}}=\\sum\\binom{2n}n\\frac{t^{2n}}{4^n}$. Primitive nulle en $0$ :\n$\\arcsin x=\\sum_{n\\ge0}\\binom{2n}n\\frac{x^{2n+1}}{4^n(2n+1)}$, $R=1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer par dérivation que $\\arctan x=\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$ et que $\\frac12\\ln\\frac{1+x}{1-x}=\\sum\\frac{x^{2n+1}}{2n+1}$ ($|x|<1$).",
+                  "reponse": "$\\arctan'(x)=\\frac1{1+x^2}=\\sum(-1)^nx^{2n}$ ($|x|<1$). Primitive nulle en $0$ ($\\arctan0=0$) : $\\arctan x=\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$.\n$\\left(\\frac12\\ln\\frac{1+x}{1-x}\\right)'=\\frac12\\left(\\frac1{1+x}+\\frac1{1-x}\\right)=\\frac1{1-x^2}=\\sum x^{2n}$ ; primitive nulle en $0$ : $\\sum\\frac{x^{2n+1}}{2n+1}$. C'est $\\operatorname{argth}x$. Rayon $1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Prolongement par continuité : montrer que $x\\mapsto\\frac{\\sin x}x$ et $x\\mapsto\\frac{e^x-1}x$ se prolongent en des fonctions $\\mathcal C^\\infty$ sur $\\mathbb{R}$.",
+                  "reponse": "$\\frac{\\sin x}x=\\sum_{n\\ge0}\\frac{(-1)^n}{(2n+1)!}x^{2n}$ pour $x\\ne0$ ; cette série est de rayon $+\\infty$, sa somme est $\\mathcal C^\\infty$ sur $\\mathbb{R}$ et vaut $1$ en $0$.\n$\\frac{e^x-1}x=\\sum_{n\\ge1}\\frac{x^{n-1}}{n!}=\\sum_{n\\ge0}\\frac{x^n}{(n+1)!}$, somme $\\mathcal C^\\infty$, valeur $1$ en $0$.\nMéthode générale : développer, factoriser la puissance de $x$ par division, la somme obtenue est $\\mathcal C^\\infty$ sur le disque de convergence, y compris en $0$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\sum_{n\\ge0}\\frac{x^n}{(2n)!}$ pour tout $x\\in\\mathbb{R}$ (distinguer le signe).",
+                  "reponse": "Rayon $+\\infty$.\n$x\\ge0$ : $x=u^2$, $\\sum\\frac{u^{2n}}{(2n)!}=\\operatorname{ch}u=\\operatorname{ch}\\sqrt x$.\n$x<0$ : $x=-u^2$, $\\sum\\frac{(-1)^nu^{2n}}{(2n)!}=\\cos u=\\cos\\sqrt{-x}$.\nDonc $S(x)=\\operatorname{ch}\\sqrt x$ si $x\\ge0$, $\\cos\\sqrt{-x}$ si $x<0$ ; $S(0)=1$ et $S$ est $\\mathcal C^\\infty$ sur $\\mathbb{R}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\sum_{n\\ge2}\\frac{x^n}{n(n-1)}$ (domaine de validité, valeurs en $\\pm1$).",
+                  "reponse": "$R=1$. DES : $\\frac1{n(n-1)}=\\frac1{n-1}-\\frac1n$. Pour $|x|<1$ :\n$\\sum_{n\\ge2}\\frac{x^n}{n-1}=x\\sum_{m\\ge1}\\frac{x^m}m=-x\\ln(1-x)$, $\\sum_{n\\ge2}\\frac{x^n}n=-\\ln(1-x)-x$.\nSomme $=-x\\ln(1-x)+\\ln(1-x)+x=(1-x)\\ln(1-x)+x$.\nAux bords : $\\sum\\frac1{n(n-1)}$ converge absolument donc $S$ est continue sur $[-1,1]$ : $S(1)=\\lim(1-x)\\ln(1-x)+1=1$ ; $S(-1)=2\\ln2-1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\sum_{n\\ge0}nx^n$ et $\\sum_{n\\ge0}n^2x^n$ pour $|x|<1$. En déduire $\\sum\\frac n{2^n}$ et $\\sum\\frac{n^2}{2^n}$.",
+                  "reponse": "$\\sum nx^n=x\\sum nx^{n-1}=x\\left(\\frac1{1-x}\\right)'=\\frac x{(1-x)^2}$.\n$\\sum n^2x^n=x\\left(\\sum nx^n\\right)'=x\\cdot\\frac{(1-x)^2+2x(1-x)}{(1-x)^4}=\\frac{x(1+x)}{(1-x)^3}$.\n$x=\\frac12$ : $\\sum\\frac n{2^n}=\\frac{1/2}{1/4}=2$ ; $\\sum\\frac{n^2}{2^n}=\\frac{(1/2)(3/2)}{1/8}=6$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\sum_{n\\ge0}\\frac{(-1)^n}{2n+1}$. Pourquoi ne peut-on pas utiliser directement la continuité sur $[-R,R]$ du cours ? Comment justifier ?",
+                  "reponse": "Valeur : $\\frac\\pi4$ ($=\\arctan1$). Obstacle : la série entière $\\sum\\frac{(-1)^n}{2n+1}x^{2n+1}$ a pour rayon $1$, mais $\\sum|a_n|R^n=\\sum\\frac1{2n+1}$ diverge, donc le théorème du cours (continuité sur $[-R,R]$ si $\\sum|a_n|R^n$ cv) ne s'applique pas.\nJustification : pour $x\\in[0,1]$ la série $\\sum\\frac{(-1)^nx^{2n+1}}{2n+1}$ vérifie le critère spécial des séries alternées (la suite $\\frac{x^{2n+1}}{2n+1}$ décroît vers $0$), donc son reste est majoré par $\\frac{x^{2n+3}}{2n+3}\\le\\frac1{2n+3}$ : convergence uniforme sur $[0,1]$, d'où continuité en $1$. On en déduit $\\sum\\frac{(-1)^n}{2n+1}=\\lim_{x\\to1^-}\\arctan x=\\frac\\pi4$. (Théorème d'Abel radial : hors programme PSI, admis seulement si l'énoncé le donne.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\sum_{n\\ge1}\\frac{(-1)^{n+1}}n$.",
+                  "reponse": "Pour $|x|<1$ : $\\ln(1+x)=\\sum_{n\\ge1}\\frac{(-1)^{n+1}}nx^n$. En $x=1$ : série alternée convergente. Pour passer à la limite : CSSA donne un reste $\\le\\frac{x^{n+1}}{n+1}\\le\\frac1{n+1}$ uniformément sur $[0,1]$, donc continuité de la somme en $1$ ; la somme vaut $\\lim_{x\\to1^-}\\ln(1+x)=\\ln2$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Résolution d'une équation différentielle par série entière : $4xy''+2y'-y=0$. Chercher les solutions DSE.",
+                  "reponse": "Soit $y=\\sum a_nx^n$ de rayon $R>0$ solution. Alors $4xy''=\\sum4n(n-1)a_nx^{n-1}$, $2y'=\\sum2na_nx^{n-1}$. Coefficient de $x^n$ ($n\\ge0$) :\n$4(n+1)na_{n+1}+2(n+1)a_{n+1}-a_n=2(n+1)(2n+1)a_{n+1}-a_n=0$, soit $a_{n+1}=\\frac{a_n}{(2n+2)(2n+1)}$, donc $a_n=\\frac{a_0}{(2n)!}$.\nRéciproquement $\\sum\\frac{x^n}{(2n)!}$ est de rayon $+\\infty$ et convient (synthèse). Solution DSE : $y=a_0\\sum\\frac{x^n}{(2n)!}$, soit $a_0\\operatorname{ch}\\sqrt x$ sur $\\mathbb{R}_+$. Méthode : analyse (récurrence sur les $a_n$ par unicité des coefficients), synthèse (rayon via d'Alembert)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si $\\sum a_nz^n$ a pour rayon $R$, alors elle converge en tout point du cercle $|z|=R$. » Même question : « elle diverge en tout point du cercle ».",
+                  "reponse": "Faux dans les deux cas. $\\sum\\frac{z^n}{n^2}$ ($R=1$) converge en tout point du cercle ; $\\sum z^n$ diverge partout sur le cercle ; $\\sum\\frac{z^n}n$ converge en $-1$ et diverge en $1$. Sur le cercle d'incertitude, tout est possible."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si $a_n\\sim b_n$ alors $R_a=R_b$ » ; « Si $R_a=R_b$ alors $a_n\\sim b_n$ » ; « Si $R_a=R_b$ alors $R(\\sum(a_n+b_n)z^n)=R_a$ ».",
+                  "reponse": "1) Vrai ($O$ dans les deux sens).\n2) Faux : $a_n=1$, $b_n=n$ ont le même rayon $1$, non équivalentes.\n3) Faux : $b_n=-a_n$ donne la série nulle, rayon $+\\infty$ (en général $R\\ge\\min$, égalité assurée si $R_a\\ne R_b$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « $\\sum a_nx^n$ converge uniformément sur $]-R,R[$. » ; « La somme est de classe $\\mathcal C^\\infty$ sur $[-R,R]$ si elle y est définie. » Contre-exemples.",
+                  "reponse": "1) Faux : $\\sum x^n$ sur $]-1,1[$ ne converge pas uniformément (reste $\\frac{x^{n+1}}{1-x}$ non borné). On a seulement CVN sur tout segment de $]-R,R[$.\n2) Faux : $\\sum\\frac{x^n}{n^2}$ est continue sur $[-1,1]$ mais sa dérivée $\\sum\\frac{x^{n-1}}n=-\\frac{\\ln(1-x)}x$ explose en $1$ : la somme n'est pas dérivable en $1$ (dérivée tend vers $+\\infty$). La régularité $\\mathcal C^\\infty$ n'est garantie que sur l'intérieur $]-R,R[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Toute fonction $\\mathcal C^\\infty$ en $0$ est DSE. » ; « Si $f$ est paire et DSE alors son DSE ne contient que des puissances paires » ; « Si le DSE ne contient que des puissances paires alors $f$ est paire ».",
+                  "reponse": "1) Faux : $e^{-1/x^2}$ ($f(0)=0$) a toutes ses dérivées nulles en $0$ mais n'est pas nulle.\n2) Vrai : unicité des coefficients, $a_n=(-1)^na_n$ pour tout $n$, donc $a_n=0$ si $n$ impair.\n3) Vrai : $f(-x)=\\sum a_{2k}x^{2k}=f(x)$ sur $]-R,R[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si $\\left|\\frac{a_{n+1}}{a_n}\\right|$ n'a pas de limite, la série entière n'a pas de rayon calculable par d'Alembert. » ; « Si $\\left|\\frac{a_{n+1}}{a_n}\\right|\\to\\ell$ alors $R=1/\\ell$. »",
+                  "reponse": "1) Vrai pour la règle de d'Alembert version « quotient des coefficients », mais le rayon existe toujours : on le calcule à $z$ fixé (version classique), par encadrement ($O$, $\\sim$), ou par la définition du sup (exemple $\\sum\\cos\\!\\left(\\frac{n\\pi}5\\right)z^n$, $R=1$).\n2) Vrai (avec $\\frac1{+\\infty}=0$ et $\\frac10=+\\infty$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Tableau de synthèse : donner les DSE de $e^x,\\sin,\\cos,\\operatorname{sh},\\operatorname{ch},\\frac1{1-x},\\frac1{1+x},-\\ln(1-x),\\ln(1+x),\\arctan,\\frac12\\ln\\frac{1+x}{1-x}$ avec rayons. Astuce mnémotechnique de parenté.",
+                  "reponse": "$e^x=\\sum\\frac{x^n}{n!}$ ($\\infty$) ; $\\sin=\\sum\\frac{(-1)^nx^{2n+1}}{(2n+1)!}$ ($\\infty$) ; $\\cos=\\sum\\frac{(-1)^nx^{2n}}{(2n)!}$ ($\\infty$) ; $\\operatorname{sh}=\\sum\\frac{x^{2n+1}}{(2n+1)!}$, $\\operatorname{ch}=\\sum\\frac{x^{2n}}{(2n)!}$ ($\\infty$).\n$\\frac1{1-x}=\\sum x^n$, $\\frac1{1+x}=\\sum(-1)^nx^n$, $-\\ln(1-x)=\\sum_{n\\ge1}\\frac{x^n}n$, $\\ln(1+x)=\\sum_{n\\ge1}\\frac{(-1)^{n+1}}nx^n$, $\\arctan=\\sum\\frac{(-1)^nx^{2n+1}}{2n+1}$, $\\frac12\\ln\\frac{1+x}{1-x}=\\sum\\frac{x^{2n+1}}{2n+1}$ (tous $R=1$).\nParenté : remplacer $x\\to ix$ passe de ch/sh à cos/sin (signe $(-1)^n$), $x\\to-x$ passe de $\\frac1{1-x}$ à $\\frac1{1+x}$, intégrer $\\frac1{1\\mp x}$ donne $\\ln$, intégrer $\\frac1{1\\pm x^2}$ donne $\\arctan$ / $\\operatorname{argth}$."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
+          "isAvantDernier": true,
+          "hue": 336.1153846153845,
+          "color": "hsl(336.1,100%,56%)"
+        },
+        {
           "name": "Suites de fonctions",
           "path": "Mathématiques/Suites de fonctions",
           "description": "",
@@ -4989,8 +5579,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 336.1153846153845,
-              "color": "hsl(336.1,100%,56%)"
+              "hue": 61.11538461538453,
+              "color": "hsl(61.1,100%,50%)"
             },
             {
               "name": "TD",
@@ -5008,8 +5598,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 28.115384615384528,
-              "color": "hsl(28.1,100%,56%)"
+              "hue": 113.11538461538453,
+              "color": "hsl(113.1,100%,56%)"
             }
           ],
           "files": [],
@@ -5475,8 +6065,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 336.1153846153845,
-          "color": "hsl(336.1,100%,56%)"
+          "hue": 61.11538461538453,
+          "color": "hsl(61.1,100%,50%)"
         }
       ],
       "files": [],
@@ -6023,8 +6613,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 47.11538461538453,
-              "color": "hsl(47.1,100%,50%)"
+              "hue": 37.97252747252742,
+              "color": "hsl(38.0,100%,56%)"
             },
             {
               "name": "TD",
@@ -6036,8 +6626,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 99.11538461538453,
-              "color": "hsl(99.1,100%,56%)"
+              "hue": 89.97252747252742,
+              "color": "hsl(90.0,100%,50%)"
             }
           ],
           "files": [],
@@ -6453,8 +7043,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 47.11538461538453,
-          "color": "hsl(47.1,100%,50%)"
+          "hue": 37.97252747252742,
+          "color": "hsl(38.0,100%,56%)"
         },
         {
           "name": "Câble coaxial",
@@ -6477,8 +7067,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 87.11538461538453,
-              "color": "hsl(87.1,100%,50%)"
+              "hue": 62.54395604395597,
+              "color": "hsl(62.5,100%,50%)"
             },
             {
               "name": "TD",
@@ -6496,8 +7086,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 139.11538461538453,
-              "color": "hsl(139.1,100%,56%)"
+              "hue": 114.54395604395597,
+              "color": "hsl(114.5,100%,56%)"
             }
           ],
           "files": [],
@@ -6863,8 +7453,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 87.11538461538453,
-          "color": "hsl(87.1,100%,50%)"
+          "hue": 62.54395604395597,
+          "color": "hsl(62.5,100%,50%)"
         },
         {
           "name": "Conduction",
@@ -6887,8 +7477,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 143.5153846153845,
-              "color": "hsl(143.5,100%,56%)"
+              "hue": 93.97252747252736,
+              "color": "hsl(94.0,100%,56%)"
             },
             {
               "name": "TD",
@@ -6906,8 +7496,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 195.5153846153845,
-              "color": "hsl(195.5,100%,60%)"
+              "hue": 145.97252747252736,
+              "color": "hsl(146.0,100%,56%)"
             }
           ],
           "files": [],
@@ -7273,8 +7863,41 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 143.5153846153845,
-          "color": "hsl(143.5,100%,56%)"
+          "hue": 93.97252747252736,
+          "color": "hsl(94.0,100%,56%)"
+        },
+        {
+          "name": "Contacteur",
+          "path": "Physique/Contacteur",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Physique/Contacteur/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "24_Contacteur_electro_magnetique.pdf",
+                  "path": "Physique/Contacteur/Cours/24_Contacteur_electro_magnetique.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 37.97252747252742,
+              "color": "hsl(38.0,100%,56%)"
+            }
+          ],
+          "files": [],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": true,
+          "hue": 37.97252747252742,
+          "color": "hsl(38.0,100%,56%)"
         },
         {
           "name": "Electrostatique",
@@ -7297,8 +7920,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 47.11538461538453,
-              "color": "hsl(47.1,100%,50%)"
+              "hue": 62.54395604395597,
+              "color": "hsl(62.5,100%,50%)"
             },
             {
               "name": "TD",
@@ -7316,8 +7939,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 99.11538461538453,
-              "color": "hsl(99.1,100%,56%)"
+              "hue": 114.54395604395597,
+              "color": "hsl(114.5,100%,56%)"
             }
           ],
           "files": [],
@@ -7743,8 +8366,106 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 47.11538461538453,
-          "color": "hsl(47.1,100%,50%)"
+          "hue": 62.54395604395597,
+          "color": "hsl(62.5,100%,50%)"
+        },
+        {
+          "name": "Ferromagnétisme",
+          "path": "Physique/Ferromagnétisme",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Physique/Ferromagnétisme/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "21_Ferromagnetisme.pdf",
+                  "path": "Physique/Ferromagn%C3%A9tisme/Cours/21_Ferromagnetisme.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 93.97252747252736,
+              "color": "hsl(94.0,100%,56%)"
+            },
+            {
+              "name": "TD",
+              "path": "Physique/Ferromagnétisme/TD",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "TD17_Ferromagnetisme.pdf",
+                  "path": "Physique/Ferromagn%C3%A9tisme/TD/TD17_Ferromagnetisme.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 145.97252747252736,
+              "color": "hsl(146.0,100%,56%)"
+            }
+          ],
+          "files": [],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": true,
+          "hue": 93.97252747252736,
+          "color": "hsl(94.0,100%,56%)"
+        },
+        {
+          "name": "Machine synchrone",
+          "path": "Physique/Machine synchrone",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Physique/Machine synchrone/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "25_Machine_Synchrone.pdf",
+                  "path": "Physique/Machine%20synchrone/Cours/25_Machine_Synchrone.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 134.25824175824164,
+              "color": "hsl(134.3,100%,56%)"
+            },
+            {
+              "name": "TD",
+              "path": "Physique/Machine synchrone/TD",
+              "description": "",
+              "children": [],
+              "files": [],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 186.25824175824164,
+              "color": "hsl(186.3,100%,60%)"
+            }
+          ],
+          "files": [],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": true,
+          "hue": 134.25824175824164,
+          "color": "hsl(134.3,100%,56%)"
         },
         {
           "name": "Magnétostatique",
@@ -7767,8 +8488,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 87.11538461538453,
-              "color": "hsl(87.1,100%,50%)"
+              "hue": 62.54395604395597,
+              "color": "hsl(62.5,100%,50%)"
             },
             {
               "name": "TD",
@@ -7780,8 +8501,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 139.11538461538453,
-              "color": "hsl(139.1,100%,56%)"
+              "hue": 114.54395604395597,
+              "color": "hsl(114.5,100%,56%)"
             }
           ],
           "files": [],
@@ -8097,8 +8818,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 87.11538461538453,
-          "color": "hsl(87.1,100%,50%)"
+          "hue": 62.54395604395597,
+          "color": "hsl(62.5,100%,50%)"
         },
         {
           "name": "Maxwell",
@@ -8121,8 +8842,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 143.5153846153845,
-              "color": "hsl(143.5,100%,56%)"
+              "hue": 93.97252747252736,
+              "color": "hsl(94.0,100%,56%)"
             }
           ],
           "files": [],
@@ -8348,8 +9069,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 143.5153846153845,
-          "color": "hsl(143.5,100%,56%)"
+          "hue": 93.97252747252736,
+          "color": "hsl(94.0,100%,56%)"
         },
         {
           "name": "Mécanique",
@@ -8372,8 +9093,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 214.71538461538455,
-              "color": "hsl(214.7,100%,60%)"
+              "hue": 134.25824175824164,
+              "color": "hsl(134.3,100%,56%)"
             },
             {
               "name": "TD",
@@ -8391,8 +9112,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 266.71538461538455,
-              "color": "hsl(266.7,100%,60%)"
+              "hue": 186.25824175824164,
+              "color": "hsl(186.3,100%,60%)"
             }
           ],
           "files": [],
@@ -8400,8 +9121,8 @@
           "questionSets": [],
           "hasQuestions": false,
           "isAvantDernier": true,
-          "hue": 214.71538461538455,
-          "color": "hsl(214.7,100%,60%)"
+          "hue": 134.25824175824164,
+          "color": "hsl(134.3,100%,56%)"
         },
         {
           "name": "Numérique",
@@ -8424,8 +9145,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 87.11538461538453,
-              "color": "hsl(87.1,100%,50%)"
+              "hue": 182.8296703296703,
+              "color": "hsl(182.8,100%,60%)"
             }
           ],
           "files": [],
@@ -8433,8 +9154,8 @@
           "questionSets": [],
           "hasQuestions": false,
           "isAvantDernier": true,
-          "hue": 87.11538461538453,
-          "color": "hsl(87.1,100%,50%)"
+          "hue": 182.8296703296703,
+          "color": "hsl(182.8,100%,60%)"
         },
         {
           "name": "Ondes",
@@ -8462,8 +9183,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 143.5153846153845,
-              "color": "hsl(143.5,100%,56%)"
+              "hue": 93.97252747252736,
+              "color": "hsl(94.0,100%,56%)"
             },
             {
               "name": "TD",
@@ -8481,8 +9202,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 195.5153846153845,
-              "color": "hsl(195.5,100%,60%)"
+              "hue": 145.97252747252736,
+              "color": "hsl(146.0,100%,56%)"
             }
           ],
           "files": [],
@@ -8918,8 +9639,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 143.5153846153845,
-          "color": "hsl(143.5,100%,56%)"
+          "hue": 93.97252747252736,
+          "color": "hsl(94.0,100%,56%)"
         },
         {
           "name": "Oscillateur QS",
@@ -8942,8 +9663,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 214.71538461538455,
-              "color": "hsl(214.7,100%,60%)"
+              "hue": 134.25824175824164,
+              "color": "hsl(134.3,100%,56%)"
             },
             {
               "name": "TD",
@@ -8961,8 +9682,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 266.71538461538455,
-              "color": "hsl(266.7,100%,60%)"
+              "hue": 186.25824175824164,
+              "color": "hsl(186.3,100%,60%)"
             }
           ],
           "files": [],
@@ -8970,8 +9691,60 @@
           "questionSets": [],
           "hasQuestions": false,
           "isAvantDernier": true,
-          "hue": 214.71538461538455,
-          "color": "hsl(214.7,100%,60%)"
+          "hue": 134.25824175824164,
+          "color": "hsl(134.3,100%,56%)"
+        },
+        {
+          "name": "Puissance",
+          "path": "Physique/Puissance",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Physique/Puissance/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "22_Puissance_en_regime_sinusoidal.pdf",
+                  "path": "Physique/Puissance/Cours/22_Puissance_en_regime_sinusoidal.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 182.8296703296703,
+              "color": "hsl(182.8,100%,60%)"
+            },
+            {
+              "name": "TD",
+              "path": "Physique/Puissance/TD",
+              "description": "",
+              "children": [],
+              "files": [],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 234.8296703296703,
+              "color": "hsl(234.8,100%,60%)"
+            }
+          ],
+          "files": [
+            {
+              "name": "TD18_Puissance_en_regime_sinusoidal.pdf",
+              "path": "Physique/Puissance/TD18_Puissance_en_regime_sinusoidal.pdf",
+              "corrige": false
+            }
+          ],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": true,
+          "hue": 182.8296703296703,
+          "color": "hsl(182.8,100%,60%)"
         },
         {
           "name": "révisions",
@@ -9009,8 +9782,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 281.1153846153845,
-              "color": "hsl(281.1,100%,56%)"
+              "hue": 234.8296703296702,
+              "color": "hsl(234.8,100%,60%)"
             },
             {
               "name": "TD",
@@ -9033,8 +9806,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 333.1153846153845,
-              "color": "hsl(333.1,100%,56%)"
+              "hue": 286.8296703296702,
+              "color": "hsl(286.8,100%,56%)"
             }
           ],
           "files": [],
@@ -9802,8 +10575,60 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 281.1153846153845,
-          "color": "hsl(281.1,100%,56%)"
+          "hue": 234.8296703296702,
+          "color": "hsl(234.8,100%,60%)"
+        },
+        {
+          "name": "Transformateur",
+          "path": "Physique/Transformateur",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Physique/Transformateur/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "23_Transformateur.pdf",
+                  "path": "Physique/Transformateur/Cours/23_Transformateur.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 134.25824175824164,
+              "color": "hsl(134.3,100%,56%)"
+            },
+            {
+              "name": "TD",
+              "path": "Physique/Transformateur/TD",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "TD19_Transformateur.pdf",
+                  "path": "Physique/Transformateur/TD/TD19_Transformateur.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 186.25824175824164,
+              "color": "hsl(186.3,100%,60%)"
+            }
+          ],
+          "files": [],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": true,
+          "hue": 134.25824175824164,
+          "color": "hsl(134.3,100%,56%)"
         }
       ],
       "files": [],

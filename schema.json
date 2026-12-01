@@ -22,6 +22,10 @@
       "name": "Mémo",
       "children": [
         {
+          "name": "Français",
+          "children": []
+        },
+        {
           "name": "Maths",
           "children": [
             {
@@ -165,6 +169,19 @@
               ]
             },
             {
+              "name": "Séries entières",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "Suites de fonctions",
               "children": [
                 {
@@ -235,7 +252,42 @@
               ]
             },
             {
+              "name": "Contacteur",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "Electrostatique",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Ferromagnétisme",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Machine synchrone",
               "children": [
                 {
                   "name": "Cours",
@@ -318,7 +370,33 @@
               ]
             },
             {
+              "name": "Puissance",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "révisions",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Transformateur",
               "children": [
                 {
                   "name": "Cours",
@@ -518,6 +596,10 @@
       "color": "hsl(119.6,100%,56%)",
       "manifest": "Mémo/manifest.json",
       "subjects": [
+        {
+          "id": "Français",
+          "label": "Français"
+        },
         {
           "id": "Maths",
           "label": "Maths"
