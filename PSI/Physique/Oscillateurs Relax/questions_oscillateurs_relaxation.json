@@ -1,0 +1,132 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Caractéristique statique de l'ALI : gain, saturation, modèle de l'ALI idéal de gain infini. Que vaut $s$ selon le signe de $\\varepsilon$ ?",
+    "reponse": "$\\varepsilon=V_+-V_-$. Zone linéaire de pente $A_0\\approx2\\times10^5$ (intervalle en $\\varepsilon$ très réduit), puis saturation en $\\pm V_{sat}$. Modèle de gain infini : régime linéaire seulement si $\\varepsilon=0$ ; sinon $s=+V_{sat}$ si $\\varepsilon>0$ et $s=-V_{sat}$ si $\\varepsilon<0$. Impédance d'entrée infinie : courants de polarisation nuls."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comparateur simple (ALI sans rétroaction, $E_{ref}$ sur $V_-$, $e$ sur $V_+$) : fonctionnement. A-t-on une fonction de transfert ?",
+    "reponse": "Pas de rétroaction négative : ALI saturé. $e>E_{ref}\\Rightarrow\\varepsilon>0\\Rightarrow s=+V_{sat}$ ; $e<E_{ref}\\Rightarrow s=-V_{sat}$. Montage non linéaire : parler de fonction de transfert n'a pas de sens."
+  },
+  {
+    "type": "Question",
+    "enonce": "Deux inconvénients du comparateur simple. Que résout le comparateur à hystérésis ?",
+    "reponse": "(1) Si $e\\approx E_{ref}$, le bruit provoque des basculements parasites (rebonds). (2) Le slew-rate (quelques V/µs) limite la vitesse de basculement (vrai pour tout montage à ALI). L'hystérésis résout (1) : deux seuils distincts, le bruit ne fait plus rebasculer. Le slew-rate reste."
+  },
+  {
+    "type": "Question",
+    "enonce": "Méthode générale de tracé de la caractéristique d'un comparateur à hystérésis.",
+    "reponse": "1) Supposer $s=+V_{sat}$ ; 2) exprimer $\\varepsilon$ ; 3) trouver l'intervalle de $e$ où $\\varepsilon>0$ (condition pour y rester) ; 4) refaire avec $s=-V_{sat}$ (condition $\\varepsilon<0$) ; 5) tracer le cycle orienté. Le basculement a lieu quand la condition de maintien cesse d'être vérifiée."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comparateur à hystérésis non inverseur ($e$ en série avec $R_1$ vers $V_+$, $R_2$ de la sortie vers $V_+$, $V_-=0$) : établir les seuils et le cycle.",
+    "reponse": "Loi des nœuds en $V_+$ : $\\frac{e-V_+}{R_1}=\\frac{V_+-s}{R_2}$ donc $V_+=\\frac{R_2e+R_1s}{R_1+R_2}$ et $\\varepsilon=V_+$.\n$s=+V_{sat}$ : maintenu si $\\varepsilon>0\\iff e>-\\frac{R_1}{R_2}V_{sat}$. $s=-V_{sat}$ : maintenu si $e<+\\frac{R_1}{R_2}V_{sat}$.\nCycle : depuis $s=+V_{sat}$, on bascule à $-V_{sat}$ quand $e$ passe sous $-\\frac{R_1}{R_2}V_{sat}$ ; depuis $-V_{sat}$, on bascule à $+V_{sat}$ quand $e$ dépasse $+\\frac{R_1}{R_2}V_{sat}$. Largeur du cycle $2\\frac{R_1}{R_2}V_{sat}$. Sens de parcours : non inverseur ($s$ croît avec $e$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comparateur à hystérésis inverseur ($e$ sur $V_-$, $R_1$ de $V_+$ à la masse, $R_2$ de la sortie à $V_+$) : établir seuils et cycle.",
+    "reponse": "$V_+$ par la loi des nœuds : $-\\frac{V_+}{R_1}=\\frac{V_+-s}{R_2}\\Rightarrow V_+=\\frac{R_1}{R_1+R_2}s=\\beta s$ avec $\\beta=\\frac{R_1}{R_1+R_2}$ ; $V_-=e$, $\\varepsilon=\\beta s-e$.\n$s=+V_{sat}$ : maintenu si $\\varepsilon>0\\iff e<\\beta V_{sat}$. $s=-V_{sat}$ : maintenu si $e>-\\beta V_{sat}$.\nSeuils $\\pm\\beta V_{sat}$, largeur $2\\beta V_{sat}$. Cycle parcouru dans l'autre sens (inverseur : $s$ décroît quand $e$ croît)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Effet mémoire : que signifie-t-il que « pour $e\\in[-\\frac{R_1}{R_2}V_{sat},\\frac{R_1}{R_2}V_{sat}]$ la sortie a deux valeurs possibles » ?",
+    "reponse": "Dans cet intervalle la sortie dépend du passé : $s=+V_{sat}$ si on vient de valeurs de $e$ supérieures, $s=-V_{sat}$ si on vient d'inférieures. C'est l'hystérésis (effet mémoire)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Attention aux deux définitions de $\\beta$ : comparer comparateur inverseur et oscillateur de Schmitt.",
+    "reponse": "Comparateur inverseur : $\\beta=\\frac{R_1}{R_1+R_2}$. Dans l'étude de l'oscillateur à trigger de Schmitt (comparateur non inverseur), le polycopié pose $\\beta=\\frac{R_1}{R_2}$ (seuils $\\pm\\frac{R_1}{R_2}V_{sat}$). Toujours redéfinir $\\beta$ avant de l'utiliser."
+  },
+  {
+    "type": "Question",
+    "enonce": "Application : $R_1=10\\ \\mathrm{k\\Omega}$, $R_2=30\\ \\mathrm{k\\Omega}$, $V_{sat}=15$ V. Seuils des deux comparateurs à hystérésis.",
+    "reponse": "Non inverseur : $\\pm\\frac{R_1}{R_2}V_{sat}=\\pm5$ V (largeur $10$ V). Inverseur : $\\beta=\\frac{10}{40}=0{,}25$, seuils $\\pm3{,}75$ V (largeur $7{,}5$ V)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Définition d'un oscillateur de relaxation et structure usuelle en électronique. Signaux obtenus.",
+    "reponse": "Oscillateur réalisant par application puis relâchement brutal périodique d'une contrainte. Structure : bouclage d'un comparateur à hystérésis et d'un intégrateur. Le comparateur délivre un créneau entre $\\pm V_{sat}$ ; l'intégrateur délivre un signal triangulaire."
+  },
+  {
+    "type": "Question",
+    "enonce": "Intégrateur à ALI (R en entrée, C en contre-réaction) : établir $v(t)=-\\frac1\\tau\\int u\\,dt$.",
+    "reponse": "ALI idéal, linéaire, $V_-=V_+=0$. Loi des nœuds en $V_-$ : $\\frac uR=-C\\frac{dv}{dt}$ (courant dans $R$ égal au courant dans $C$, orienté vers la sortie). Soit $\\frac{dv}{dt}=-\\frac u{RC}$, $v=-\\frac1\\tau\\int u\\,dt$ avec $\\tau=RC$. En Laplace : $V(p)=-\\frac1{RC}\\frac{U(p)}p$. La tension $v$ est continue (tension aux bornes de $C$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Expliquer qualitativement les oscillations de l'oscillateur à trigger de Schmitt (séquences de fonctionnement).",
+    "reponse": "Comparateur non inverseur à seuils $\\pm\\beta V_{sat}$ ($\\beta=\\frac{R_1}{R_2}$) bouclé sur un intégrateur. Si $u=+V_{sat}$ : $v=-\\frac{V_{sat}}\\tau t+cste$ décroît ; quand $v<-\\beta V_{sat}$, $u$ bascule à $-V_{sat}$. Alors $v=+\\frac{V_{sat}}\\tau t+cste$ croît ; quand $v>\\beta V_{sat}$, $u$ bascule à $+V_{sat}$. $v$ reste continue : triangle entre $\\pm\\beta V_{sat}$ ; $u$ : créneau $\\pm V_{sat}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi le comparateur à hystérésis inverseur ne convient-il pas directement dans l'oscillateur de Schmitt ? Comment corriger ?",
+    "reponse": "Il faut que $u=+V_{sat}$ (donc $v$ décroissante) fasse basculer vers $-V_{sat}$ quand $v$ descend. Un inverseur bascule vers $-V_{sat}$ quand l'entrée monte au-dessus de $\\beta V_{sat}$ : avec $v$ décroissante il ne bascule jamais (le montage reste bloqué). Corrigé en ajoutant un inverseur de gain $-1$ dans la boucle (ou en utilisant le non inverseur)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Établir la période de l'oscillateur à trigger de Schmitt : $T=4\\beta\\tau=\\frac{4R_1RC}{R_2}$.",
+    "reponse": "À $t=0$, $u$ bascule à $+V_{sat}$, $v(0)=\\beta V_{sat}$ : $v(t)=V_{sat}\\left(\\beta-\\frac t\\tau\\right)$. Basculement quand $v\\left(\\frac T2\\right)=-\\beta V_{sat}$ : $\\beta-\\frac T{2\\tau}=-\\beta$, soit $\\frac T{2\\tau}=2\\beta$. Donc $T=4\\beta\\tau=\\frac{4R_1RC}{R_2}$ (indépendante de $V_{sat}$ : la pente et l'amplitude sont toutes deux proportionnelles à $V_{sat}$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Amplitude, pente et fréquence du triangle de l'oscillateur de Schmitt. Application : $R_1=10$ k$\\Omega$, $R_2=20$ k$\\Omega$, $R=10$ k$\\Omega$, $C=10$ nF, $V_{sat}=15$ V.",
+    "reponse": "Triangle d'amplitude $\\beta V_{sat}$ (crête à crête $2\\beta V_{sat}$), pente $\\pm\\frac{V_{sat}}\\tau$. $\\beta=\\frac12$, $\\tau=RC=10^{-4}$ s, $T=4\\beta\\tau=2\\times10^{-4}$ s, $f=5$ kHz, amplitude $7{,}5$ V, pente $1{,}5\\times10^5$ V/s."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comment régler la fréquence et l'amplitude indépendamment ?",
+    "reponse": "Amplitude du triangle : $\\beta V_{sat}=\\frac{R_1}{R_2}V_{sat}$ (réglée par $R_1/R_2$). Fréquence : $f=\\frac{R_2}{4R_1RC}$ ; à $\\frac{R_1}{R_2}$ fixé (donc amplitude fixée), on règle $f$ par $RC$. Pour changer $f$ sans toucher à l'amplitude : modifier $R$ (ou $C$) seulement."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi la période est-elle indépendante de $V_{sat}$ ? Que se passe-t-il si les tensions de saturation ne sont pas symétriques ($+V_1,-V_2$) ?",
+    "reponse": "Les seuils sont proportionnels à $V_{sat}$ et la pente aussi : le temps pour parcourir l'intervalle ne dépend pas de $V_{sat}$. Asymétrie : seuils $-\\frac{R_1}{R_2}V_1$ et $+\\frac{R_1}{R_2}V_2$ ; durée à $+V_1$ : $t_1=\\frac{R_1}{R_2}\\tau\\frac{V_1+V_2}{V_1}$, à $-V_2$ : $t_2=\\frac{R_1}{R_2}\\tau\\frac{V_1+V_2}{V_2}$ : le signal n'est plus symétrique, rapport cyclique $\\frac{t_1}T=\\frac{V_2}{V_1+V_2}\\ne\\frac12$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Rôle du slew-rate dans un oscillateur de relaxation. Effet sur la fréquence maximale.",
+    "reponse": "Le basculement de $u$ n'est pas instantané (quelques V/µs) : les fronts du créneau sont des rampes, ce qui allonge la période (temps de basculement ajouté à chaque demi-période). À haute fréquence les durées de basculement deviennent comparables à $\\frac T2$ : le créneau se déforme et le signal tend vers un triangle/sinusoïde ; la fréquence est donc limitée. Ordre de grandeur : pour une excursion de $2V_{sat}=30$ V et un slew-rate de $0{,}5$ V/µs (ALI de type 741), un basculement dure $\\approx60$ µs : l'approximation de basculement instantané n'est valable que si $\\frac T2\\gg60$ µs, soit $f$ de l'ordre de quelques kHz au plus."
+  },
+  {
+    "type": "Question",
+    "enonce": "(Hors polycopié, classique) Multivibrateur astable à un ALI : $R$ et $C$ sur $V_-$, diviseur $R_1,R_2$ sur $V_+$. Établir la période.",
+    "reponse": "$V_+=\\pm\\beta V_{sat}$ avec $\\beta=\\frac{R_1}{R_1+R_2}$, $V_-=v_C$ (charge de $C$ par $R$ vers $s$). Pour $s=+V_{sat}$ : $v_C=V_{sat}-(V_{sat}+\\beta V_{sat})e^{-t/\\tau}$ en partant de $-\\beta V_{sat}$, basculement quand $v_C=\\beta V_{sat}$ : $e^{-t/\\tau}=\\frac{1-\\beta}{1+\\beta}$, $t=\\tau\\ln\\frac{1+\\beta}{1-\\beta}$. Période $T=2RC\\ln\\frac{1+\\beta}{1-\\beta}$. Pour $R_1=R_2$, $\\beta=\\frac12$ : $T=2RC\\ln3\\approx2{,}2RC$. Ici $v_C$ est exponentiel (pas triangle)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Différence entre l'oscillateur de relaxation et un oscillateur quasi-sinusoïdal (Wien).",
+    "reponse": "Relaxation : fonctionnement saturé, non linéaire, signaux créneau + triangle, fréquence fixée par $RC$ et les seuils, apparition des oscillations sans condition de démarrage. Sinusoïdal (Wien) : ALI en régime linéaire bouclé, oscillation à la pulsation $\\omega_0$ du filtre, condition de démarrage $A\\ge3$, signal quasi-sinusoïdal."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi un oscillateur de relaxation oscille-t-il toujours (pas de condition de démarrage) ?",
+    "reponse": "Le comparateur à hystérésis n'a pas de point d'équilibre stable : si $u=+V_{sat}$, $v$ décroît donc atteint nécessairement le seuil bas ; l'état « $v=0$ » n'est pas stable car le comparateur est saturé. Le système est forcé de parcourir le cycle."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le comparateur simple a une fonction de transfert. »",
+    "reponse": "Faux : ALI saturé, montage non linéaire."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Dans le comparateur à hystérésis, la rétroaction est sur la borne inverseuse. »",
+    "reponse": "Faux : rétroaction sur la borne non inverseuse (positive), donc régime saturé."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Dans l'oscillateur de Schmitt, la tension $v$ de l'intégrateur est discontinue lors du basculement. »",
+    "reponse": "Faux : $v$ est la tension aux bornes de $C$, continue. C'est $u$ qui est discontinue."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Si on double $V_{sat}$, la période de l'oscillateur de Schmitt est doublée. »",
+    "reponse": "Faux : $T=\\frac{4R_1RC}{R_2}$ ne dépend pas de $V_{sat}$ ; seule l'amplitude double."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Le triangle $v(t)$ est compris entre $-V_{sat}$ et $+V_{sat}$. »",
+    "reponse": "Faux : entre $-\\beta V_{sat}$ et $+\\beta V_{sat}$ (seuils du comparateur), avec $\\beta=\\frac{R_1}{R_2}$ ; $\\pm V_{sat}$ est la plage du créneau $u$."
+  }
+]

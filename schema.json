@@ -126,6 +126,19 @@
               ]
             },
             {
+              "name": "Intégrales paramètres",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "Intégration",
               "children": [
                 {
@@ -370,6 +383,19 @@
               ]
             },
             {
+              "name": "Oscillateurs Relax",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "Puissance",
               "children": [
                 {
@@ -449,6 +475,15 @@
               "children": [
                 {
                   "name": "DM",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Livres",
+              "children": [
+                {
+                  "name": "J'intègre",
                   "children": []
                 }
               ]

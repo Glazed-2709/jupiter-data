@@ -2624,8 +2624,8 @@
           "questionSets": [],
           "hasQuestions": false,
           "isAvantDernier": false,
-          "hue": 196.11538461538453,
-          "color": "hsl(196.1,100%,60%)"
+          "hue": 187.11538461538453,
+          "color": "hsl(187.1,100%,60%)"
         },
         {
           "name": "Espaces Normés",
@@ -2648,8 +2648,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 251.11538461538453,
-              "color": "hsl(251.1,100%,60%)"
+              "hue": 227.11538461538453,
+              "color": "hsl(227.1,100%,60%)"
             },
             {
               "name": "TD",
@@ -2667,8 +2667,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 303.1153846153845,
-              "color": "hsl(303.1,100%,56%)"
+              "hue": 279.1153846153845,
+              "color": "hsl(279.1,100%,60%)"
             }
           ],
           "files": [],
@@ -3134,8 +3134,433 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 251.11538461538453,
-          "color": "hsl(251.1,100%,60%)"
+          "hue": 227.11538461538453,
+          "color": "hsl(227.1,100%,60%)"
+        },
+        {
+          "name": "Intégrales paramètres",
+          "path": "Mathématiques/Intégrales paramètres",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Mathématiques/Intégrales paramètres/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "Cours – Intégrales dépendant d'un paramètre.pdf",
+                  "path": "Math%C3%A9matiques/Int%C3%A9grales%20param%C3%A8tres/Cours/Cours%20%E2%80%93%20Int%C3%A9grales%20d%C3%A9pendant%20d'un%20param%C3%A8tre.pdf",
+                  "corrige": false
+                },
+                {
+                  "name": "Fiche-méthode – Suites et séries d'intégrales.pdf",
+                  "path": "Math%C3%A9matiques/Int%C3%A9grales%20param%C3%A8tres/Cours/Fiche-m%C3%A9thode%20%E2%80%93%20Suites%20et%20s%C3%A9ries%20d'int%C3%A9grales.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 283.5153846153845,
+              "color": "hsl(283.5,100%,56%)"
+            },
+            {
+              "name": "TD",
+              "path": "Mathématiques/Intégrales paramètres/TD",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "Exercices – Intégrales dépendant d'un paramètre.pdf",
+                  "path": "Math%C3%A9matiques/Int%C3%A9grales%20param%C3%A8tres/TD/Exercices%20%E2%80%93%20Int%C3%A9grales%20d%C3%A9pendant%20d'un%20param%C3%A8tre.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 335.5153846153845,
+              "color": "hsl(335.5,100%,56%)"
+            }
+          ],
+          "files": [],
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Quel est l'objet du chapitre « suites et séries d'intégrales » ? Dans quels cas les théorèmes de convergence uniforme/normale du chapitre « suites et séries de fonctions » ne suffisent-ils pas ?",
+              "reponse": "Calculer la limite d'une suite d'intégrales $I_n=\\int_If_n$ ou la somme d'une série $\\sum\\int_Iu_n$, c'est-à-dire intervertir limite (ou somme) et intégrale. Les théorèmes d'interversion de l'an dernier exigent l'intervalle $I$ segment et la convergence uniforme (ou normale). Dès que $I$ n'est pas un segment (intégrales impropres) ou que la convergence n'est pas uniforme, ils ne s'appliquent plus : d'où les théorèmes de convergence dominée et d'intégration terme à terme."
+            },
+            {
+              "type": "Question",
+              "enonce": "Énoncer le théorème de convergence dominée (suites) avec toutes ses hypothèses.",
+              "reponse": "Soit $(f_n)$ des fonctions continues par morceaux (cpm) à valeurs réelles ou complexes sur un intervalle $I$ telles que :\n1. $(f_n)$ converge simplement sur $I$ vers $f$ continue par morceaux ;\n2. HD : il existe $\\varphi$ intégrable sur $I$ avec $\\forall n,\\ \\forall t\\in I,\\ |f_n(t)|\\le\\varphi(t)$ ($\\varphi$ indépendante de $n$ : « y'a plus de $n$ »).\nAlors $f_n$ et $f$ sont intégrables sur $I$ et $\\lim_{n\\to+\\infty}\\int_If_n=\\int_If$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Remarques sur la convergence dominée : « pour tout $n$ », cas monotone, cas d'un segment.",
+              "reponse": "- « Pour tout $n$ » peut être remplacé par « à partir d'un certain rang ».\n- L'intégrabilité de $f_n$ et de $f$ découle de l'HD.\n- Si $(|f_n|)$ est décroissante en $n$ (à $t$ fixé) et les $f_n$ intégrables : $\\varphi=|f_0|$ convient. Si $(|f_n|)$ est croissante : $\\varphi=|f|=\\lim|f_n|$.\n- Si $I$ est un segment et les $f_n$ uniformément bornées (par une constante indépendante de $n$), l'HD est vérifiée ($\\varphi=$ constante).\n- C'est le plus puissant des théorèmes d'interversion et il n'exige que la convergence simple, mais la fonction dominante doit être intégrable et indépendante de $n$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Limite de $I_n=\\int_0^\\pi\\sin^nt\\,dt$.",
+              "reponse": "$f_n(t)=\\sin^nt$ : cpm sur $[0,\\pi]$ ; CVS vers $f$ avec $f(t)=0$ si $t\\ne\\frac\\pi2$ et $f(\\frac\\pi2)=1$ (cpm). Domination : $|f_n|\\le1$, constante intégrable sur le segment $[0,\\pi]$. Donc $\\lim I_n=\\int_0^\\pi f=0$.\nRemarque : la limite simple n'est pas continue, donc la convergence n'est pas uniforme : on ne pouvait pas utiliser les théorèmes de l'an dernier. (Équivalent par Wallis, hors cours : $I_n\\sim\\sqrt{2\\pi/n}$.)"
+            },
+            {
+              "type": "Question",
+              "enonce": "Limite de $I_n=\\int_0^{\\pi/4}\\tan^nx\\,dx$ et équivalent de $I_n$.",
+              "reponse": "Limite : $\\tan^nx\\to0$ sur $[0,\\frac\\pi4[$, $0\\le\\tan^nx\\le1$ sur le segment : $I_n\\to0$ (convergence dominée).\nÉquivalent : $I_n+I_{n+2}=\\int_0^{\\pi/4}\\tan^nx(1+\\tan^2x)dx=\\left[\\frac{\\tan^{n+1}x}{n+1}\\right]_0^{\\pi/4}=\\frac1{n+1}$. $(I_n)$ décroît (car $\\tan^{n+1}\\le\\tan^n$) : $2I_{n+2}\\le\\frac1{n+1}\\le2I_n$, d'où $I_n\\sim\\frac1{2n}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Limite de $I_n=\\int_0^{+\\infty}\\frac{dt}{(1+t^2)^n}$ ($n\\ge1$). Que remarquer sur la domination ? (équivalent hors cours.)",
+              "reponse": "$f_n(t)=(1+t^2)^{-n}$ : continue, CVS vers $f(t)=0$ si $t>0$, $f(0)=1$ (cpm). Domination : pour $t\\ge0$ et $n\\ge1$, $0\\le f_n(t)\\le\\frac1{1+t^2}=f_1(t)$ intégrable sur $[0,+\\infty[$ : la suite $(f_n(t))_n$ est décroissante à $t$ fixé donc $\\varphi=f_1$. Donc $I_n\\to\\int f=0$.\nÉquivalent (hors cours) : $t=\\frac u{\\sqrt n}$, $I_n\\sim\\frac1{\\sqrt n}\\int_0^\\infty e^{-u^2}du=\\frac{\\sqrt\\pi}{2\\sqrt n}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Limite de $I_n=\\int_0^{n}\\left(1+\\frac xn\\right)^ne^{-2x}dx$.",
+              "reponse": "Intervalle variable : poser $f_n(x)=\\left(1+\\frac xn\\right)^ne^{-2x}\\mathbb 1_{[0,n]}(x)$ sur $[0,+\\infty[$ (cpm). CVS : $\\left(1+\\frac xn\\right)^n\\to e^x$, donc $f_n(x)\\to e^{-x}$ (continue). Domination : $\\ln\\left(1+\\frac xn\\right)\\le\\frac xn$ donc $\\left(1+\\frac xn\\right)^n\\le e^x$ et $0\\le f_n(x)\\le e^{-x}$ intégrable. Donc $I_n\\to\\int_0^{+\\infty}e^{-x}dx=1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Limite de $I_n=\\int_0^n\\left(1-\\frac tn\\right)^ndt$.",
+              "reponse": "$f_n(t)=\\left(1-\\frac tn\\right)^n$ si $t\\in[0,n]$, $0$ sinon (cpm sur $[0,+\\infty[$). CVS : pour $n\\ge t$, $f_n(t)=e^{n\\ln(1-t/n)}\\to e^{-t}$. Domination : $\\ln(1+x)\\le x$ ($x>-1$) donne $0\\le f_n(t)\\le e^{-t}$ intégrable. Donc $I_n\\to\\int_0^{+\\infty}e^{-t}dt=1$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\lim_{n\\to+\\infty}\\int_{\\mathbb R}\\left(1+\\frac{t^2}n\\right)^{-n}dt$.",
+              "reponse": "$f_n(t)=\\left(1+\\frac{t^2}n\\right)^{-n}\\to e^{-t^2}$ (CVS, limite continue). Domination : Bernoulli $\\left(1+\\frac{t^2}n\\right)^n\\ge1+t^2$, donc $0<f_n(t)\\le\\frac1{1+t^2}$ intégrable sur $\\mathbb R$. Donc la limite vaut $\\int_{\\mathbb R}e^{-t^2}dt=\\sqrt\\pi$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Limite de $I_n=\\int_0^1t^n\\cos t\\,dt$ et de $I_n=\\int_0^{+\\infty}\\frac{e^{-nt}}{1+t}dt$ par encadrement.",
+              "reponse": "$|t^n\\cos t|\\le t^n$ donc $|I_n|\\le\\int_0^1t^n=\\frac1{n+1}\\to0$. Pour la seconde : $0\\le\\frac{e^{-nt}}{1+t}\\le e^{-nt}$ donc $0\\le I_n\\le\\int_0^\\infty e^{-nt}dt=\\frac1n\\to0$. L'encadrement (gendarmes) est la méthode la plus élémentaire quand il marche, sans domination."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer que l'hypothèse de domination ne peut pas être supprimée : exemples.",
+              "reponse": "- $f_n(t)=ne^{-nt}$ sur $[0,+\\infty[$ : $f_n(t)\\to0$ pour $t>0$ mais $\\int f_n=1\\not\\to0$. Pas de domination : $\\sup_n ne^{-nt}\\sim\\frac1{et}$, non intégrable en $0$.\n- $f_n=\\mathbb 1_{[n,n+1]}$ : CVS vers $0$, $\\int f_n=1$ ; $\\sup_nf_n=\\mathbb 1_{[0,+\\infty[}$ non intégrable.\nDans ces cas, des masses « s'échappent » (vers $t=0$ ou $+\\infty$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi utilise-t-on rarement le théorème d'interversion à convergence uniforme pour une suite d'intégrales (fiche méthode) ?",
+              "reponse": "La convergence uniforme s'obtient soit par majoration $\\|f_n-f\\|_\\infty\\le a_n\\to0$ (ce qui revient à un encadrement), soit en calculant $\\|f_n-f\\|_\\infty$ par les variations (plus lourd que la convergence dominée). En pratique, on emploie l'encadrement ou la convergence dominée."
+            },
+            {
+              "type": "Question",
+              "enonce": "Théorème d'intégration terme à terme sur un intervalle quelconque : énoncé et rôle des hypothèses. Est-ce une conséquence de la convergence dominée ?",
+              "reponse": "Soit $\\sum u_n$ une série de fonctions sur $I$ telle que : (1) chaque $u_n$ est cpm et intégrable sur $I$ ; (2) $\\sum u_n$ converge simplement et sa somme $f=\\sum_{n=0}^{+\\infty}u_n$ est cpm sur $I$ ; (3) la série numérique $\\sum\\int_I|u_n|$ converge. Alors $f$ est intégrable sur $I$ et $\\int_I\\sum_{n=0}^{+\\infty}u_n=\\sum_{n=0}^{+\\infty}\\int_Iu_n$.\nTrois hypothèses à vérifier. Ce n'est pas une conséquence directe de la convergence dominée. Les sommes peuvent commencer à $n_0$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Calculer $\\int_0^1\\frac{\\ln t}{t-1}dt$.",
+              "reponse": "$\\frac{\\ln t}{t-1}=-\\ln t\\cdot\\frac1{1-t}=\\sum_{n\\ge0}u_n(t)$ avec $u_n(t)=-t^n\\ln t$ sur $]0,1[$. (1) $u_n$ continue ; $|u_n|\\le|\\ln t|$ intégrable ; (2) CVS vers $f$ continue ; (3) par IPP $\\int_0^1|u_n|=\\int_0^1-t^n\\ln t\\,dt=\\frac1{(n+1)^2}$, série convergente. Donc $\\int_0^1\\frac{\\ln t}{t-1}dt=\\sum_{n\\ge1}\\frac1{n^2}=\\frac{\\pi^2}6$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer que $\\int_0^{+\\infty}\\frac{\\sin(xt)}{\\operatorname{sh}t}dt=\\sum_{n=0}^{+\\infty}\\frac{2x}{(2n+1)^2+x^2}$ pour tout réel $x$.",
+              "reponse": "$\\frac1{\\operatorname{sh}t}=\\frac{2e^{-t}}{1-e^{-2t}}=2\\sum_{n\\ge0}e^{-(2n+1)t}$ ($t>0$). $u_n(t)=2\\sin(xt)e^{-(2n+1)t}$ : continue, intégrable sur $]0,+\\infty[$ ; la somme est $\\frac{\\sin(xt)}{\\operatorname{sh}t}$ continue. Série des $\\int|u_n|$ : $|\\sin(xt)|\\le|x|t$ donc $\\int_0^\\infty|u_n|\\le2|x|\\int_0^\\infty te^{-(2n+1)t}dt=\\frac{2|x|}{(2n+1)^2}$, terme général d'une série convergente. Enfin $\\int_0^\\infty\\sin(xt)e^{-(2n+1)t}dt=\\operatorname{Im}\\frac1{(2n+1)-ix}=\\frac x{(2n+1)^2+x^2}$, d'où le résultat."
+            },
+            {
+              "type": "Question",
+              "enonce": "Quand le théorème d'intégration terme à terme échoue (hypothèse 3), que faire ? Exemple : $\\sum\\frac{(-1)^n}{n+1}=\\ln2$.",
+              "reponse": "Si $\\sum\\int|u_n|$ diverge ou est difficile, appliquer la convergence dominée aux sommes partielles $S_n=\\sum_{k\\le n}u_k$. Exemple : $u_n(t)=(-t)^n$ sur $[0,1[$, $\\int_0^1|u_n|=\\frac1{n+1}$ diverge. $S_n(t)=\\frac{1-(-t)^{n+1}}{1+t}$ : continues, CVS vers $f(t)=\\frac1{1+t}$ ; domination $|S_n(t)|\\le\\frac2{1+t}=2f(t)$ intégrable sur $[0,1]$. Donc $\\int_0^1S_n\\to\\int_0^1\\frac{dt}{1+t}=\\ln2$, et $\\int_0^1S_n=\\sum_{k\\le n}\\frac{(-1)^k}{k+1}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition de la fonction Γ : domaine de définition, relation fonctionnelle, valeur en les entiers.",
+              "reponse": "$\\Gamma(x)=\\int_0^{+\\infty}t^{x-1}e^{-t}dt$, définie pour $x>0$ (en $0$ : $t^{x-1}e^{-t}\\sim t^{x-1}$ intégrable ssi $x>0$ ; en $+\\infty$ : $t^{x-1}e^{-t}=o(t^{-2})$). IPP : $\\Gamma(x+1)=[-t^xe^{-t}]_0^\\infty+x\\int t^{x-1}e^{-t}=x\\Gamma(x)$. $\\Gamma(1)=1$ donc $\\Gamma(n+1)=n!$ par récurrence."
+            },
+            {
+              "type": "Question",
+              "enonce": "Étude d'une intégrale à paramètre $F(x)=\\int_If(x,t)dt$ : plan d'étude et rôle de la domination.",
+              "reponse": "1) Déterminer le domaine de définition $D$ : $f(x,\\cdot)$ cpm sur $I$ et intégrable. 2) Vérifier la continuité en $t$ à $x$ fixé, la continuité (ou la dérivabilité) en $x$ à $t$ fixé. 3) Hypothèse de domination : $\\exists\\varphi$ cpm intégrable sur $I$, $\\forall(x,t)\\in D\\times I,\\ |f(x,t)|\\le\\varphi(t)$, indépendante de $x$ (« y'a plus de $x$ »). Souvent impossible sur $D$ entier : domination locale sur tout segment $[\\alpha,\\beta]\\subset D$, avec $\\varphi_{\\alpha,\\beta}$ dépendant du segment. Sur un segment, on vise une constante (si $f$ est continue sur $[\\alpha,\\beta]\\times[a,b]$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Théorème de continuité sous le signe intégrale : énoncé complet.",
+              "reponse": "Hypothèses : (1) $\\forall x\\in D$, $f(x,\\cdot)$ cpm (et intégrable) sur $I$ ; (2) $\\forall t\\in I$, $f(\\cdot,t)$ continue sur $D$ ; (3) HD : $\\exists\\varphi$ cpm intégrable sur $I$, $\\forall(x,t)\\in D\\times I$, $|f(x,t)|\\le\\varphi(t)$. Alors $F$ est définie et continue sur $D$. L'intégrabilité de $f(x,\\cdot)$ découle de (3). On peut se contenter d'une domination locale (sur tout segment de $D$). Démonstration non exigible."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi l'hypothèse de domination est-elle essentielle ? Étudier $F(x)=\\int_0^{+\\infty}xe^{-xt}dt$ sur $[0,+\\infty[$.",
+              "reponse": "$F(x)=1$ pour $x>0$ et $F(0)=0$ : définie sur $[0,+\\infty[$ mais discontinue en $0$. Chaque $x\\mapsto xe^{-xt}$ est continue, mais $\\sup_{x\\ge0}xe^{-xt}=\\frac1{et}$ (atteint en $x=\\frac1t$), non intégrable en $0$ : pas de domination (même locale en $0$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Étudier la continuité de $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$.",
+              "reponse": "Domaine : $f(x,t)=\\frac{e^{-xt}}{t^2}$ est intégrable sur $[1,+\\infty[$ ssi $x\\ge0$ (pour $x<0$ elle diverge). $D=[0,+\\infty[$. Continue en $x$ et en $t$. Domination : $|f(x,t)|\\le\\frac1{t^2}$ pour tout $x\\ge0$, intégrable sur $[1,+\\infty[$. Donc $F$ continue sur $[0,+\\infty[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Théorème de convergence dominée à paramètre continu (limite en une borne $a$ de $D$) : énoncé. Application : $\\lim_{x\\to+\\infty}\\int_0^{+\\infty}e^{-xt}\\frac{\\sin t}tdt$.",
+              "reponse": "Hypothèses : (1) $\\forall t\\in I$, $f(x,t)\\to\\ell(t)$ quand $x\\to a$ ; (2) $f(x,\\cdot)$ et $\\ell$ cpm sur $I$ ; (3) HD : $\\varphi$ cpm intégrable, $|f(x,t)|\\le\\varphi(t)$ (au moins sur un intervalle de borne $a$ inclus dans $D$). Alors $\\ell$ intégrable et $\\int_If(x,t)dt\\to\\int_I\\ell(t)dt$ quand $x\\to a$ (preuve par caractérisation séquentielle).\nApplication : pour $t>0$, $e^{-xt}\\frac{\\sin t}t\\to0$ ($x\\to+\\infty$) ; pour $x\\ge1$, $\\left|e^{-xt}\\frac{\\sin t}t\\right|\\le e^{-t}$ ($|\\sin t|\\le t$) intégrable. Donc la limite vaut $0$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Théorème de dérivation sous le signe intégrale (classe $\\mathcal C^1$) : énoncé et remarques.",
+              "reponse": "Hypothèses : (1) $\\forall x\\in D$, $f(x,\\cdot)$ cpm et intégrable sur $I$ ; (2) $\\forall t\\in I$, $f(\\cdot,t)$ de classe $\\mathcal C^1$ sur $D$ ; (3) $\\forall x\\in D$, $\\frac{\\partial f}{\\partial x}(x,\\cdot)$ cpm sur $I$ ; (4) HD sur la dérivée : $\\exists\\psi$ cpm intégrable, $\\forall(x,t)$, $\\left|\\frac{\\partial f}{\\partial x}(x,t)\\right|\\le\\psi(t)$. Alors $F$ est $\\mathcal C^1$ sur $D$ et $F'(x)=\\int_I\\frac{\\partial f}{\\partial x}(x,t)dt$.\nRemarques : l'HD implique l'intégrabilité de $\\frac{\\partial f}{\\partial x}(x,\\cdot)$ ; en revanche l'intégrabilité de $f(x,\\cdot)$ elle-même est à établir ; domination locale suffisante."
+            },
+            {
+              "type": "Question",
+              "enonce": "Dérivation à l'ordre $n$ (classe $\\mathcal C^n$ et $\\mathcal C^\\infty$) : énoncé.",
+              "reponse": "Hypothèses : (1) $f(x,\\cdot)$ cpm et intégrable ; (2) $f(\\cdot,t)$ de classe $\\mathcal C^n$ ; (3) $\\forall k\\le n$, $\\frac{\\partial^kf}{\\partial x^k}(x,\\cdot)$ cpm et intégrable ; (4) HD seulement sur $\\frac{\\partial^nf}{\\partial x^n}$ : $\\left|\\frac{\\partial^nf}{\\partial x^n}(x,t)\\right|\\le\\psi(t)$ intégrable. Alors $F\\in\\mathcal C^n$ et $F^{(k)}(x)=\\int_I\\frac{\\partial^kf}{\\partial x^k}(x,t)dt$ pour $k\\le n$. Pour $\\mathcal C^\\infty$, on le fait pour tout $n$ (domination locale en général)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Montrer que $\\Gamma$ est de classe $\\mathcal C^\\infty$ sur $]0,+\\infty[$ et donner $\\Gamma^{(n)}$.",
+              "reponse": "$f(x,t)=t^{x-1}e^{-t}=e^{(x-1)\\ln t-t}$ ; $\\frac{\\partial^nf}{\\partial x^n}=(\\ln t)^nt^{x-1}e^{-t}$, continue en $x$ et $t$. Domination locale sur $[\\alpha,\\beta]\\subset]0,+\\infty[$ : $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$ donc $|\\partial_x^nf|\\le|\\ln t|^n(t^{\\alpha-1}+t^{\\beta-1})e^{-t}=\\varphi_{\\alpha,\\beta}(t)$, intégrable (en $0$ : $|\\ln t|^nt^{\\alpha-1}=o(t^{\\alpha/2-1})$, en $+\\infty$ : $e^{-t}$ l'emporte). Donc $\\Gamma\\in\\mathcal C^\\infty(]0,+\\infty[)$ et $\\Gamma^{(n)}(x)=\\int_0^{+\\infty}(\\ln t)^nt^{x-1}e^{-t}dt$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Étudier la classe de $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$ : $\\mathcal C^1$ sur quel domaine ? Pourquoi pas en $0$ ?",
+              "reponse": "$\\frac{\\partial f}{\\partial x}=-\\frac{e^{-xt}}t$. Sur $[a,+\\infty[$, $a>0$ : $\\left|\\frac{\\partial f}{\\partial x}\\right|\\le e^{-at}$ (car $\\frac1t\\le1$), intégrable : domination locale, donc $F\\in\\mathcal C^1(]0,+\\infty[)$. En $x=0$ : $\\frac{\\partial f}{\\partial x}(0,t)=-\\frac1t$ non intégrable sur $[1,+\\infty[$ : la dérivée n'existe pas sous forme intégrale et $F'(x)=-\\int_1^\\infty\\frac{e^{-xt}}tdt\\to-\\infty$ quand $x\\to0^+$ : $F$ n'est pas dérivable en $0$ (tangente verticale)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Équation différentielle vérifiée par $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$ sur $]0,+\\infty[$.",
+              "reponse": "IPP ($u=e^{-xt}$, $v=-\\frac1t$) : $F(x)=\\left[-\\frac{e^{-xt}}t\\right]_1^\\infty-x\\int_1^\\infty\\frac{e^{-xt}}tdt=e^{-x}-x\\int_1^\\infty\\frac{e^{-xt}}tdt$. Or $F'(x)=-\\int_1^\\infty\\frac{e^{-xt}}tdt$. Donc $F=e^{-x}+xF'$, soit $xF'-F=-e^{-x}$ sur $]0,+\\infty[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Étudier $F(x)=\\int_0^1\\frac{\\cos(xt)}{1+t^2}dt$ : définition, classe, dérivée.",
+              "reponse": "$I=[0,1]$ segment, intégrale propre pour tout $x\\in\\mathbb R$. $f(x,t)=\\frac{\\cos(xt)}{1+t^2}$ est $\\mathcal C^\\infty$ en $x$ ; $\\left|\\frac{\\partial^kf}{\\partial x^k}\\right|\\le\\frac{t^k}{1+t^2}\\le1$ constante (domination par une constante sur un segment). Donc $F\\in\\mathcal C^\\infty(\\mathbb R)$ et $F'(x)=-\\int_0^1\\frac{t\\sin(xt)}{1+t^2}dt$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Mnémotechnique « YAPLUDENNE » et « YAPLUDIX » : que signifient-ils ?",
+              "reponse": "« Y'a plus de $n$ » : dans la convergence dominée pour suites, la fonction dominante $\\varphi$ ne doit plus dépendre de $n$. « Y'a plus de $x$ » : dans les théorèmes à paramètre, $\\varphi$ (ou $\\psi$) ne doit plus dépendre de $x$ (sauf domination locale : elle ne dépend que du segment choisi). Dans les deux cas $\\varphi$ est cpm et intégrable."
+            },
+            {
+              "type": "Question",
+              "enonce": "Domination locale : pourquoi suffit-elle pour la continuité et le caractère $\\mathcal C^k$ ? Donner un exemple.",
+              "reponse": "La continuité et la dérivabilité sont des propriétés locales : si $F$ est continue (resp. $\\mathcal C^k$) sur chaque segment $[\\alpha,\\beta]\\subset D$, elle l'est sur $D$. Exemple : $\\Gamma$ sur $]0,+\\infty[$ : pas de domination globale, mais sur $[\\alpha,\\beta]$, $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$ fournit $\\varphi_{\\alpha,\\beta}$ intégrable."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comment choisir la fonction dominante en pratique ? Méthode générale.",
+              "reponse": "1) Étudier d'abord l'intégrabilité à $x$ fixé : elle donne souvent la forme de $\\varphi$ (comportement en bornes impropres). 2) Majorer $|f(x,t)|$ uniformément en $x$ : sur un segment $[\\alpha,\\beta]$, remplacer $x$ par la valeur la plus défavorable (par exemple $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$, $e^{-xt}\\le e^{-\\alpha t}$ pour $x\\ge\\alpha$). 3) Vérifier que $\\varphi$ est cpm et intégrable sur $I$. 4) Si la domination échoue en une borne de $D$, travailler sur les segments (domination locale) et étudier le bord séparément."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Pour appliquer la convergence dominée, la fonction dominante peut dépendre de $n$ si elle est intégrable. »",
+              "reponse": "Faux : $\\varphi$ doit être indépendante de $n$ (YAPLUDENNE), intégrable sur $I$. Sinon $f_n$ lui-même serait une dominante triviale et le théorème serait faux."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si $f_n\\to f$ simplement et $\\int f_n\\to\\int f$ alors il y a domination. »",
+              "reponse": "Faux : la domination est une condition suffisante pas nécessaire (on peut avoir convergence des intégrales sans domination par une fonction fixe)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Pour une série de fonctions, il suffit que $\\sum u_n$ converge simplement vers une fonction cpm pour intervertir somme et intégrale. »",
+              "reponse": "Faux : il faut aussi chaque $u_n$ cpm intégrable et la convergence de $\\sum\\int_I|u_n|$ (hypothèse 3). Contre-exemple : $u_n(t)=(-t)^n$ sur $[0,1[$."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si $F(x)=\\int_If(x,t)dt$ est définie sur $D$ et $f(\\cdot,t)$ est continue pour tout $t$, alors $F$ est continue sur $D$. »",
+              "reponse": "Faux : il manque la domination (exemple $F(x)=\\int_0^\\infty xe^{-xt}dt$, discontinue en $0$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Pour dériver $F$ sous le signe $\\int$, il suffit de dominer $f$ (et non $\\frac{\\partial f}{\\partial x}$). »",
+              "reponse": "Faux : la domination porte sur la dérivée $\\frac{\\partial f}{\\partial x}$ (ou $\\frac{\\partial^nf}{\\partial x^n}$ pour la classe $\\mathcal C^n$) ; l'intégrabilité de $f(x,\\cdot)$ elle-même doit être établie à part."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_integrales_parametre.json",
+              "label": "integrales_parametre",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Quel est l'objet du chapitre « suites et séries d'intégrales » ? Dans quels cas les théorèmes de convergence uniforme/normale du chapitre « suites et séries de fonctions » ne suffisent-ils pas ?",
+                  "reponse": "Calculer la limite d'une suite d'intégrales $I_n=\\int_If_n$ ou la somme d'une série $\\sum\\int_Iu_n$, c'est-à-dire intervertir limite (ou somme) et intégrale. Les théorèmes d'interversion de l'an dernier exigent l'intervalle $I$ segment et la convergence uniforme (ou normale). Dès que $I$ n'est pas un segment (intégrales impropres) ou que la convergence n'est pas uniforme, ils ne s'appliquent plus : d'où les théorèmes de convergence dominée et d'intégration terme à terme."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Énoncer le théorème de convergence dominée (suites) avec toutes ses hypothèses.",
+                  "reponse": "Soit $(f_n)$ des fonctions continues par morceaux (cpm) à valeurs réelles ou complexes sur un intervalle $I$ telles que :\n1. $(f_n)$ converge simplement sur $I$ vers $f$ continue par morceaux ;\n2. HD : il existe $\\varphi$ intégrable sur $I$ avec $\\forall n,\\ \\forall t\\in I,\\ |f_n(t)|\\le\\varphi(t)$ ($\\varphi$ indépendante de $n$ : « y'a plus de $n$ »).\nAlors $f_n$ et $f$ sont intégrables sur $I$ et $\\lim_{n\\to+\\infty}\\int_If_n=\\int_If$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Remarques sur la convergence dominée : « pour tout $n$ », cas monotone, cas d'un segment.",
+                  "reponse": "- « Pour tout $n$ » peut être remplacé par « à partir d'un certain rang ».\n- L'intégrabilité de $f_n$ et de $f$ découle de l'HD.\n- Si $(|f_n|)$ est décroissante en $n$ (à $t$ fixé) et les $f_n$ intégrables : $\\varphi=|f_0|$ convient. Si $(|f_n|)$ est croissante : $\\varphi=|f|=\\lim|f_n|$.\n- Si $I$ est un segment et les $f_n$ uniformément bornées (par une constante indépendante de $n$), l'HD est vérifiée ($\\varphi=$ constante).\n- C'est le plus puissant des théorèmes d'interversion et il n'exige que la convergence simple, mais la fonction dominante doit être intégrable et indépendante de $n$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Limite de $I_n=\\int_0^\\pi\\sin^nt\\,dt$.",
+                  "reponse": "$f_n(t)=\\sin^nt$ : cpm sur $[0,\\pi]$ ; CVS vers $f$ avec $f(t)=0$ si $t\\ne\\frac\\pi2$ et $f(\\frac\\pi2)=1$ (cpm). Domination : $|f_n|\\le1$, constante intégrable sur le segment $[0,\\pi]$. Donc $\\lim I_n=\\int_0^\\pi f=0$.\nRemarque : la limite simple n'est pas continue, donc la convergence n'est pas uniforme : on ne pouvait pas utiliser les théorèmes de l'an dernier. (Équivalent par Wallis, hors cours : $I_n\\sim\\sqrt{2\\pi/n}$.)"
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Limite de $I_n=\\int_0^{\\pi/4}\\tan^nx\\,dx$ et équivalent de $I_n$.",
+                  "reponse": "Limite : $\\tan^nx\\to0$ sur $[0,\\frac\\pi4[$, $0\\le\\tan^nx\\le1$ sur le segment : $I_n\\to0$ (convergence dominée).\nÉquivalent : $I_n+I_{n+2}=\\int_0^{\\pi/4}\\tan^nx(1+\\tan^2x)dx=\\left[\\frac{\\tan^{n+1}x}{n+1}\\right]_0^{\\pi/4}=\\frac1{n+1}$. $(I_n)$ décroît (car $\\tan^{n+1}\\le\\tan^n$) : $2I_{n+2}\\le\\frac1{n+1}\\le2I_n$, d'où $I_n\\sim\\frac1{2n}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Limite de $I_n=\\int_0^{+\\infty}\\frac{dt}{(1+t^2)^n}$ ($n\\ge1$). Que remarquer sur la domination ? (équivalent hors cours.)",
+                  "reponse": "$f_n(t)=(1+t^2)^{-n}$ : continue, CVS vers $f(t)=0$ si $t>0$, $f(0)=1$ (cpm). Domination : pour $t\\ge0$ et $n\\ge1$, $0\\le f_n(t)\\le\\frac1{1+t^2}=f_1(t)$ intégrable sur $[0,+\\infty[$ : la suite $(f_n(t))_n$ est décroissante à $t$ fixé donc $\\varphi=f_1$. Donc $I_n\\to\\int f=0$.\nÉquivalent (hors cours) : $t=\\frac u{\\sqrt n}$, $I_n\\sim\\frac1{\\sqrt n}\\int_0^\\infty e^{-u^2}du=\\frac{\\sqrt\\pi}{2\\sqrt n}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Limite de $I_n=\\int_0^{n}\\left(1+\\frac xn\\right)^ne^{-2x}dx$.",
+                  "reponse": "Intervalle variable : poser $f_n(x)=\\left(1+\\frac xn\\right)^ne^{-2x}\\mathbb 1_{[0,n]}(x)$ sur $[0,+\\infty[$ (cpm). CVS : $\\left(1+\\frac xn\\right)^n\\to e^x$, donc $f_n(x)\\to e^{-x}$ (continue). Domination : $\\ln\\left(1+\\frac xn\\right)\\le\\frac xn$ donc $\\left(1+\\frac xn\\right)^n\\le e^x$ et $0\\le f_n(x)\\le e^{-x}$ intégrable. Donc $I_n\\to\\int_0^{+\\infty}e^{-x}dx=1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Limite de $I_n=\\int_0^n\\left(1-\\frac tn\\right)^ndt$.",
+                  "reponse": "$f_n(t)=\\left(1-\\frac tn\\right)^n$ si $t\\in[0,n]$, $0$ sinon (cpm sur $[0,+\\infty[$). CVS : pour $n\\ge t$, $f_n(t)=e^{n\\ln(1-t/n)}\\to e^{-t}$. Domination : $\\ln(1+x)\\le x$ ($x>-1$) donne $0\\le f_n(t)\\le e^{-t}$ intégrable. Donc $I_n\\to\\int_0^{+\\infty}e^{-t}dt=1$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\lim_{n\\to+\\infty}\\int_{\\mathbb R}\\left(1+\\frac{t^2}n\\right)^{-n}dt$.",
+                  "reponse": "$f_n(t)=\\left(1+\\frac{t^2}n\\right)^{-n}\\to e^{-t^2}$ (CVS, limite continue). Domination : Bernoulli $\\left(1+\\frac{t^2}n\\right)^n\\ge1+t^2$, donc $0<f_n(t)\\le\\frac1{1+t^2}$ intégrable sur $\\mathbb R$. Donc la limite vaut $\\int_{\\mathbb R}e^{-t^2}dt=\\sqrt\\pi$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Limite de $I_n=\\int_0^1t^n\\cos t\\,dt$ et de $I_n=\\int_0^{+\\infty}\\frac{e^{-nt}}{1+t}dt$ par encadrement.",
+                  "reponse": "$|t^n\\cos t|\\le t^n$ donc $|I_n|\\le\\int_0^1t^n=\\frac1{n+1}\\to0$. Pour la seconde : $0\\le\\frac{e^{-nt}}{1+t}\\le e^{-nt}$ donc $0\\le I_n\\le\\int_0^\\infty e^{-nt}dt=\\frac1n\\to0$. L'encadrement (gendarmes) est la méthode la plus élémentaire quand il marche, sans domination."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer que l'hypothèse de domination ne peut pas être supprimée : exemples.",
+                  "reponse": "- $f_n(t)=ne^{-nt}$ sur $[0,+\\infty[$ : $f_n(t)\\to0$ pour $t>0$ mais $\\int f_n=1\\not\\to0$. Pas de domination : $\\sup_n ne^{-nt}\\sim\\frac1{et}$, non intégrable en $0$.\n- $f_n=\\mathbb 1_{[n,n+1]}$ : CVS vers $0$, $\\int f_n=1$ ; $\\sup_nf_n=\\mathbb 1_{[0,+\\infty[}$ non intégrable.\nDans ces cas, des masses « s'échappent » (vers $t=0$ ou $+\\infty$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi utilise-t-on rarement le théorème d'interversion à convergence uniforme pour une suite d'intégrales (fiche méthode) ?",
+                  "reponse": "La convergence uniforme s'obtient soit par majoration $\\|f_n-f\\|_\\infty\\le a_n\\to0$ (ce qui revient à un encadrement), soit en calculant $\\|f_n-f\\|_\\infty$ par les variations (plus lourd que la convergence dominée). En pratique, on emploie l'encadrement ou la convergence dominée."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Théorème d'intégration terme à terme sur un intervalle quelconque : énoncé et rôle des hypothèses. Est-ce une conséquence de la convergence dominée ?",
+                  "reponse": "Soit $\\sum u_n$ une série de fonctions sur $I$ telle que : (1) chaque $u_n$ est cpm et intégrable sur $I$ ; (2) $\\sum u_n$ converge simplement et sa somme $f=\\sum_{n=0}^{+\\infty}u_n$ est cpm sur $I$ ; (3) la série numérique $\\sum\\int_I|u_n|$ converge. Alors $f$ est intégrable sur $I$ et $\\int_I\\sum_{n=0}^{+\\infty}u_n=\\sum_{n=0}^{+\\infty}\\int_Iu_n$.\nTrois hypothèses à vérifier. Ce n'est pas une conséquence directe de la convergence dominée. Les sommes peuvent commencer à $n_0$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Calculer $\\int_0^1\\frac{\\ln t}{t-1}dt$.",
+                  "reponse": "$\\frac{\\ln t}{t-1}=-\\ln t\\cdot\\frac1{1-t}=\\sum_{n\\ge0}u_n(t)$ avec $u_n(t)=-t^n\\ln t$ sur $]0,1[$. (1) $u_n$ continue ; $|u_n|\\le|\\ln t|$ intégrable ; (2) CVS vers $f$ continue ; (3) par IPP $\\int_0^1|u_n|=\\int_0^1-t^n\\ln t\\,dt=\\frac1{(n+1)^2}$, série convergente. Donc $\\int_0^1\\frac{\\ln t}{t-1}dt=\\sum_{n\\ge1}\\frac1{n^2}=\\frac{\\pi^2}6$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer que $\\int_0^{+\\infty}\\frac{\\sin(xt)}{\\operatorname{sh}t}dt=\\sum_{n=0}^{+\\infty}\\frac{2x}{(2n+1)^2+x^2}$ pour tout réel $x$.",
+                  "reponse": "$\\frac1{\\operatorname{sh}t}=\\frac{2e^{-t}}{1-e^{-2t}}=2\\sum_{n\\ge0}e^{-(2n+1)t}$ ($t>0$). $u_n(t)=2\\sin(xt)e^{-(2n+1)t}$ : continue, intégrable sur $]0,+\\infty[$ ; la somme est $\\frac{\\sin(xt)}{\\operatorname{sh}t}$ continue. Série des $\\int|u_n|$ : $|\\sin(xt)|\\le|x|t$ donc $\\int_0^\\infty|u_n|\\le2|x|\\int_0^\\infty te^{-(2n+1)t}dt=\\frac{2|x|}{(2n+1)^2}$, terme général d'une série convergente. Enfin $\\int_0^\\infty\\sin(xt)e^{-(2n+1)t}dt=\\operatorname{Im}\\frac1{(2n+1)-ix}=\\frac x{(2n+1)^2+x^2}$, d'où le résultat."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Quand le théorème d'intégration terme à terme échoue (hypothèse 3), que faire ? Exemple : $\\sum\\frac{(-1)^n}{n+1}=\\ln2$.",
+                  "reponse": "Si $\\sum\\int|u_n|$ diverge ou est difficile, appliquer la convergence dominée aux sommes partielles $S_n=\\sum_{k\\le n}u_k$. Exemple : $u_n(t)=(-t)^n$ sur $[0,1[$, $\\int_0^1|u_n|=\\frac1{n+1}$ diverge. $S_n(t)=\\frac{1-(-t)^{n+1}}{1+t}$ : continues, CVS vers $f(t)=\\frac1{1+t}$ ; domination $|S_n(t)|\\le\\frac2{1+t}=2f(t)$ intégrable sur $[0,1]$. Donc $\\int_0^1S_n\\to\\int_0^1\\frac{dt}{1+t}=\\ln2$, et $\\int_0^1S_n=\\sum_{k\\le n}\\frac{(-1)^k}{k+1}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition de la fonction Γ : domaine de définition, relation fonctionnelle, valeur en les entiers.",
+                  "reponse": "$\\Gamma(x)=\\int_0^{+\\infty}t^{x-1}e^{-t}dt$, définie pour $x>0$ (en $0$ : $t^{x-1}e^{-t}\\sim t^{x-1}$ intégrable ssi $x>0$ ; en $+\\infty$ : $t^{x-1}e^{-t}=o(t^{-2})$). IPP : $\\Gamma(x+1)=[-t^xe^{-t}]_0^\\infty+x\\int t^{x-1}e^{-t}=x\\Gamma(x)$. $\\Gamma(1)=1$ donc $\\Gamma(n+1)=n!$ par récurrence."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Étude d'une intégrale à paramètre $F(x)=\\int_If(x,t)dt$ : plan d'étude et rôle de la domination.",
+                  "reponse": "1) Déterminer le domaine de définition $D$ : $f(x,\\cdot)$ cpm sur $I$ et intégrable. 2) Vérifier la continuité en $t$ à $x$ fixé, la continuité (ou la dérivabilité) en $x$ à $t$ fixé. 3) Hypothèse de domination : $\\exists\\varphi$ cpm intégrable sur $I$, $\\forall(x,t)\\in D\\times I,\\ |f(x,t)|\\le\\varphi(t)$, indépendante de $x$ (« y'a plus de $x$ »). Souvent impossible sur $D$ entier : domination locale sur tout segment $[\\alpha,\\beta]\\subset D$, avec $\\varphi_{\\alpha,\\beta}$ dépendant du segment. Sur un segment, on vise une constante (si $f$ est continue sur $[\\alpha,\\beta]\\times[a,b]$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Théorème de continuité sous le signe intégrale : énoncé complet.",
+                  "reponse": "Hypothèses : (1) $\\forall x\\in D$, $f(x,\\cdot)$ cpm (et intégrable) sur $I$ ; (2) $\\forall t\\in I$, $f(\\cdot,t)$ continue sur $D$ ; (3) HD : $\\exists\\varphi$ cpm intégrable sur $I$, $\\forall(x,t)\\in D\\times I$, $|f(x,t)|\\le\\varphi(t)$. Alors $F$ est définie et continue sur $D$. L'intégrabilité de $f(x,\\cdot)$ découle de (3). On peut se contenter d'une domination locale (sur tout segment de $D$). Démonstration non exigible."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi l'hypothèse de domination est-elle essentielle ? Étudier $F(x)=\\int_0^{+\\infty}xe^{-xt}dt$ sur $[0,+\\infty[$.",
+                  "reponse": "$F(x)=1$ pour $x>0$ et $F(0)=0$ : définie sur $[0,+\\infty[$ mais discontinue en $0$. Chaque $x\\mapsto xe^{-xt}$ est continue, mais $\\sup_{x\\ge0}xe^{-xt}=\\frac1{et}$ (atteint en $x=\\frac1t$), non intégrable en $0$ : pas de domination (même locale en $0$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Étudier la continuité de $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$.",
+                  "reponse": "Domaine : $f(x,t)=\\frac{e^{-xt}}{t^2}$ est intégrable sur $[1,+\\infty[$ ssi $x\\ge0$ (pour $x<0$ elle diverge). $D=[0,+\\infty[$. Continue en $x$ et en $t$. Domination : $|f(x,t)|\\le\\frac1{t^2}$ pour tout $x\\ge0$, intégrable sur $[1,+\\infty[$. Donc $F$ continue sur $[0,+\\infty[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Théorème de convergence dominée à paramètre continu (limite en une borne $a$ de $D$) : énoncé. Application : $\\lim_{x\\to+\\infty}\\int_0^{+\\infty}e^{-xt}\\frac{\\sin t}tdt$.",
+                  "reponse": "Hypothèses : (1) $\\forall t\\in I$, $f(x,t)\\to\\ell(t)$ quand $x\\to a$ ; (2) $f(x,\\cdot)$ et $\\ell$ cpm sur $I$ ; (3) HD : $\\varphi$ cpm intégrable, $|f(x,t)|\\le\\varphi(t)$ (au moins sur un intervalle de borne $a$ inclus dans $D$). Alors $\\ell$ intégrable et $\\int_If(x,t)dt\\to\\int_I\\ell(t)dt$ quand $x\\to a$ (preuve par caractérisation séquentielle).\nApplication : pour $t>0$, $e^{-xt}\\frac{\\sin t}t\\to0$ ($x\\to+\\infty$) ; pour $x\\ge1$, $\\left|e^{-xt}\\frac{\\sin t}t\\right|\\le e^{-t}$ ($|\\sin t|\\le t$) intégrable. Donc la limite vaut $0$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Théorème de dérivation sous le signe intégrale (classe $\\mathcal C^1$) : énoncé et remarques.",
+                  "reponse": "Hypothèses : (1) $\\forall x\\in D$, $f(x,\\cdot)$ cpm et intégrable sur $I$ ; (2) $\\forall t\\in I$, $f(\\cdot,t)$ de classe $\\mathcal C^1$ sur $D$ ; (3) $\\forall x\\in D$, $\\frac{\\partial f}{\\partial x}(x,\\cdot)$ cpm sur $I$ ; (4) HD sur la dérivée : $\\exists\\psi$ cpm intégrable, $\\forall(x,t)$, $\\left|\\frac{\\partial f}{\\partial x}(x,t)\\right|\\le\\psi(t)$. Alors $F$ est $\\mathcal C^1$ sur $D$ et $F'(x)=\\int_I\\frac{\\partial f}{\\partial x}(x,t)dt$.\nRemarques : l'HD implique l'intégrabilité de $\\frac{\\partial f}{\\partial x}(x,\\cdot)$ ; en revanche l'intégrabilité de $f(x,\\cdot)$ elle-même est à établir ; domination locale suffisante."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Dérivation à l'ordre $n$ (classe $\\mathcal C^n$ et $\\mathcal C^\\infty$) : énoncé.",
+                  "reponse": "Hypothèses : (1) $f(x,\\cdot)$ cpm et intégrable ; (2) $f(\\cdot,t)$ de classe $\\mathcal C^n$ ; (3) $\\forall k\\le n$, $\\frac{\\partial^kf}{\\partial x^k}(x,\\cdot)$ cpm et intégrable ; (4) HD seulement sur $\\frac{\\partial^nf}{\\partial x^n}$ : $\\left|\\frac{\\partial^nf}{\\partial x^n}(x,t)\\right|\\le\\psi(t)$ intégrable. Alors $F\\in\\mathcal C^n$ et $F^{(k)}(x)=\\int_I\\frac{\\partial^kf}{\\partial x^k}(x,t)dt$ pour $k\\le n$. Pour $\\mathcal C^\\infty$, on le fait pour tout $n$ (domination locale en général)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Montrer que $\\Gamma$ est de classe $\\mathcal C^\\infty$ sur $]0,+\\infty[$ et donner $\\Gamma^{(n)}$.",
+                  "reponse": "$f(x,t)=t^{x-1}e^{-t}=e^{(x-1)\\ln t-t}$ ; $\\frac{\\partial^nf}{\\partial x^n}=(\\ln t)^nt^{x-1}e^{-t}$, continue en $x$ et $t$. Domination locale sur $[\\alpha,\\beta]\\subset]0,+\\infty[$ : $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$ donc $|\\partial_x^nf|\\le|\\ln t|^n(t^{\\alpha-1}+t^{\\beta-1})e^{-t}=\\varphi_{\\alpha,\\beta}(t)$, intégrable (en $0$ : $|\\ln t|^nt^{\\alpha-1}=o(t^{\\alpha/2-1})$, en $+\\infty$ : $e^{-t}$ l'emporte). Donc $\\Gamma\\in\\mathcal C^\\infty(]0,+\\infty[)$ et $\\Gamma^{(n)}(x)=\\int_0^{+\\infty}(\\ln t)^nt^{x-1}e^{-t}dt$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Étudier la classe de $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$ : $\\mathcal C^1$ sur quel domaine ? Pourquoi pas en $0$ ?",
+                  "reponse": "$\\frac{\\partial f}{\\partial x}=-\\frac{e^{-xt}}t$. Sur $[a,+\\infty[$, $a>0$ : $\\left|\\frac{\\partial f}{\\partial x}\\right|\\le e^{-at}$ (car $\\frac1t\\le1$), intégrable : domination locale, donc $F\\in\\mathcal C^1(]0,+\\infty[)$. En $x=0$ : $\\frac{\\partial f}{\\partial x}(0,t)=-\\frac1t$ non intégrable sur $[1,+\\infty[$ : la dérivée n'existe pas sous forme intégrale et $F'(x)=-\\int_1^\\infty\\frac{e^{-xt}}tdt\\to-\\infty$ quand $x\\to0^+$ : $F$ n'est pas dérivable en $0$ (tangente verticale)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Équation différentielle vérifiée par $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$ sur $]0,+\\infty[$.",
+                  "reponse": "IPP ($u=e^{-xt}$, $v=-\\frac1t$) : $F(x)=\\left[-\\frac{e^{-xt}}t\\right]_1^\\infty-x\\int_1^\\infty\\frac{e^{-xt}}tdt=e^{-x}-x\\int_1^\\infty\\frac{e^{-xt}}tdt$. Or $F'(x)=-\\int_1^\\infty\\frac{e^{-xt}}tdt$. Donc $F=e^{-x}+xF'$, soit $xF'-F=-e^{-x}$ sur $]0,+\\infty[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Étudier $F(x)=\\int_0^1\\frac{\\cos(xt)}{1+t^2}dt$ : définition, classe, dérivée.",
+                  "reponse": "$I=[0,1]$ segment, intégrale propre pour tout $x\\in\\mathbb R$. $f(x,t)=\\frac{\\cos(xt)}{1+t^2}$ est $\\mathcal C^\\infty$ en $x$ ; $\\left|\\frac{\\partial^kf}{\\partial x^k}\\right|\\le\\frac{t^k}{1+t^2}\\le1$ constante (domination par une constante sur un segment). Donc $F\\in\\mathcal C^\\infty(\\mathbb R)$ et $F'(x)=-\\int_0^1\\frac{t\\sin(xt)}{1+t^2}dt$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Mnémotechnique « YAPLUDENNE » et « YAPLUDIX » : que signifient-ils ?",
+                  "reponse": "« Y'a plus de $n$ » : dans la convergence dominée pour suites, la fonction dominante $\\varphi$ ne doit plus dépendre de $n$. « Y'a plus de $x$ » : dans les théorèmes à paramètre, $\\varphi$ (ou $\\psi$) ne doit plus dépendre de $x$ (sauf domination locale : elle ne dépend que du segment choisi). Dans les deux cas $\\varphi$ est cpm et intégrable."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Domination locale : pourquoi suffit-elle pour la continuité et le caractère $\\mathcal C^k$ ? Donner un exemple.",
+                  "reponse": "La continuité et la dérivabilité sont des propriétés locales : si $F$ est continue (resp. $\\mathcal C^k$) sur chaque segment $[\\alpha,\\beta]\\subset D$, elle l'est sur $D$. Exemple : $\\Gamma$ sur $]0,+\\infty[$ : pas de domination globale, mais sur $[\\alpha,\\beta]$, $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$ fournit $\\varphi_{\\alpha,\\beta}$ intégrable."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comment choisir la fonction dominante en pratique ? Méthode générale.",
+                  "reponse": "1) Étudier d'abord l'intégrabilité à $x$ fixé : elle donne souvent la forme de $\\varphi$ (comportement en bornes impropres). 2) Majorer $|f(x,t)|$ uniformément en $x$ : sur un segment $[\\alpha,\\beta]$, remplacer $x$ par la valeur la plus défavorable (par exemple $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$, $e^{-xt}\\le e^{-\\alpha t}$ pour $x\\ge\\alpha$). 3) Vérifier que $\\varphi$ est cpm et intégrable sur $I$. 4) Si la domination échoue en une borne de $D$, travailler sur les segments (domination locale) et étudier le bord séparément."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Pour appliquer la convergence dominée, la fonction dominante peut dépendre de $n$ si elle est intégrable. »",
+                  "reponse": "Faux : $\\varphi$ doit être indépendante de $n$ (YAPLUDENNE), intégrable sur $I$. Sinon $f_n$ lui-même serait une dominante triviale et le théorème serait faux."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si $f_n\\to f$ simplement et $\\int f_n\\to\\int f$ alors il y a domination. »",
+                  "reponse": "Faux : la domination est une condition suffisante pas nécessaire (on peut avoir convergence des intégrales sans domination par une fonction fixe)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Pour une série de fonctions, il suffit que $\\sum u_n$ converge simplement vers une fonction cpm pour intervertir somme et intégrale. »",
+                  "reponse": "Faux : il faut aussi chaque $u_n$ cpm intégrable et la convergence de $\\sum\\int_I|u_n|$ (hypothèse 3). Contre-exemple : $u_n(t)=(-t)^n$ sur $[0,1[$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si $F(x)=\\int_If(x,t)dt$ est définie sur $D$ et $f(\\cdot,t)$ est continue pour tout $t$, alors $F$ est continue sur $D$. »",
+                  "reponse": "Faux : il manque la domination (exemple $F(x)=\\int_0^\\infty xe^{-xt}dt$, discontinue en $0$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Pour dériver $F$ sous le signe $\\int$, il suffit de dominer $f$ (et non $\\frac{\\partial f}{\\partial x}$). »",
+                  "reponse": "Faux : la domination porte sur la dérivée $\\frac{\\partial f}{\\partial x}$ (ou $\\frac{\\partial^nf}{\\partial x^n}$ pour la classe $\\mathcal C^n$) ; l'intégrabilité de $f(x,\\cdot)$ elle-même doit être établie à part."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
+          "isAvantDernier": true,
+          "hue": 283.5153846153845,
+          "color": "hsl(283.5,100%,56%)"
         },
         {
           "name": "Intégration",
@@ -3158,8 +3583,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 336.1153846153845,
-              "color": "hsl(336.1,100%,56%)"
+              "hue": 187.11538461538453,
+              "color": "hsl(187.1,100%,60%)"
             },
             {
               "name": "TD",
@@ -3182,8 +3607,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 28.115384615384528,
-              "color": "hsl(28.1,100%,56%)"
+              "hue": 239.11538461538453,
+              "color": "hsl(239.1,100%,60%)"
             }
           ],
           "files": [],
@@ -3649,8 +4074,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 336.1153846153845,
-          "color": "hsl(336.1,100%,56%)"
+          "hue": 187.11538461538453,
+          "color": "hsl(187.1,100%,60%)"
         },
         {
           "name": "Réduction",
@@ -3673,8 +4098,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 196.11538461538453,
-              "color": "hsl(196.1,100%,60%)"
+              "hue": 227.11538461538453,
+              "color": "hsl(227.1,100%,60%)"
             },
             {
               "name": "DM",
@@ -3692,8 +4117,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 248.11538461538453,
-              "color": "hsl(248.1,100%,60%)"
+              "hue": 279.1153846153845,
+              "color": "hsl(279.1,100%,60%)"
             },
             {
               "name": "TD",
@@ -3711,8 +4136,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 342.1153846153845,
-              "color": "hsl(342.1,100%,56%)"
+              "hue": 13.115384615384528,
+              "color": "hsl(13.1,100%,56%)"
             }
           ],
           "files": [],
@@ -4278,8 +4703,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 196.11538461538453,
-          "color": "hsl(196.1,100%,60%)"
+          "hue": 227.11538461538453,
+          "color": "hsl(227.1,100%,60%)"
         },
         {
           "name": "Révisions",
@@ -4312,8 +4737,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 251.11538461538453,
-              "color": "hsl(251.1,100%,60%)"
+              "hue": 283.5153846153845,
+              "color": "hsl(283.5,100%,56%)"
             },
             {
               "name": "TD",
@@ -4336,8 +4761,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 303.1153846153845,
-              "color": "hsl(303.1,100%,56%)"
+              "hue": 335.5153846153845,
+              "color": "hsl(335.5,100%,56%)"
             }
           ],
           "files": [],
@@ -4965,8 +5390,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 251.11538461538453,
-          "color": "hsl(251.1,100%,60%)"
+          "hue": 283.5153846153845,
+          "color": "hsl(283.5,100%,56%)"
         },
         {
           "name": "Séries entières",
@@ -4989,8 +5414,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 336.1153846153845,
-              "color": "hsl(336.1,100%,56%)"
+              "hue": 354.71538461538455,
+              "color": "hsl(354.7,100%,56%)"
             },
             {
               "name": "TD",
@@ -5008,8 +5433,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 28.115384615384528,
-              "color": "hsl(28.1,100%,56%)"
+              "hue": 46.71538461538455,
+              "color": "hsl(46.7,100%,50%)"
             }
           ],
           "files": [],
@@ -5555,8 +5980,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 336.1153846153845,
-          "color": "hsl(336.1,100%,56%)"
+          "hue": 354.71538461538455,
+          "color": "hsl(354.7,100%,56%)"
         },
         {
           "name": "Suites de fonctions",
@@ -5579,8 +6004,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 61.11538461538453,
-              "color": "hsl(61.1,100%,50%)"
+              "hue": 227.11538461538453,
+              "color": "hsl(227.1,100%,60%)"
             },
             {
               "name": "TD",
@@ -5598,8 +6023,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 113.11538461538453,
-              "color": "hsl(113.1,100%,56%)"
+              "hue": 279.1153846153845,
+              "color": "hsl(279.1,100%,60%)"
             }
           ],
           "files": [],
@@ -6065,8 +6490,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 61.11538461538453,
-          "color": "hsl(61.1,100%,50%)"
+          "hue": 227.11538461538453,
+          "color": "hsl(227.1,100%,60%)"
         }
       ],
       "files": [],
@@ -10487,6 +10912,326 @@
           "color": "hsl(134.3,100%,56%)"
         },
         {
+          "name": "Oscillateurs Relax",
+          "path": "Physique/Oscillateurs Relax",
+          "description": "",
+          "children": [
+            {
+              "name": "Cours",
+              "path": "Physique/Oscillateurs Relax/Cours",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "20_Oscillateurs_de_relaxation.pdf",
+                  "path": "Physique/Oscillateurs%20Relax/Cours/20_Oscillateurs_de_relaxation.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 182.8296703296703,
+              "color": "hsl(182.8,100%,60%)"
+            },
+            {
+              "name": "TD",
+              "path": "Physique/Oscillateurs Relax/TD",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "TD16_Oscillateurs_de_relaxation.pdf",
+                  "path": "Physique/Oscillateurs%20Relax/TD/TD16_Oscillateurs_de_relaxation.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 234.8296703296703,
+              "color": "hsl(234.8,100%,60%)"
+            }
+          ],
+          "files": [],
+          "questions": [
+            {
+              "type": "Question",
+              "enonce": "Caractéristique statique de l'ALI : gain, saturation, modèle de l'ALI idéal de gain infini. Que vaut $s$ selon le signe de $\\varepsilon$ ?",
+              "reponse": "$\\varepsilon=V_+-V_-$. Zone linéaire de pente $A_0\\approx2\\times10^5$ (intervalle en $\\varepsilon$ très réduit), puis saturation en $\\pm V_{sat}$. Modèle de gain infini : régime linéaire seulement si $\\varepsilon=0$ ; sinon $s=+V_{sat}$ si $\\varepsilon>0$ et $s=-V_{sat}$ si $\\varepsilon<0$. Impédance d'entrée infinie : courants de polarisation nuls."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comparateur simple (ALI sans rétroaction, $E_{ref}$ sur $V_-$, $e$ sur $V_+$) : fonctionnement. A-t-on une fonction de transfert ?",
+              "reponse": "Pas de rétroaction négative : ALI saturé. $e>E_{ref}\\Rightarrow\\varepsilon>0\\Rightarrow s=+V_{sat}$ ; $e<E_{ref}\\Rightarrow s=-V_{sat}$. Montage non linéaire : parler de fonction de transfert n'a pas de sens."
+            },
+            {
+              "type": "Question",
+              "enonce": "Deux inconvénients du comparateur simple. Que résout le comparateur à hystérésis ?",
+              "reponse": "(1) Si $e\\approx E_{ref}$, le bruit provoque des basculements parasites (rebonds). (2) Le slew-rate (quelques V/µs) limite la vitesse de basculement (vrai pour tout montage à ALI). L'hystérésis résout (1) : deux seuils distincts, le bruit ne fait plus rebasculer. Le slew-rate reste."
+            },
+            {
+              "type": "Question",
+              "enonce": "Méthode générale de tracé de la caractéristique d'un comparateur à hystérésis.",
+              "reponse": "1) Supposer $s=+V_{sat}$ ; 2) exprimer $\\varepsilon$ ; 3) trouver l'intervalle de $e$ où $\\varepsilon>0$ (condition pour y rester) ; 4) refaire avec $s=-V_{sat}$ (condition $\\varepsilon<0$) ; 5) tracer le cycle orienté. Le basculement a lieu quand la condition de maintien cesse d'être vérifiée."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comparateur à hystérésis non inverseur ($e$ en série avec $R_1$ vers $V_+$, $R_2$ de la sortie vers $V_+$, $V_-=0$) : établir les seuils et le cycle.",
+              "reponse": "Loi des nœuds en $V_+$ : $\\frac{e-V_+}{R_1}=\\frac{V_+-s}{R_2}$ donc $V_+=\\frac{R_2e+R_1s}{R_1+R_2}$ et $\\varepsilon=V_+$.\n$s=+V_{sat}$ : maintenu si $\\varepsilon>0\\iff e>-\\frac{R_1}{R_2}V_{sat}$. $s=-V_{sat}$ : maintenu si $e<+\\frac{R_1}{R_2}V_{sat}$.\nCycle : depuis $s=+V_{sat}$, on bascule à $-V_{sat}$ quand $e$ passe sous $-\\frac{R_1}{R_2}V_{sat}$ ; depuis $-V_{sat}$, on bascule à $+V_{sat}$ quand $e$ dépasse $+\\frac{R_1}{R_2}V_{sat}$. Largeur du cycle $2\\frac{R_1}{R_2}V_{sat}$. Sens de parcours : non inverseur ($s$ croît avec $e$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comparateur à hystérésis inverseur ($e$ sur $V_-$, $R_1$ de $V_+$ à la masse, $R_2$ de la sortie à $V_+$) : établir seuils et cycle.",
+              "reponse": "$V_+$ par la loi des nœuds : $-\\frac{V_+}{R_1}=\\frac{V_+-s}{R_2}\\Rightarrow V_+=\\frac{R_1}{R_1+R_2}s=\\beta s$ avec $\\beta=\\frac{R_1}{R_1+R_2}$ ; $V_-=e$, $\\varepsilon=\\beta s-e$.\n$s=+V_{sat}$ : maintenu si $\\varepsilon>0\\iff e<\\beta V_{sat}$. $s=-V_{sat}$ : maintenu si $e>-\\beta V_{sat}$.\nSeuils $\\pm\\beta V_{sat}$, largeur $2\\beta V_{sat}$. Cycle parcouru dans l'autre sens (inverseur : $s$ décroît quand $e$ croît)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Effet mémoire : que signifie-t-il que « pour $e\\in[-\\frac{R_1}{R_2}V_{sat},\\frac{R_1}{R_2}V_{sat}]$ la sortie a deux valeurs possibles » ?",
+              "reponse": "Dans cet intervalle la sortie dépend du passé : $s=+V_{sat}$ si on vient de valeurs de $e$ supérieures, $s=-V_{sat}$ si on vient d'inférieures. C'est l'hystérésis (effet mémoire)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Attention aux deux définitions de $\\beta$ : comparer comparateur inverseur et oscillateur de Schmitt.",
+              "reponse": "Comparateur inverseur : $\\beta=\\frac{R_1}{R_1+R_2}$. Dans l'étude de l'oscillateur à trigger de Schmitt (comparateur non inverseur), le polycopié pose $\\beta=\\frac{R_1}{R_2}$ (seuils $\\pm\\frac{R_1}{R_2}V_{sat}$). Toujours redéfinir $\\beta$ avant de l'utiliser."
+            },
+            {
+              "type": "Question",
+              "enonce": "Application : $R_1=10\\ \\mathrm{k\\Omega}$, $R_2=30\\ \\mathrm{k\\Omega}$, $V_{sat}=15$ V. Seuils des deux comparateurs à hystérésis.",
+              "reponse": "Non inverseur : $\\pm\\frac{R_1}{R_2}V_{sat}=\\pm5$ V (largeur $10$ V). Inverseur : $\\beta=\\frac{10}{40}=0{,}25$, seuils $\\pm3{,}75$ V (largeur $7{,}5$ V)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Définition d'un oscillateur de relaxation et structure usuelle en électronique. Signaux obtenus.",
+              "reponse": "Oscillateur réalisant par application puis relâchement brutal périodique d'une contrainte. Structure : bouclage d'un comparateur à hystérésis et d'un intégrateur. Le comparateur délivre un créneau entre $\\pm V_{sat}$ ; l'intégrateur délivre un signal triangulaire."
+            },
+            {
+              "type": "Question",
+              "enonce": "Intégrateur à ALI (R en entrée, C en contre-réaction) : établir $v(t)=-\\frac1\\tau\\int u\\,dt$.",
+              "reponse": "ALI idéal, linéaire, $V_-=V_+=0$. Loi des nœuds en $V_-$ : $\\frac uR=-C\\frac{dv}{dt}$ (courant dans $R$ égal au courant dans $C$, orienté vers la sortie). Soit $\\frac{dv}{dt}=-\\frac u{RC}$, $v=-\\frac1\\tau\\int u\\,dt$ avec $\\tau=RC$. En Laplace : $V(p)=-\\frac1{RC}\\frac{U(p)}p$. La tension $v$ est continue (tension aux bornes de $C$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Expliquer qualitativement les oscillations de l'oscillateur à trigger de Schmitt (séquences de fonctionnement).",
+              "reponse": "Comparateur non inverseur à seuils $\\pm\\beta V_{sat}$ ($\\beta=\\frac{R_1}{R_2}$) bouclé sur un intégrateur. Si $u=+V_{sat}$ : $v=-\\frac{V_{sat}}\\tau t+cste$ décroît ; quand $v<-\\beta V_{sat}$, $u$ bascule à $-V_{sat}$. Alors $v=+\\frac{V_{sat}}\\tau t+cste$ croît ; quand $v>\\beta V_{sat}$, $u$ bascule à $+V_{sat}$. $v$ reste continue : triangle entre $\\pm\\beta V_{sat}$ ; $u$ : créneau $\\pm V_{sat}$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi le comparateur à hystérésis inverseur ne convient-il pas directement dans l'oscillateur de Schmitt ? Comment corriger ?",
+              "reponse": "Il faut que $u=+V_{sat}$ (donc $v$ décroissante) fasse basculer vers $-V_{sat}$ quand $v$ descend. Un inverseur bascule vers $-V_{sat}$ quand l'entrée monte au-dessus de $\\beta V_{sat}$ : avec $v$ décroissante il ne bascule jamais (le montage reste bloqué). Corrigé en ajoutant un inverseur de gain $-1$ dans la boucle (ou en utilisant le non inverseur)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Établir la période de l'oscillateur à trigger de Schmitt : $T=4\\beta\\tau=\\frac{4R_1RC}{R_2}$.",
+              "reponse": "À $t=0$, $u$ bascule à $+V_{sat}$, $v(0)=\\beta V_{sat}$ : $v(t)=V_{sat}\\left(\\beta-\\frac t\\tau\\right)$. Basculement quand $v\\left(\\frac T2\\right)=-\\beta V_{sat}$ : $\\beta-\\frac T{2\\tau}=-\\beta$, soit $\\frac T{2\\tau}=2\\beta$. Donc $T=4\\beta\\tau=\\frac{4R_1RC}{R_2}$ (indépendante de $V_{sat}$ : la pente et l'amplitude sont toutes deux proportionnelles à $V_{sat}$)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Amplitude, pente et fréquence du triangle de l'oscillateur de Schmitt. Application : $R_1=10$ k$\\Omega$, $R_2=20$ k$\\Omega$, $R=10$ k$\\Omega$, $C=10$ nF, $V_{sat}=15$ V.",
+              "reponse": "Triangle d'amplitude $\\beta V_{sat}$ (crête à crête $2\\beta V_{sat}$), pente $\\pm\\frac{V_{sat}}\\tau$. $\\beta=\\frac12$, $\\tau=RC=10^{-4}$ s, $T=4\\beta\\tau=2\\times10^{-4}$ s, $f=5$ kHz, amplitude $7{,}5$ V, pente $1{,}5\\times10^5$ V/s."
+            },
+            {
+              "type": "Question",
+              "enonce": "Comment régler la fréquence et l'amplitude indépendamment ?",
+              "reponse": "Amplitude du triangle : $\\beta V_{sat}=\\frac{R_1}{R_2}V_{sat}$ (réglée par $R_1/R_2$). Fréquence : $f=\\frac{R_2}{4R_1RC}$ ; à $\\frac{R_1}{R_2}$ fixé (donc amplitude fixée), on règle $f$ par $RC$. Pour changer $f$ sans toucher à l'amplitude : modifier $R$ (ou $C$) seulement."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi la période est-elle indépendante de $V_{sat}$ ? Que se passe-t-il si les tensions de saturation ne sont pas symétriques ($+V_1,-V_2$) ?",
+              "reponse": "Les seuils sont proportionnels à $V_{sat}$ et la pente aussi : le temps pour parcourir l'intervalle ne dépend pas de $V_{sat}$. Asymétrie : seuils $-\\frac{R_1}{R_2}V_1$ et $+\\frac{R_1}{R_2}V_2$ ; durée à $+V_1$ : $t_1=\\frac{R_1}{R_2}\\tau\\frac{V_1+V_2}{V_1}$, à $-V_2$ : $t_2=\\frac{R_1}{R_2}\\tau\\frac{V_1+V_2}{V_2}$ : le signal n'est plus symétrique, rapport cyclique $\\frac{t_1}T=\\frac{V_2}{V_1+V_2}\\ne\\frac12$."
+            },
+            {
+              "type": "Question",
+              "enonce": "Rôle du slew-rate dans un oscillateur de relaxation. Effet sur la fréquence maximale.",
+              "reponse": "Le basculement de $u$ n'est pas instantané (quelques V/µs) : les fronts du créneau sont des rampes, ce qui allonge la période (temps de basculement ajouté à chaque demi-période). À haute fréquence les durées de basculement deviennent comparables à $\\frac T2$ : le créneau se déforme et le signal tend vers un triangle/sinusoïde ; la fréquence est donc limitée. Ordre de grandeur : pour une excursion de $2V_{sat}=30$ V et un slew-rate de $0{,}5$ V/µs (ALI de type 741), un basculement dure $\\approx60$ µs : l'approximation de basculement instantané n'est valable que si $\\frac T2\\gg60$ µs, soit $f$ de l'ordre de quelques kHz au plus."
+            },
+            {
+              "type": "Question",
+              "enonce": "(Hors polycopié, classique) Multivibrateur astable à un ALI : $R$ et $C$ sur $V_-$, diviseur $R_1,R_2$ sur $V_+$. Établir la période.",
+              "reponse": "$V_+=\\pm\\beta V_{sat}$ avec $\\beta=\\frac{R_1}{R_1+R_2}$, $V_-=v_C$ (charge de $C$ par $R$ vers $s$). Pour $s=+V_{sat}$ : $v_C=V_{sat}-(V_{sat}+\\beta V_{sat})e^{-t/\\tau}$ en partant de $-\\beta V_{sat}$, basculement quand $v_C=\\beta V_{sat}$ : $e^{-t/\\tau}=\\frac{1-\\beta}{1+\\beta}$, $t=\\tau\\ln\\frac{1+\\beta}{1-\\beta}$. Période $T=2RC\\ln\\frac{1+\\beta}{1-\\beta}$. Pour $R_1=R_2$, $\\beta=\\frac12$ : $T=2RC\\ln3\\approx2{,}2RC$. Ici $v_C$ est exponentiel (pas triangle)."
+            },
+            {
+              "type": "Question",
+              "enonce": "Différence entre l'oscillateur de relaxation et un oscillateur quasi-sinusoïdal (Wien).",
+              "reponse": "Relaxation : fonctionnement saturé, non linéaire, signaux créneau + triangle, fréquence fixée par $RC$ et les seuils, apparition des oscillations sans condition de démarrage. Sinusoïdal (Wien) : ALI en régime linéaire bouclé, oscillation à la pulsation $\\omega_0$ du filtre, condition de démarrage $A\\ge3$, signal quasi-sinusoïdal."
+            },
+            {
+              "type": "Question",
+              "enonce": "Pourquoi un oscillateur de relaxation oscille-t-il toujours (pas de condition de démarrage) ?",
+              "reponse": "Le comparateur à hystérésis n'a pas de point d'équilibre stable : si $u=+V_{sat}$, $v$ décroît donc atteint nécessairement le seuil bas ; l'état « $v=0$ » n'est pas stable car le comparateur est saturé. Le système est forcé de parcourir le cycle."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le comparateur simple a une fonction de transfert. »",
+              "reponse": "Faux : ALI saturé, montage non linéaire."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Dans le comparateur à hystérésis, la rétroaction est sur la borne inverseuse. »",
+              "reponse": "Faux : rétroaction sur la borne non inverseuse (positive), donc régime saturé."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Dans l'oscillateur de Schmitt, la tension $v$ de l'intégrateur est discontinue lors du basculement. »",
+              "reponse": "Faux : $v$ est la tension aux bornes de $C$, continue. C'est $u$ qui est discontinue."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Si on double $V_{sat}$, la période de l'oscillateur de Schmitt est doublée. »",
+              "reponse": "Faux : $T=\\frac{4R_1RC}{R_2}$ ne dépend pas de $V_{sat}$ ; seule l'amplitude double."
+            },
+            {
+              "type": "Question",
+              "enonce": "VRAI/FAUX : « Le triangle $v(t)$ est compris entre $-V_{sat}$ et $+V_{sat}$. »",
+              "reponse": "Faux : entre $-\\beta V_{sat}$ et $+\\beta V_{sat}$ (seuils du comparateur), avec $\\beta=\\frac{R_1}{R_2}$ ; $\\pm V_{sat}$ est la plage du créneau $u$."
+            }
+          ],
+          "questionSets": [
+            {
+              "file": "questions_oscillateurs_relaxation.json",
+              "label": "oscillateurs_relaxation",
+              "items": [
+                {
+                  "type": "Question",
+                  "enonce": "Caractéristique statique de l'ALI : gain, saturation, modèle de l'ALI idéal de gain infini. Que vaut $s$ selon le signe de $\\varepsilon$ ?",
+                  "reponse": "$\\varepsilon=V_+-V_-$. Zone linéaire de pente $A_0\\approx2\\times10^5$ (intervalle en $\\varepsilon$ très réduit), puis saturation en $\\pm V_{sat}$. Modèle de gain infini : régime linéaire seulement si $\\varepsilon=0$ ; sinon $s=+V_{sat}$ si $\\varepsilon>0$ et $s=-V_{sat}$ si $\\varepsilon<0$. Impédance d'entrée infinie : courants de polarisation nuls."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comparateur simple (ALI sans rétroaction, $E_{ref}$ sur $V_-$, $e$ sur $V_+$) : fonctionnement. A-t-on une fonction de transfert ?",
+                  "reponse": "Pas de rétroaction négative : ALI saturé. $e>E_{ref}\\Rightarrow\\varepsilon>0\\Rightarrow s=+V_{sat}$ ; $e<E_{ref}\\Rightarrow s=-V_{sat}$. Montage non linéaire : parler de fonction de transfert n'a pas de sens."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Deux inconvénients du comparateur simple. Que résout le comparateur à hystérésis ?",
+                  "reponse": "(1) Si $e\\approx E_{ref}$, le bruit provoque des basculements parasites (rebonds). (2) Le slew-rate (quelques V/µs) limite la vitesse de basculement (vrai pour tout montage à ALI). L'hystérésis résout (1) : deux seuils distincts, le bruit ne fait plus rebasculer. Le slew-rate reste."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Méthode générale de tracé de la caractéristique d'un comparateur à hystérésis.",
+                  "reponse": "1) Supposer $s=+V_{sat}$ ; 2) exprimer $\\varepsilon$ ; 3) trouver l'intervalle de $e$ où $\\varepsilon>0$ (condition pour y rester) ; 4) refaire avec $s=-V_{sat}$ (condition $\\varepsilon<0$) ; 5) tracer le cycle orienté. Le basculement a lieu quand la condition de maintien cesse d'être vérifiée."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comparateur à hystérésis non inverseur ($e$ en série avec $R_1$ vers $V_+$, $R_2$ de la sortie vers $V_+$, $V_-=0$) : établir les seuils et le cycle.",
+                  "reponse": "Loi des nœuds en $V_+$ : $\\frac{e-V_+}{R_1}=\\frac{V_+-s}{R_2}$ donc $V_+=\\frac{R_2e+R_1s}{R_1+R_2}$ et $\\varepsilon=V_+$.\n$s=+V_{sat}$ : maintenu si $\\varepsilon>0\\iff e>-\\frac{R_1}{R_2}V_{sat}$. $s=-V_{sat}$ : maintenu si $e<+\\frac{R_1}{R_2}V_{sat}$.\nCycle : depuis $s=+V_{sat}$, on bascule à $-V_{sat}$ quand $e$ passe sous $-\\frac{R_1}{R_2}V_{sat}$ ; depuis $-V_{sat}$, on bascule à $+V_{sat}$ quand $e$ dépasse $+\\frac{R_1}{R_2}V_{sat}$. Largeur du cycle $2\\frac{R_1}{R_2}V_{sat}$. Sens de parcours : non inverseur ($s$ croît avec $e$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comparateur à hystérésis inverseur ($e$ sur $V_-$, $R_1$ de $V_+$ à la masse, $R_2$ de la sortie à $V_+$) : établir seuils et cycle.",
+                  "reponse": "$V_+$ par la loi des nœuds : $-\\frac{V_+}{R_1}=\\frac{V_+-s}{R_2}\\Rightarrow V_+=\\frac{R_1}{R_1+R_2}s=\\beta s$ avec $\\beta=\\frac{R_1}{R_1+R_2}$ ; $V_-=e$, $\\varepsilon=\\beta s-e$.\n$s=+V_{sat}$ : maintenu si $\\varepsilon>0\\iff e<\\beta V_{sat}$. $s=-V_{sat}$ : maintenu si $e>-\\beta V_{sat}$.\nSeuils $\\pm\\beta V_{sat}$, largeur $2\\beta V_{sat}$. Cycle parcouru dans l'autre sens (inverseur : $s$ décroît quand $e$ croît)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Effet mémoire : que signifie-t-il que « pour $e\\in[-\\frac{R_1}{R_2}V_{sat},\\frac{R_1}{R_2}V_{sat}]$ la sortie a deux valeurs possibles » ?",
+                  "reponse": "Dans cet intervalle la sortie dépend du passé : $s=+V_{sat}$ si on vient de valeurs de $e$ supérieures, $s=-V_{sat}$ si on vient d'inférieures. C'est l'hystérésis (effet mémoire)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Attention aux deux définitions de $\\beta$ : comparer comparateur inverseur et oscillateur de Schmitt.",
+                  "reponse": "Comparateur inverseur : $\\beta=\\frac{R_1}{R_1+R_2}$. Dans l'étude de l'oscillateur à trigger de Schmitt (comparateur non inverseur), le polycopié pose $\\beta=\\frac{R_1}{R_2}$ (seuils $\\pm\\frac{R_1}{R_2}V_{sat}$). Toujours redéfinir $\\beta$ avant de l'utiliser."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Application : $R_1=10\\ \\mathrm{k\\Omega}$, $R_2=30\\ \\mathrm{k\\Omega}$, $V_{sat}=15$ V. Seuils des deux comparateurs à hystérésis.",
+                  "reponse": "Non inverseur : $\\pm\\frac{R_1}{R_2}V_{sat}=\\pm5$ V (largeur $10$ V). Inverseur : $\\beta=\\frac{10}{40}=0{,}25$, seuils $\\pm3{,}75$ V (largeur $7{,}5$ V)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Définition d'un oscillateur de relaxation et structure usuelle en électronique. Signaux obtenus.",
+                  "reponse": "Oscillateur réalisant par application puis relâchement brutal périodique d'une contrainte. Structure : bouclage d'un comparateur à hystérésis et d'un intégrateur. Le comparateur délivre un créneau entre $\\pm V_{sat}$ ; l'intégrateur délivre un signal triangulaire."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Intégrateur à ALI (R en entrée, C en contre-réaction) : établir $v(t)=-\\frac1\\tau\\int u\\,dt$.",
+                  "reponse": "ALI idéal, linéaire, $V_-=V_+=0$. Loi des nœuds en $V_-$ : $\\frac uR=-C\\frac{dv}{dt}$ (courant dans $R$ égal au courant dans $C$, orienté vers la sortie). Soit $\\frac{dv}{dt}=-\\frac u{RC}$, $v=-\\frac1\\tau\\int u\\,dt$ avec $\\tau=RC$. En Laplace : $V(p)=-\\frac1{RC}\\frac{U(p)}p$. La tension $v$ est continue (tension aux bornes de $C$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Expliquer qualitativement les oscillations de l'oscillateur à trigger de Schmitt (séquences de fonctionnement).",
+                  "reponse": "Comparateur non inverseur à seuils $\\pm\\beta V_{sat}$ ($\\beta=\\frac{R_1}{R_2}$) bouclé sur un intégrateur. Si $u=+V_{sat}$ : $v=-\\frac{V_{sat}}\\tau t+cste$ décroît ; quand $v<-\\beta V_{sat}$, $u$ bascule à $-V_{sat}$. Alors $v=+\\frac{V_{sat}}\\tau t+cste$ croît ; quand $v>\\beta V_{sat}$, $u$ bascule à $+V_{sat}$. $v$ reste continue : triangle entre $\\pm\\beta V_{sat}$ ; $u$ : créneau $\\pm V_{sat}$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi le comparateur à hystérésis inverseur ne convient-il pas directement dans l'oscillateur de Schmitt ? Comment corriger ?",
+                  "reponse": "Il faut que $u=+V_{sat}$ (donc $v$ décroissante) fasse basculer vers $-V_{sat}$ quand $v$ descend. Un inverseur bascule vers $-V_{sat}$ quand l'entrée monte au-dessus de $\\beta V_{sat}$ : avec $v$ décroissante il ne bascule jamais (le montage reste bloqué). Corrigé en ajoutant un inverseur de gain $-1$ dans la boucle (ou en utilisant le non inverseur)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Établir la période de l'oscillateur à trigger de Schmitt : $T=4\\beta\\tau=\\frac{4R_1RC}{R_2}$.",
+                  "reponse": "À $t=0$, $u$ bascule à $+V_{sat}$, $v(0)=\\beta V_{sat}$ : $v(t)=V_{sat}\\left(\\beta-\\frac t\\tau\\right)$. Basculement quand $v\\left(\\frac T2\\right)=-\\beta V_{sat}$ : $\\beta-\\frac T{2\\tau}=-\\beta$, soit $\\frac T{2\\tau}=2\\beta$. Donc $T=4\\beta\\tau=\\frac{4R_1RC}{R_2}$ (indépendante de $V_{sat}$ : la pente et l'amplitude sont toutes deux proportionnelles à $V_{sat}$)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Amplitude, pente et fréquence du triangle de l'oscillateur de Schmitt. Application : $R_1=10$ k$\\Omega$, $R_2=20$ k$\\Omega$, $R=10$ k$\\Omega$, $C=10$ nF, $V_{sat}=15$ V.",
+                  "reponse": "Triangle d'amplitude $\\beta V_{sat}$ (crête à crête $2\\beta V_{sat}$), pente $\\pm\\frac{V_{sat}}\\tau$. $\\beta=\\frac12$, $\\tau=RC=10^{-4}$ s, $T=4\\beta\\tau=2\\times10^{-4}$ s, $f=5$ kHz, amplitude $7{,}5$ V, pente $1{,}5\\times10^5$ V/s."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Comment régler la fréquence et l'amplitude indépendamment ?",
+                  "reponse": "Amplitude du triangle : $\\beta V_{sat}=\\frac{R_1}{R_2}V_{sat}$ (réglée par $R_1/R_2$). Fréquence : $f=\\frac{R_2}{4R_1RC}$ ; à $\\frac{R_1}{R_2}$ fixé (donc amplitude fixée), on règle $f$ par $RC$. Pour changer $f$ sans toucher à l'amplitude : modifier $R$ (ou $C$) seulement."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi la période est-elle indépendante de $V_{sat}$ ? Que se passe-t-il si les tensions de saturation ne sont pas symétriques ($+V_1,-V_2$) ?",
+                  "reponse": "Les seuils sont proportionnels à $V_{sat}$ et la pente aussi : le temps pour parcourir l'intervalle ne dépend pas de $V_{sat}$. Asymétrie : seuils $-\\frac{R_1}{R_2}V_1$ et $+\\frac{R_1}{R_2}V_2$ ; durée à $+V_1$ : $t_1=\\frac{R_1}{R_2}\\tau\\frac{V_1+V_2}{V_1}$, à $-V_2$ : $t_2=\\frac{R_1}{R_2}\\tau\\frac{V_1+V_2}{V_2}$ : le signal n'est plus symétrique, rapport cyclique $\\frac{t_1}T=\\frac{V_2}{V_1+V_2}\\ne\\frac12$."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Rôle du slew-rate dans un oscillateur de relaxation. Effet sur la fréquence maximale.",
+                  "reponse": "Le basculement de $u$ n'est pas instantané (quelques V/µs) : les fronts du créneau sont des rampes, ce qui allonge la période (temps de basculement ajouté à chaque demi-période). À haute fréquence les durées de basculement deviennent comparables à $\\frac T2$ : le créneau se déforme et le signal tend vers un triangle/sinusoïde ; la fréquence est donc limitée. Ordre de grandeur : pour une excursion de $2V_{sat}=30$ V et un slew-rate de $0{,}5$ V/µs (ALI de type 741), un basculement dure $\\approx60$ µs : l'approximation de basculement instantané n'est valable que si $\\frac T2\\gg60$ µs, soit $f$ de l'ordre de quelques kHz au plus."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "(Hors polycopié, classique) Multivibrateur astable à un ALI : $R$ et $C$ sur $V_-$, diviseur $R_1,R_2$ sur $V_+$. Établir la période.",
+                  "reponse": "$V_+=\\pm\\beta V_{sat}$ avec $\\beta=\\frac{R_1}{R_1+R_2}$, $V_-=v_C$ (charge de $C$ par $R$ vers $s$). Pour $s=+V_{sat}$ : $v_C=V_{sat}-(V_{sat}+\\beta V_{sat})e^{-t/\\tau}$ en partant de $-\\beta V_{sat}$, basculement quand $v_C=\\beta V_{sat}$ : $e^{-t/\\tau}=\\frac{1-\\beta}{1+\\beta}$, $t=\\tau\\ln\\frac{1+\\beta}{1-\\beta}$. Période $T=2RC\\ln\\frac{1+\\beta}{1-\\beta}$. Pour $R_1=R_2$, $\\beta=\\frac12$ : $T=2RC\\ln3\\approx2{,}2RC$. Ici $v_C$ est exponentiel (pas triangle)."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Différence entre l'oscillateur de relaxation et un oscillateur quasi-sinusoïdal (Wien).",
+                  "reponse": "Relaxation : fonctionnement saturé, non linéaire, signaux créneau + triangle, fréquence fixée par $RC$ et les seuils, apparition des oscillations sans condition de démarrage. Sinusoïdal (Wien) : ALI en régime linéaire bouclé, oscillation à la pulsation $\\omega_0$ du filtre, condition de démarrage $A\\ge3$, signal quasi-sinusoïdal."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "Pourquoi un oscillateur de relaxation oscille-t-il toujours (pas de condition de démarrage) ?",
+                  "reponse": "Le comparateur à hystérésis n'a pas de point d'équilibre stable : si $u=+V_{sat}$, $v$ décroît donc atteint nécessairement le seuil bas ; l'état « $v=0$ » n'est pas stable car le comparateur est saturé. Le système est forcé de parcourir le cycle."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le comparateur simple a une fonction de transfert. »",
+                  "reponse": "Faux : ALI saturé, montage non linéaire."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Dans le comparateur à hystérésis, la rétroaction est sur la borne inverseuse. »",
+                  "reponse": "Faux : rétroaction sur la borne non inverseuse (positive), donc régime saturé."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Dans l'oscillateur de Schmitt, la tension $v$ de l'intégrateur est discontinue lors du basculement. »",
+                  "reponse": "Faux : $v$ est la tension aux bornes de $C$, continue. C'est $u$ qui est discontinue."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Si on double $V_{sat}$, la période de l'oscillateur de Schmitt est doublée. »",
+                  "reponse": "Faux : $T=\\frac{4R_1RC}{R_2}$ ne dépend pas de $V_{sat}$ ; seule l'amplitude double."
+                },
+                {
+                  "type": "Question",
+                  "enonce": "VRAI/FAUX : « Le triangle $v(t)$ est compris entre $-V_{sat}$ et $+V_{sat}$. »",
+                  "reponse": "Faux : entre $-\\beta V_{sat}$ et $+\\beta V_{sat}$ (seuils du comparateur), avec $\\beta=\\frac{R_1}{R_2}$ ; $\\pm V_{sat}$ est la plage du créneau $u$."
+                }
+              ]
+            }
+          ],
+          "hasQuestions": true,
+          "isAvantDernier": true,
+          "hue": 182.8296703296703,
+          "color": "hsl(182.8,100%,60%)"
+        },
+        {
           "name": "Puissance",
           "path": "Physique/Puissance",
           "description": "",
@@ -10507,8 +11252,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 182.8296703296703,
-              "color": "hsl(182.8,100%,60%)"
+              "hue": 234.8296703296702,
+              "color": "hsl(234.8,100%,60%)"
             },
             {
               "name": "TD",
@@ -10520,8 +11265,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 234.8296703296703,
-              "color": "hsl(234.8,100%,60%)"
+              "hue": 286.8296703296702,
+              "color": "hsl(286.8,100%,56%)"
             }
           ],
           "files": [
@@ -10853,8 +11598,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 182.8296703296703,
-          "color": "hsl(182.8,100%,60%)"
+          "hue": 234.8296703296702,
+          "color": "hsl(234.8,100%,60%)"
         },
         {
           "name": "révisions",
@@ -10892,8 +11637,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 234.8296703296702,
-              "color": "hsl(234.8,100%,60%)"
+              "hue": 134.25824175824164,
+              "color": "hsl(134.3,100%,56%)"
             },
             {
               "name": "TD",
@@ -10916,8 +11661,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 286.8296703296702,
-              "color": "hsl(286.8,100%,56%)"
+              "hue": 186.25824175824164,
+              "color": "hsl(186.3,100%,60%)"
             }
           ],
           "files": [],
@@ -11685,8 +12430,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 234.8296703296702,
-          "color": "hsl(234.8,100%,60%)"
+          "hue": 134.25824175824164,
+          "color": "hsl(134.3,100%,56%)"
         },
         {
           "name": "Transformateur",
@@ -11709,8 +12454,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 134.25824175824164,
-              "color": "hsl(134.3,100%,56%)"
+              "hue": 182.8296703296703,
+              "color": "hsl(182.8,100%,60%)"
             },
             {
               "name": "TD",
@@ -11728,8 +12473,8 @@
               "questionSets": [],
               "hasQuestions": false,
               "isAvantDernier": false,
-              "hue": 186.25824175824164,
-              "color": "hsl(186.3,100%,60%)"
+              "hue": 234.8296703296703,
+              "color": "hsl(234.8,100%,60%)"
             }
           ],
           "files": [],
@@ -12005,8 +12750,8 @@
           ],
           "hasQuestions": true,
           "isAvantDernier": true,
-          "hue": 134.25824175824164,
-          "color": "hsl(134.3,100%,56%)"
+          "hue": 182.8296703296703,
+          "color": "hsl(182.8,100%,60%)"
         }
       ],
       "files": [],
@@ -12290,6 +13035,44 @@
           "isAvantDernier": true,
           "hue": 159.11538461538453,
           "color": "hsl(159.1,100%,56%)"
+        },
+        {
+          "name": "Livres",
+          "path": "X SUP/Livres",
+          "description": "",
+          "children": [
+            {
+              "name": "J'intègre",
+              "path": "X SUP/Livres/J'intègre",
+              "description": "",
+              "children": [],
+              "files": [
+                {
+                  "name": "Maths.pdf",
+                  "path": "X%20SUP/Livres/J'int%C3%A8gre/Maths.pdf",
+                  "corrige": false
+                },
+                {
+                  "name": "Physique.pdf",
+                  "path": "X%20SUP/Livres/J'int%C3%A8gre/Physique.pdf",
+                  "corrige": false
+                }
+              ],
+              "questions": [],
+              "questionSets": [],
+              "hasQuestions": false,
+              "isAvantDernier": false,
+              "hue": 211.11538461538453,
+              "color": "hsl(211.1,100%,60%)"
+            }
+          ],
+          "files": [],
+          "questions": [],
+          "questionSets": [],
+          "hasQuestions": false,
+          "isAvantDernier": true,
+          "hue": 211.11538461538453,
+          "color": "hsl(211.1,100%,60%)"
         }
       ],
       "files": [

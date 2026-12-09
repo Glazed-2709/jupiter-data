@@ -1,0 +1,182 @@
+[
+  {
+    "type": "Question",
+    "enonce": "Quel est l'objet du chapitre « suites et séries d'intégrales » ? Dans quels cas les théorèmes de convergence uniforme/normale du chapitre « suites et séries de fonctions » ne suffisent-ils pas ?",
+    "reponse": "Calculer la limite d'une suite d'intégrales $I_n=\\int_If_n$ ou la somme d'une série $\\sum\\int_Iu_n$, c'est-à-dire intervertir limite (ou somme) et intégrale. Les théorèmes d'interversion de l'an dernier exigent l'intervalle $I$ segment et la convergence uniforme (ou normale). Dès que $I$ n'est pas un segment (intégrales impropres) ou que la convergence n'est pas uniforme, ils ne s'appliquent plus : d'où les théorèmes de convergence dominée et d'intégration terme à terme."
+  },
+  {
+    "type": "Question",
+    "enonce": "Énoncer le théorème de convergence dominée (suites) avec toutes ses hypothèses.",
+    "reponse": "Soit $(f_n)$ des fonctions continues par morceaux (cpm) à valeurs réelles ou complexes sur un intervalle $I$ telles que :\n1. $(f_n)$ converge simplement sur $I$ vers $f$ continue par morceaux ;\n2. HD : il existe $\\varphi$ intégrable sur $I$ avec $\\forall n,\\ \\forall t\\in I,\\ |f_n(t)|\\le\\varphi(t)$ ($\\varphi$ indépendante de $n$ : « y'a plus de $n$ »).\nAlors $f_n$ et $f$ sont intégrables sur $I$ et $\\lim_{n\\to+\\infty}\\int_If_n=\\int_If$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Remarques sur la convergence dominée : « pour tout $n$ », cas monotone, cas d'un segment.",
+    "reponse": "- « Pour tout $n$ » peut être remplacé par « à partir d'un certain rang ».\n- L'intégrabilité de $f_n$ et de $f$ découle de l'HD.\n- Si $(|f_n|)$ est décroissante en $n$ (à $t$ fixé) et les $f_n$ intégrables : $\\varphi=|f_0|$ convient. Si $(|f_n|)$ est croissante : $\\varphi=|f|=\\lim|f_n|$.\n- Si $I$ est un segment et les $f_n$ uniformément bornées (par une constante indépendante de $n$), l'HD est vérifiée ($\\varphi=$ constante).\n- C'est le plus puissant des théorèmes d'interversion et il n'exige que la convergence simple, mais la fonction dominante doit être intégrable et indépendante de $n$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Limite de $I_n=\\int_0^\\pi\\sin^nt\\,dt$.",
+    "reponse": "$f_n(t)=\\sin^nt$ : cpm sur $[0,\\pi]$ ; CVS vers $f$ avec $f(t)=0$ si $t\\ne\\frac\\pi2$ et $f(\\frac\\pi2)=1$ (cpm). Domination : $|f_n|\\le1$, constante intégrable sur le segment $[0,\\pi]$. Donc $\\lim I_n=\\int_0^\\pi f=0$.\nRemarque : la limite simple n'est pas continue, donc la convergence n'est pas uniforme : on ne pouvait pas utiliser les théorèmes de l'an dernier. (Équivalent par Wallis, hors cours : $I_n\\sim\\sqrt{2\\pi/n}$.)"
+  },
+  {
+    "type": "Question",
+    "enonce": "Limite de $I_n=\\int_0^{\\pi/4}\\tan^nx\\,dx$ et équivalent de $I_n$.",
+    "reponse": "Limite : $\\tan^nx\\to0$ sur $[0,\\frac\\pi4[$, $0\\le\\tan^nx\\le1$ sur le segment : $I_n\\to0$ (convergence dominée).\nÉquivalent : $I_n+I_{n+2}=\\int_0^{\\pi/4}\\tan^nx(1+\\tan^2x)dx=\\left[\\frac{\\tan^{n+1}x}{n+1}\\right]_0^{\\pi/4}=\\frac1{n+1}$. $(I_n)$ décroît (car $\\tan^{n+1}\\le\\tan^n$) : $2I_{n+2}\\le\\frac1{n+1}\\le2I_n$, d'où $I_n\\sim\\frac1{2n}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Limite de $I_n=\\int_0^{+\\infty}\\frac{dt}{(1+t^2)^n}$ ($n\\ge1$). Que remarquer sur la domination ? (équivalent hors cours.)",
+    "reponse": "$f_n(t)=(1+t^2)^{-n}$ : continue, CVS vers $f(t)=0$ si $t>0$, $f(0)=1$ (cpm). Domination : pour $t\\ge0$ et $n\\ge1$, $0\\le f_n(t)\\le\\frac1{1+t^2}=f_1(t)$ intégrable sur $[0,+\\infty[$ : la suite $(f_n(t))_n$ est décroissante à $t$ fixé donc $\\varphi=f_1$. Donc $I_n\\to\\int f=0$.\nÉquivalent (hors cours) : $t=\\frac u{\\sqrt n}$, $I_n\\sim\\frac1{\\sqrt n}\\int_0^\\infty e^{-u^2}du=\\frac{\\sqrt\\pi}{2\\sqrt n}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Limite de $I_n=\\int_0^{n}\\left(1+\\frac xn\\right)^ne^{-2x}dx$.",
+    "reponse": "Intervalle variable : poser $f_n(x)=\\left(1+\\frac xn\\right)^ne^{-2x}\\mathbb 1_{[0,n]}(x)$ sur $[0,+\\infty[$ (cpm). CVS : $\\left(1+\\frac xn\\right)^n\\to e^x$, donc $f_n(x)\\to e^{-x}$ (continue). Domination : $\\ln\\left(1+\\frac xn\\right)\\le\\frac xn$ donc $\\left(1+\\frac xn\\right)^n\\le e^x$ et $0\\le f_n(x)\\le e^{-x}$ intégrable. Donc $I_n\\to\\int_0^{+\\infty}e^{-x}dx=1$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Limite de $I_n=\\int_0^n\\left(1-\\frac tn\\right)^ndt$.",
+    "reponse": "$f_n(t)=\\left(1-\\frac tn\\right)^n$ si $t\\in[0,n]$, $0$ sinon (cpm sur $[0,+\\infty[$). CVS : pour $n\\ge t$, $f_n(t)=e^{n\\ln(1-t/n)}\\to e^{-t}$. Domination : $\\ln(1+x)\\le x$ ($x>-1$) donne $0\\le f_n(t)\\le e^{-t}$ intégrable. Donc $I_n\\to\\int_0^{+\\infty}e^{-t}dt=1$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calculer $\\lim_{n\\to+\\infty}\\int_{\\mathbb R}\\left(1+\\frac{t^2}n\\right)^{-n}dt$.",
+    "reponse": "$f_n(t)=\\left(1+\\frac{t^2}n\\right)^{-n}\\to e^{-t^2}$ (CVS, limite continue). Domination : Bernoulli $\\left(1+\\frac{t^2}n\\right)^n\\ge1+t^2$, donc $0<f_n(t)\\le\\frac1{1+t^2}$ intégrable sur $\\mathbb R$. Donc la limite vaut $\\int_{\\mathbb R}e^{-t^2}dt=\\sqrt\\pi$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Limite de $I_n=\\int_0^1t^n\\cos t\\,dt$ et de $I_n=\\int_0^{+\\infty}\\frac{e^{-nt}}{1+t}dt$ par encadrement.",
+    "reponse": "$|t^n\\cos t|\\le t^n$ donc $|I_n|\\le\\int_0^1t^n=\\frac1{n+1}\\to0$. Pour la seconde : $0\\le\\frac{e^{-nt}}{1+t}\\le e^{-nt}$ donc $0\\le I_n\\le\\int_0^\\infty e^{-nt}dt=\\frac1n\\to0$. L'encadrement (gendarmes) est la méthode la plus élémentaire quand il marche, sans domination."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer que l'hypothèse de domination ne peut pas être supprimée : exemples.",
+    "reponse": "- $f_n(t)=ne^{-nt}$ sur $[0,+\\infty[$ : $f_n(t)\\to0$ pour $t>0$ mais $\\int f_n=1\\not\\to0$. Pas de domination : $\\sup_n ne^{-nt}\\sim\\frac1{et}$, non intégrable en $0$.\n- $f_n=\\mathbb 1_{[n,n+1]}$ : CVS vers $0$, $\\int f_n=1$ ; $\\sup_nf_n=\\mathbb 1_{[0,+\\infty[}$ non intégrable.\nDans ces cas, des masses « s'échappent » (vers $t=0$ ou $+\\infty$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi utilise-t-on rarement le théorème d'interversion à convergence uniforme pour une suite d'intégrales (fiche méthode) ?",
+    "reponse": "La convergence uniforme s'obtient soit par majoration $\\|f_n-f\\|_\\infty\\le a_n\\to0$ (ce qui revient à un encadrement), soit en calculant $\\|f_n-f\\|_\\infty$ par les variations (plus lourd que la convergence dominée). En pratique, on emploie l'encadrement ou la convergence dominée."
+  },
+  {
+    "type": "Question",
+    "enonce": "Théorème d'intégration terme à terme sur un intervalle quelconque : énoncé et rôle des hypothèses. Est-ce une conséquence de la convergence dominée ?",
+    "reponse": "Soit $\\sum u_n$ une série de fonctions sur $I$ telle que : (1) chaque $u_n$ est cpm et intégrable sur $I$ ; (2) $\\sum u_n$ converge simplement et sa somme $f=\\sum_{n=0}^{+\\infty}u_n$ est cpm sur $I$ ; (3) la série numérique $\\sum\\int_I|u_n|$ converge. Alors $f$ est intégrable sur $I$ et $\\int_I\\sum_{n=0}^{+\\infty}u_n=\\sum_{n=0}^{+\\infty}\\int_Iu_n$.\nTrois hypothèses à vérifier. Ce n'est pas une conséquence directe de la convergence dominée. Les sommes peuvent commencer à $n_0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Calculer $\\int_0^1\\frac{\\ln t}{t-1}dt$.",
+    "reponse": "$\\frac{\\ln t}{t-1}=-\\ln t\\cdot\\frac1{1-t}=\\sum_{n\\ge0}u_n(t)$ avec $u_n(t)=-t^n\\ln t$ sur $]0,1[$. (1) $u_n$ continue ; $|u_n|\\le|\\ln t|$ intégrable ; (2) CVS vers $f$ continue ; (3) par IPP $\\int_0^1|u_n|=\\int_0^1-t^n\\ln t\\,dt=\\frac1{(n+1)^2}$, série convergente. Donc $\\int_0^1\\frac{\\ln t}{t-1}dt=\\sum_{n\\ge1}\\frac1{n^2}=\\frac{\\pi^2}6$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer que $\\int_0^{+\\infty}\\frac{\\sin(xt)}{\\operatorname{sh}t}dt=\\sum_{n=0}^{+\\infty}\\frac{2x}{(2n+1)^2+x^2}$ pour tout réel $x$.",
+    "reponse": "$\\frac1{\\operatorname{sh}t}=\\frac{2e^{-t}}{1-e^{-2t}}=2\\sum_{n\\ge0}e^{-(2n+1)t}$ ($t>0$). $u_n(t)=2\\sin(xt)e^{-(2n+1)t}$ : continue, intégrable sur $]0,+\\infty[$ ; la somme est $\\frac{\\sin(xt)}{\\operatorname{sh}t}$ continue. Série des $\\int|u_n|$ : $|\\sin(xt)|\\le|x|t$ donc $\\int_0^\\infty|u_n|\\le2|x|\\int_0^\\infty te^{-(2n+1)t}dt=\\frac{2|x|}{(2n+1)^2}$, terme général d'une série convergente. Enfin $\\int_0^\\infty\\sin(xt)e^{-(2n+1)t}dt=\\operatorname{Im}\\frac1{(2n+1)-ix}=\\frac x{(2n+1)^2+x^2}$, d'où le résultat."
+  },
+  {
+    "type": "Question",
+    "enonce": "Quand le théorème d'intégration terme à terme échoue (hypothèse 3), que faire ? Exemple : $\\sum\\frac{(-1)^n}{n+1}=\\ln2$.",
+    "reponse": "Si $\\sum\\int|u_n|$ diverge ou est difficile, appliquer la convergence dominée aux sommes partielles $S_n=\\sum_{k\\le n}u_k$. Exemple : $u_n(t)=(-t)^n$ sur $[0,1[$, $\\int_0^1|u_n|=\\frac1{n+1}$ diverge. $S_n(t)=\\frac{1-(-t)^{n+1}}{1+t}$ : continues, CVS vers $f(t)=\\frac1{1+t}$ ; domination $|S_n(t)|\\le\\frac2{1+t}=2f(t)$ intégrable sur $[0,1]$. Donc $\\int_0^1S_n\\to\\int_0^1\\frac{dt}{1+t}=\\ln2$, et $\\int_0^1S_n=\\sum_{k\\le n}\\frac{(-1)^k}{k+1}$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Définition de la fonction Γ : domaine de définition, relation fonctionnelle, valeur en les entiers.",
+    "reponse": "$\\Gamma(x)=\\int_0^{+\\infty}t^{x-1}e^{-t}dt$, définie pour $x>0$ (en $0$ : $t^{x-1}e^{-t}\\sim t^{x-1}$ intégrable ssi $x>0$ ; en $+\\infty$ : $t^{x-1}e^{-t}=o(t^{-2})$). IPP : $\\Gamma(x+1)=[-t^xe^{-t}]_0^\\infty+x\\int t^{x-1}e^{-t}=x\\Gamma(x)$. $\\Gamma(1)=1$ donc $\\Gamma(n+1)=n!$ par récurrence."
+  },
+  {
+    "type": "Question",
+    "enonce": "Étude d'une intégrale à paramètre $F(x)=\\int_If(x,t)dt$ : plan d'étude et rôle de la domination.",
+    "reponse": "1) Déterminer le domaine de définition $D$ : $f(x,\\cdot)$ cpm sur $I$ et intégrable. 2) Vérifier la continuité en $t$ à $x$ fixé, la continuité (ou la dérivabilité) en $x$ à $t$ fixé. 3) Hypothèse de domination : $\\exists\\varphi$ cpm intégrable sur $I$, $\\forall(x,t)\\in D\\times I,\\ |f(x,t)|\\le\\varphi(t)$, indépendante de $x$ (« y'a plus de $x$ »). Souvent impossible sur $D$ entier : domination locale sur tout segment $[\\alpha,\\beta]\\subset D$, avec $\\varphi_{\\alpha,\\beta}$ dépendant du segment. Sur un segment, on vise une constante (si $f$ est continue sur $[\\alpha,\\beta]\\times[a,b]$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Théorème de continuité sous le signe intégrale : énoncé complet.",
+    "reponse": "Hypothèses : (1) $\\forall x\\in D$, $f(x,\\cdot)$ cpm (et intégrable) sur $I$ ; (2) $\\forall t\\in I$, $f(\\cdot,t)$ continue sur $D$ ; (3) HD : $\\exists\\varphi$ cpm intégrable sur $I$, $\\forall(x,t)\\in D\\times I$, $|f(x,t)|\\le\\varphi(t)$. Alors $F$ est définie et continue sur $D$. L'intégrabilité de $f(x,\\cdot)$ découle de (3). On peut se contenter d'une domination locale (sur tout segment de $D$). Démonstration non exigible."
+  },
+  {
+    "type": "Question",
+    "enonce": "Pourquoi l'hypothèse de domination est-elle essentielle ? Étudier $F(x)=\\int_0^{+\\infty}xe^{-xt}dt$ sur $[0,+\\infty[$.",
+    "reponse": "$F(x)=1$ pour $x>0$ et $F(0)=0$ : définie sur $[0,+\\infty[$ mais discontinue en $0$. Chaque $x\\mapsto xe^{-xt}$ est continue, mais $\\sup_{x\\ge0}xe^{-xt}=\\frac1{et}$ (atteint en $x=\\frac1t$), non intégrable en $0$ : pas de domination (même locale en $0$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Étudier la continuité de $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$.",
+    "reponse": "Domaine : $f(x,t)=\\frac{e^{-xt}}{t^2}$ est intégrable sur $[1,+\\infty[$ ssi $x\\ge0$ (pour $x<0$ elle diverge). $D=[0,+\\infty[$. Continue en $x$ et en $t$. Domination : $|f(x,t)|\\le\\frac1{t^2}$ pour tout $x\\ge0$, intégrable sur $[1,+\\infty[$. Donc $F$ continue sur $[0,+\\infty[$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Théorème de convergence dominée à paramètre continu (limite en une borne $a$ de $D$) : énoncé. Application : $\\lim_{x\\to+\\infty}\\int_0^{+\\infty}e^{-xt}\\frac{\\sin t}tdt$.",
+    "reponse": "Hypothèses : (1) $\\forall t\\in I$, $f(x,t)\\to\\ell(t)$ quand $x\\to a$ ; (2) $f(x,\\cdot)$ et $\\ell$ cpm sur $I$ ; (3) HD : $\\varphi$ cpm intégrable, $|f(x,t)|\\le\\varphi(t)$ (au moins sur un intervalle de borne $a$ inclus dans $D$). Alors $\\ell$ intégrable et $\\int_If(x,t)dt\\to\\int_I\\ell(t)dt$ quand $x\\to a$ (preuve par caractérisation séquentielle).\nApplication : pour $t>0$, $e^{-xt}\\frac{\\sin t}t\\to0$ ($x\\to+\\infty$) ; pour $x\\ge1$, $\\left|e^{-xt}\\frac{\\sin t}t\\right|\\le e^{-t}$ ($|\\sin t|\\le t$) intégrable. Donc la limite vaut $0$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Théorème de dérivation sous le signe intégrale (classe $\\mathcal C^1$) : énoncé et remarques.",
+    "reponse": "Hypothèses : (1) $\\forall x\\in D$, $f(x,\\cdot)$ cpm et intégrable sur $I$ ; (2) $\\forall t\\in I$, $f(\\cdot,t)$ de classe $\\mathcal C^1$ sur $D$ ; (3) $\\forall x\\in D$, $\\frac{\\partial f}{\\partial x}(x,\\cdot)$ cpm sur $I$ ; (4) HD sur la dérivée : $\\exists\\psi$ cpm intégrable, $\\forall(x,t)$, $\\left|\\frac{\\partial f}{\\partial x}(x,t)\\right|\\le\\psi(t)$. Alors $F$ est $\\mathcal C^1$ sur $D$ et $F'(x)=\\int_I\\frac{\\partial f}{\\partial x}(x,t)dt$.\nRemarques : l'HD implique l'intégrabilité de $\\frac{\\partial f}{\\partial x}(x,\\cdot)$ ; en revanche l'intégrabilité de $f(x,\\cdot)$ elle-même est à établir ; domination locale suffisante."
+  },
+  {
+    "type": "Question",
+    "enonce": "Dérivation à l'ordre $n$ (classe $\\mathcal C^n$ et $\\mathcal C^\\infty$) : énoncé.",
+    "reponse": "Hypothèses : (1) $f(x,\\cdot)$ cpm et intégrable ; (2) $f(\\cdot,t)$ de classe $\\mathcal C^n$ ; (3) $\\forall k\\le n$, $\\frac{\\partial^kf}{\\partial x^k}(x,\\cdot)$ cpm et intégrable ; (4) HD seulement sur $\\frac{\\partial^nf}{\\partial x^n}$ : $\\left|\\frac{\\partial^nf}{\\partial x^n}(x,t)\\right|\\le\\psi(t)$ intégrable. Alors $F\\in\\mathcal C^n$ et $F^{(k)}(x)=\\int_I\\frac{\\partial^kf}{\\partial x^k}(x,t)dt$ pour $k\\le n$. Pour $\\mathcal C^\\infty$, on le fait pour tout $n$ (domination locale en général)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Montrer que $\\Gamma$ est de classe $\\mathcal C^\\infty$ sur $]0,+\\infty[$ et donner $\\Gamma^{(n)}$.",
+    "reponse": "$f(x,t)=t^{x-1}e^{-t}=e^{(x-1)\\ln t-t}$ ; $\\frac{\\partial^nf}{\\partial x^n}=(\\ln t)^nt^{x-1}e^{-t}$, continue en $x$ et $t$. Domination locale sur $[\\alpha,\\beta]\\subset]0,+\\infty[$ : $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$ donc $|\\partial_x^nf|\\le|\\ln t|^n(t^{\\alpha-1}+t^{\\beta-1})e^{-t}=\\varphi_{\\alpha,\\beta}(t)$, intégrable (en $0$ : $|\\ln t|^nt^{\\alpha-1}=o(t^{\\alpha/2-1})$, en $+\\infty$ : $e^{-t}$ l'emporte). Donc $\\Gamma\\in\\mathcal C^\\infty(]0,+\\infty[)$ et $\\Gamma^{(n)}(x)=\\int_0^{+\\infty}(\\ln t)^nt^{x-1}e^{-t}dt$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Étudier la classe de $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$ : $\\mathcal C^1$ sur quel domaine ? Pourquoi pas en $0$ ?",
+    "reponse": "$\\frac{\\partial f}{\\partial x}=-\\frac{e^{-xt}}t$. Sur $[a,+\\infty[$, $a>0$ : $\\left|\\frac{\\partial f}{\\partial x}\\right|\\le e^{-at}$ (car $\\frac1t\\le1$), intégrable : domination locale, donc $F\\in\\mathcal C^1(]0,+\\infty[)$. En $x=0$ : $\\frac{\\partial f}{\\partial x}(0,t)=-\\frac1t$ non intégrable sur $[1,+\\infty[$ : la dérivée n'existe pas sous forme intégrale et $F'(x)=-\\int_1^\\infty\\frac{e^{-xt}}tdt\\to-\\infty$ quand $x\\to0^+$ : $F$ n'est pas dérivable en $0$ (tangente verticale)."
+  },
+  {
+    "type": "Question",
+    "enonce": "Équation différentielle vérifiée par $F(x)=\\int_1^{+\\infty}\\frac{e^{-xt}}{t^2}dt$ sur $]0,+\\infty[$.",
+    "reponse": "IPP ($u=e^{-xt}$, $v=-\\frac1t$) : $F(x)=\\left[-\\frac{e^{-xt}}t\\right]_1^\\infty-x\\int_1^\\infty\\frac{e^{-xt}}tdt=e^{-x}-x\\int_1^\\infty\\frac{e^{-xt}}tdt$. Or $F'(x)=-\\int_1^\\infty\\frac{e^{-xt}}tdt$. Donc $F=e^{-x}+xF'$, soit $xF'-F=-e^{-x}$ sur $]0,+\\infty[$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Étudier $F(x)=\\int_0^1\\frac{\\cos(xt)}{1+t^2}dt$ : définition, classe, dérivée.",
+    "reponse": "$I=[0,1]$ segment, intégrale propre pour tout $x\\in\\mathbb R$. $f(x,t)=\\frac{\\cos(xt)}{1+t^2}$ est $\\mathcal C^\\infty$ en $x$ ; $\\left|\\frac{\\partial^kf}{\\partial x^k}\\right|\\le\\frac{t^k}{1+t^2}\\le1$ constante (domination par une constante sur un segment). Donc $F\\in\\mathcal C^\\infty(\\mathbb R)$ et $F'(x)=-\\int_0^1\\frac{t\\sin(xt)}{1+t^2}dt$."
+  },
+  {
+    "type": "Question",
+    "enonce": "Mnémotechnique « YAPLUDENNE » et « YAPLUDIX » : que signifient-ils ?",
+    "reponse": "« Y'a plus de $n$ » : dans la convergence dominée pour suites, la fonction dominante $\\varphi$ ne doit plus dépendre de $n$. « Y'a plus de $x$ » : dans les théorèmes à paramètre, $\\varphi$ (ou $\\psi$) ne doit plus dépendre de $x$ (sauf domination locale : elle ne dépend que du segment choisi). Dans les deux cas $\\varphi$ est cpm et intégrable."
+  },
+  {
+    "type": "Question",
+    "enonce": "Domination locale : pourquoi suffit-elle pour la continuité et le caractère $\\mathcal C^k$ ? Donner un exemple.",
+    "reponse": "La continuité et la dérivabilité sont des propriétés locales : si $F$ est continue (resp. $\\mathcal C^k$) sur chaque segment $[\\alpha,\\beta]\\subset D$, elle l'est sur $D$. Exemple : $\\Gamma$ sur $]0,+\\infty[$ : pas de domination globale, mais sur $[\\alpha,\\beta]$, $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$ fournit $\\varphi_{\\alpha,\\beta}$ intégrable."
+  },
+  {
+    "type": "Question",
+    "enonce": "Comment choisir la fonction dominante en pratique ? Méthode générale.",
+    "reponse": "1) Étudier d'abord l'intégrabilité à $x$ fixé : elle donne souvent la forme de $\\varphi$ (comportement en bornes impropres). 2) Majorer $|f(x,t)|$ uniformément en $x$ : sur un segment $[\\alpha,\\beta]$, remplacer $x$ par la valeur la plus défavorable (par exemple $t^{x-1}\\le t^{\\alpha-1}+t^{\\beta-1}$, $e^{-xt}\\le e^{-\\alpha t}$ pour $x\\ge\\alpha$). 3) Vérifier que $\\varphi$ est cpm et intégrable sur $I$. 4) Si la domination échoue en une borne de $D$, travailler sur les segments (domination locale) et étudier le bord séparément."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Pour appliquer la convergence dominée, la fonction dominante peut dépendre de $n$ si elle est intégrable. »",
+    "reponse": "Faux : $\\varphi$ doit être indépendante de $n$ (YAPLUDENNE), intégrable sur $I$. Sinon $f_n$ lui-même serait une dominante triviale et le théorème serait faux."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Si $f_n\\to f$ simplement et $\\int f_n\\to\\int f$ alors il y a domination. »",
+    "reponse": "Faux : la domination est une condition suffisante pas nécessaire (on peut avoir convergence des intégrales sans domination par une fonction fixe)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Pour une série de fonctions, il suffit que $\\sum u_n$ converge simplement vers une fonction cpm pour intervertir somme et intégrale. »",
+    "reponse": "Faux : il faut aussi chaque $u_n$ cpm intégrable et la convergence de $\\sum\\int_I|u_n|$ (hypothèse 3). Contre-exemple : $u_n(t)=(-t)^n$ sur $[0,1[$."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Si $F(x)=\\int_If(x,t)dt$ est définie sur $D$ et $f(\\cdot,t)$ est continue pour tout $t$, alors $F$ est continue sur $D$. »",
+    "reponse": "Faux : il manque la domination (exemple $F(x)=\\int_0^\\infty xe^{-xt}dt$, discontinue en $0$)."
+  },
+  {
+    "type": "Question",
+    "enonce": "VRAI/FAUX : « Pour dériver $F$ sous le signe $\\int$, il suffit de dominer $f$ (et non $\\frac{\\partial f}{\\partial x}$). »",
+    "reponse": "Faux : la domination porte sur la dérivée $\\frac{\\partial f}{\\partial x}$ (ou $\\frac{\\partial^nf}{\\partial x^n}$ pour la classe $\\mathcal C^n$) ; l'intégrabilité de $f(x,\\cdot)$ elle-même doit être établie à part."
+  }
+]
