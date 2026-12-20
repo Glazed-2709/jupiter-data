@@ -109,6 +109,19 @@
               ]
             },
             {
+              "name": "Dénombrement",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "DM",
               "children": []
             },
@@ -140,6 +153,19 @@
             },
             {
               "name": "Intégration",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Probabilités",
               "children": [
                 {
                   "name": "Cours",
@@ -300,6 +326,19 @@
               ]
             },
             {
+              "name": "Hacheur",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
+                  "children": []
+                }
+              ]
+            },
+            {
               "name": "Machine synchrone",
               "children": [
                 {
@@ -330,6 +369,19 @@
               "children": [
                 {
                   "name": "Cours",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "MCC",
+              "children": [
+                {
+                  "name": "Cours",
+                  "children": []
+                },
+                {
+                  "name": "TD",
                   "children": []
                 }
               ]
